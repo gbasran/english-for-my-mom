@@ -1,0 +1,114 @@
+{
+ "id": "opinion",
+ "step": 10,
+ "title": "ਆਪਣੀ ਗੱਲ ਨਰਮੀ ਨਾਲ ਕਹੋ",
+ "title_en": "Say what you think politely",
+ "goal": "ਤੁਸੀਂ I think ਨਾਲ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਨੂੰ ਕੀ ਲੱਗਦਾ ਏ ਤੇ I agree ਨਾਲ ਕਹਿ ਸਕੋਗੇ ਕਿ ਤੁਹਾਨੂੰ ਵੀ ਦੂਜੇ ਦੀ ਗੱਲ ਠੀਕ ਲੱਗਦੀ ਏ।",
+ "goal_en": "You’ll be able to say what you think with I think and say when you feel the same with I agree.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਇੱਕੋ ਝੋਲਾ ਤੁਹਾਨੂੰ ਭਾਰਾ ਲੱਗ ਸਕਦਾ ਏ, ਪਰ ਕਿਸੇ ਹੋਰ ਨੂੰ ਹਲਕਾ।",
+   "text_en": "The same bag can feel heavy to you but light to someone else.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੱਗੇ I think ਕਹਿਣ ਨਾਲ ਗੱਲ ਨਰਮ ਹੋ ਜਾਂਦੀ ਏ। ਤੁਸੀਂ ਬੱਸ ਦੱਸ ਰਹੇ ਹੋ ਕਿ ਤੁਹਾਨੂੰ ਕੀ ਲੱਗਦਾ ਏ।",
+   "text_en": "Starting with I think can soften what you say. You’re just saying how you see it.",
+   "show": "I think"
+  },
+  {
+   "picture": "p2",
+   "text": "ਤੁਹਾਨੂੰ ਕੀ ਲੱਗਦਾ ਏ, ਇਹ ਦੱਸਣ ਲਈ I think ਕਹੋ। ਗੱਲ ਠੀਕ ਲੱਗੇ ਤਾਂ I agree ਕਹੋ।",
+   "text_en": "Say I think to tell someone what you think. Say I agree if you feel the same.",
+   "show": "I think / I agree"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Yes, I agree.",
+   "punjabi": "ਹਾਂ, ਮੈਨੂੰ ਵੀ ਇੰਝ ਹੀ ਲੱਗਦਾ ਏ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I think it is too expensive.",
+   "punjabi": "ਮੈਨੂੰ ਲੱਗਦਾ ਏ ਇਹ ਕੁਝ ਜ਼ਿਆਦਾ ਹੀ ਮਹਿੰਗਾ ਏ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I think we need another chair.",
+   "punjabi": "ਮੈਨੂੰ ਲੱਗਦਾ ਏ ਸਾਨੂੰ ਇੱਕ ਹੋਰ ਕੁਰਸੀ ਚਾਹੀਦੀ ਏ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I think I will take the bus.",
+   "punjabi": "ਮੈਨੂੰ ਲੱਗਦਾ ਏ ਮੈਂ ਬੱਸ ’ਤੇ ਜਾਵਾਂਗੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ee",
+  "sound": "ਈ",
+  "words": [
+   "agree",
+   "see",
+   "need"
+  ],
+  "text": "agree, see ਤੇ need ਵਿੱਚ ee ਨੂੰ ‘ਈ’ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In agree, see, and need, read ee as a long ‘ee’ sound."
+ },
+ "yours": [
+  {
+   "ask": "ਦੁਕਾਨ ’ਚ ਤੁਹਾਨੂੰ ਕਿਹੜੀ ਚੀਜ਼ ਕੁਝ ਜ਼ਿਆਦਾ ਹੀ ਮਹਿੰਗੀ ਲੱਗਦੀ ਏ?",
+   "ask_en": "What do you think is too expensive at the store?",
+   "start": "I think",
+   "needs": "Begin with I think, name something from the store, and say it is too expensive.",
+   "example": "I think this coat is too expensive."
+  },
+  {
+   "ask": "ਜੇ ਮੈਂ ਕਹਾਂ ਕਿ ਤੁਹਾਡੇ ਘਰੋਂ ਦੁਕਾਨ ਜਾਣ ਲਈ ਬੱਸ ਠੀਕ ਰਹੇਗੀ, ਤੇ ਤੁਹਾਨੂੰ ਵੀ ਇੰਝ ਲੱਗੇ, ਤਾਂ ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "If I say the bus is a good way to get from your home to the store and you feel the same, what would you say?",
+   "start": "Yes, I",
+   "needs": "Say I agree without adding am. Yes is optional.",
+   "example": "Yes, I agree."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I am agree.",
+   "right": "I agree.",
+   "why": "ਜਿਵੇਂ I think ਕਹਿੰਦੇ ਹੋ, ਉਵੇਂ ਹੀ I agree ਕਹੋ। ਦੋਹਾਂ ’ਚ am ਨਹੀਂ ਲਾਉਣਾ।",
+   "why_en": "Say I agree just like you say I think. Neither needs am."
+  },
+  {
+   "wrong": "I think is too expensive.",
+   "right": "I think it is too expensive.",
+   "why": "ਪਹਿਲਾਂ ਕਹੋ It is too expensive. ਹੁਣ ਅੱਗੇ I think ਲਾਓ। it ਵੀ ਨਾਲ ਹੀ ਰਹੇਗਾ।",
+   "why_en": "First say It is too expensive. Now put I think in front. Keep the it."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet need another chair and are planning a trip to the store. Ask how she thinks you should get there and what she thinks of the price of a chair you show her, giving her time to start each reply with I think. Share your own views on the bus and the price, and invite her to say I agree whenever she feels the same.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet rubs her shoulder as Amrita takes the same big grocery bag from her and lifts it easily with one hand."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Amrita points to a plain round clock with no numerals or marks. Navneet looks at the clock, nods, and gives Amrita a thumbs-up."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet looks at a winter coat’s $900 price tag, raises her eyebrows in disbelief, and shakes her head."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet gestures for a visitor to sit on the only chair while looking at the empty spot beside it where another chair could go."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and one thing: Navneet turns toward a city bus and lifts one foot to board through the open door. The bus has no lettering or numbers."
+  }
+ ]
+}

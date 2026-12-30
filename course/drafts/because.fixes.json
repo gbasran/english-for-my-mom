@@ -1,0 +1,26 @@
+[
+ {
+  "path": "sentences.0.punjabi",
+  "old": "ਮੀਂਹ ਪਿਆ, ਤਾਂ ਮੈਂ ਘਰੇ ਹੀ ਰਹੀ।",
+  "better": "ਮੀਂਹ ਪਿਆ, ਤਾਂਹੀਂ ਮੈਂ ਘਰੇ ਰਹੀ।",
+  "reason": "ਤਾਂਹੀਂ makes it clear that the rain was why she stayed home. ਤਾਂ can just mean ‘then’."
+ },
+ {
+  "path": "sentences.2.punjabi",
+  "old": "ਮੈਨੂੰ ਠੰਢ ਲੱਗੀ, ਤਾਂ ਮੈਂ ਆਪਣਾ ਕੋਟ ਪਾ ਲਿਆ।",
+  "better": "ਮੈਨੂੰ ਠੰਢ ਲੱਗੀ, ਤਾਂਹੀਂ ਮੈਂ ਕੋਟ ਪਾ ਲਿਆ।",
+  "reason": "ਤਾਂਹੀਂ brings out the meaning of ‘so’ rather than just saying what happened next."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਪਿਛਲੀ ਵਾਰ ਜਦੋਂ ਤੁਸੀਂ ਬਾਹਰ ਜਾਣ ਦੀ ਥਾਂ ਘਰੇ ਰਹੇ ਸੀ, ਤਾਂ ਕਿਉਂ?",
+  "better": "ਪਿਛਲੀ ਵਾਰ ਤੁਸੀਂ ਬਾਹਰ ਜਾਣ ਦੀ ਥਾਂ ਘਰੇ ਕਿਉਂ ਰਹੇ ਸੀ?",
+  "reason": "The direct question sounds more natural in spoken Punjabi."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "You’ve said it rained first, so you only need so to tell what happened because of it.",
+  "better": "You mentioned the rain first. Just use ‘so’ to say what happened because of it.",
+  "reason": "‘It rained first’ can sound like a claim about when it rained rather than which part you said first."
+ }
+]

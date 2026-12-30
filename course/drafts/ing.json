@@ -1,0 +1,114 @@
+{
+ "id": "ing",
+ "step": 4,
+ "title": "ਦੱਸੋ, ਹੁਣ ਕੀ ਹੋ ਰਿਹਾ ਹੈ",
+ "title_en": "Say what’s happening now",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਇਸ ਵੇਲੇ ਕੀ ਹੋ ਰਿਹਾ ਹੈ।",
+ "goal_en": "You’ll be able to say in English what’s happening right now.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "‘ਖਾਣਾ ਬਣਾਉਂਦੀ ਹਾਂ’ ਦੱਸਦਾ ਹੈ ਕਿ ਮੈਂ ਅਕਸਰ ਕੀ ਕਰਦੀ ਹਾਂ। ‘ਖਾਣਾ ਬਣਾ ਰਹੀ ਹਾਂ’ ਦੱਸਦਾ ਹੈ ਕਿ ਹੁਣ ਮੈਂ ਕੀ ਕਰ ਰਹੀ ਹਾਂ।",
+   "text_en": "‘I cook’ tells what I usually do. ‘I am cooking’ tells what I’m doing right now.",
+   "show": "I cook"
+  },
+  {
+   "picture": "p1",
+   "text": "I cook ਆਮ ਤੌਰ ’ਤੇ ਕੀ ਕਰਦੀ ਹਾਂ। I am cooking ’ਚ am ਤੇ ing ਮਿਲ ਕੇ ‘ਰਹੀ ਹਾਂ’ ਬਣਦੇ ਨੇ।",
+   "text_en": "‘I cook’ is about what I usually do. In ‘I am cooking,’ am and ing work together like the Punjabi words for ‘doing it now.’",
+   "show": "cook + ing = cooking"
+  },
+  {
+   "picture": "p1",
+   "text": "ing ਨਾਲ ਕੰਮ ਚੱਲਦੀ ਫ਼ਿਲਮ ਵਾਂਗ ਦਿਸਦਾ ਹੈ; am, is ਤੇ are ਉਹਨੂੰ ਚਾਲੂ ਕਰਨ ਵਾਲੇ ਬਟਨ ਨੇ।",
+   "text_en": "With ing, the action is like a movie playing; am, is, and are are the buttons that start it.",
+   "show": "I am · you are · she is"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I am cooking.",
+   "punjabi": "ਮੈਂ ਖਾਣਾ ਬਣਾ ਰਹੀ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "She is washing a plate.",
+   "punjabi": "ਉਹ ਪਲੇਟ ਧੋ ਰਹੀ ਹੈ।",
+   "picture": "p3"
+  },
+  {
+   "english": "You are folding a towel.",
+   "punjabi": "ਤੁਸੀਂ ਤੌਲੀਆ ਤਹਿ ਕਰ ਰਹੇ ਓ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I am waiting for the bus.",
+   "punjabi": "ਮੈਂ ਬੱਸ ਦੀ ਉਡੀਕ ਕਰ ਰਹੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ing",
+  "sound": "ਇੰਗ",
+  "words": [
+   "cooking",
+   "washing",
+   "waiting"
+  ],
+  "text": "ਅਖੀਰ ’ਤੇ ing ਵੇਖੋ ਤਾਂ ‘ਇੰਗ’ ਬੋਲੋ, ਪਰ ‘ਗ’ ਵੱਖਰਾ ਨਾ ਬੋਲੋ।",
+  "text_en": "When you see ing at the end, say ‘ing’ without a separate g sound."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਹੁਣ ਕੀ ਕਰ ਰਹੇ ਹੋ, ਸੁਣ ਰਹੇ ਹੋ (listening) ਜਾਂ ਕੁਝ ਹੋਰ?",
+   "ask_en": "What are you doing right now, listening or doing something else?",
+   "start": "I am",
+   "needs": "Use 'I am' followed by a word ending in -ing to say what you are doing right now.",
+   "example": "I am listening."
+  },
+  {
+   "ask": "ਆਪਣੀ ਕਿਸੇ ਸਹੇਲੀ ਬਾਰੇ ਸੋਚੋ। ਤੁਹਾਡੇ ਖ਼ਿਆਲ ’ਚ ਉਹ ਹੁਣ ਕੀ ਕਰ ਰਹੀ ਹੈ?",
+   "ask_en": "Think of a friend. What do you think she’s doing right now?",
+   "start": "She is",
+   "needs": "Use 'She is' followed by a word ending in -ing to say what your friend might be doing right now.",
+   "example": "She is washing a plate."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I cooking.",
+   "right": "I am cooking.",
+   "why": "‘ਬਣਾ ਰਹੀ ਹਾਂ’ ਕਹਿਣ ਲਈ I ਤੋਂ ਬਾਅਦ am ਵੀ ਲਾਓ।",
+   "why_en": "To say what’s happening now, you also need am after I."
+  },
+  {
+   "wrong": "She is wash a plate.",
+   "right": "She is washing a plate.",
+   "why": "ਉਹ ਹੁਣੇ ਪਲੇਟ ਧੋ ਰਹੀ ਹੈ, ਇਸ ਲਈ wash ਦੇ ਅਖੀਰ ’ਤੇ ing ਲਾਓ।",
+   "why_en": "She’s washing the plate right now, so add ing to the end of wash."
+  }
+ ],
+ "talk": "Amrita, pretend you’re on a video call with Navneet, and use the pictures to show what comes into view. Ask Navneet to say what she’s doing, what you’re doing, and what another woman on the call is doing right now.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and two things: Navneet stirs a steaming pot with a wide spoon while Amrita watches. Show the pot at the lower edge in flat embroidered folk art, with a plain background."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet holds a wide spoon mid-stir in a steaming pot. Keep the pot low in the frame and make the curling steam a bold shape in flat embroidered folk art."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Amrita rubs a large round plate over a deep sink. Show a broad patch of suds on the plate and tilt it toward the viewer, using flat embroidered folk-art shapes."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Amrita faces Navneet, who is bringing the two ends of a big towel together. Show both women in profile and the towel halfway folded, using flat embroidered folk-art shapes."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet stands beside a long bench, looking toward a bus that is approaching but still a little way off. Use flat embroidered folk art and keep the bus plain and unmarked."
+  }
+ ]
+}

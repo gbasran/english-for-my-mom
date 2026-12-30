@@ -1,0 +1,32 @@
+[
+ {
+  "path": "why.1.text",
+  "old": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ go ਦੀ ਥਾਂ went ਸੁਣ ਕੇ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਪਹਿਲਾਂ ਗਏ ਸੀ।",
+  "better": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ go ਦੀ ਥਾਂ went ਸੁਣ ਕੇ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਗੱਲ ਬੀਤੇ ਵੇਲੇ ਦੀ ਹੈ।",
+  "reason": "Went tells us the going happened in the past, not necessarily that you were the one who went."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਲਈ ਇਹ ਪੁਰਾਣੇ ਲਫ਼ਜ਼ ਇਕ-ਇਕ ਕਰਕੇ ਚੇਤੇ ਰੱਖੋ: go ਦੀ ਥਾਂ went, eat ਦੀ ਥਾਂ ate, buy ਦੀ ਥਾਂ bought।",
+  "better": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਲਈ ਇਹ ਪੁਰਾਣੇ ਲਫ਼ਜ਼ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਚੇਤੇ ਰੱਖੋ: go ਦੀ ਥਾਂ went, eat ਦੀ ਥਾਂ ate, buy ਦੀ ਥਾਂ bought।",
+  "reason": "Use the standard spelling ਇੱਕ consistently throughout the lesson."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਕੱਲ੍ਹ ਲਈ buy ਦਾ ਆਪਣਾ ਲਫ਼ਜ਼ bought ਹੈ, ਉਹ ਵੱਖਰਾ ਚੇਤੇ ਰੱਖੋ।",
+  "better": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਕਰਦਿਆਂ buy ਦੀ ਥਾਂ bought ਕਹੋ। ਇਹ ਚੇਤੇ ਰੱਖੋ।",
+  "reason": "The original sounds translated. The replacement gives the correction in everyday Punjabi."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "Buy has its own word for yesterday: bought. Remember it on its own.",
+  "better": "When talking about yesterday, say bought instead of buy. Remember that.",
+  "reason": "Natural English that matches the revised Punjabi."
+ },
+ {
+  "path": "pictures.3.scene",
+  "old": "Two people and one featured thing: a cashier in a shop apron hands Navneet a plain blue-and-white milk carton with a folded top. Suggest the checkout counter with a flat band of background colour.",
+  "better": "Two people at a checkout: Navneet pays the cashier with a bank card as the cashier hands her a blue-and-white milk carton. Show the counter as a flat band of colour.",
+  "reason": "Showing payment makes it clear that Navneet bought the milk rather than simply receiving it."
+ }
+]

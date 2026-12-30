@@ -1,0 +1,114 @@
+{
+ "id": "did",
+ "step": 5,
+ "title": "ਕੱਲ੍ਹ ਗਏ ਸੀ?",
+ "title_en": "Did you go yesterday?",
+ "goal": "ਤੁਸੀਂ ਕਹਿ ਸਕੋਗੇ, “ਮੈਂ ਕੱਲ੍ਹ ਨਹੀਂ ਗਈ ਸੀ।” ਤੇ ਕਿਸੇ ਨੂੰ ਪੁੱਛ ਸਕੋਗੇ, “ਤੁਸੀਂ ਕੱਲ੍ਹ ਗਏ ਸੀ?”",
+ "goal_en": "You’ll be able to say you did not go yesterday and ask someone if they went.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਚਾਹ ’ਚ ਖੰਡ ਇੱਕ ਵਾਰੀ ਪਾ ਦਿੱਤੀ, ਫੇਰ ਪਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+   "text_en": "Once you’ve put sugar in your tea, you don’t need to add it again.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਕਰਦੇ ਹਾਂ ਤਾਂ did ਹੀ ਦੱਸ ਦਿੰਦਾ ਏ ਕਿ ਗੱਲ ਪਹਿਲਾਂ ਦੀ ਏ। go ਨੂੰ ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+   "text_en": "When we talk about yesterday, did already tells us it’s about an earlier time. There’s no need to change go.",
+   "show": "did"
+  },
+  {
+   "picture": "p1",
+   "text": "did ਆ ਗਿਆ ਤਾਂ go ਹੀ ਬੋਲੋ, went ਨਹੀਂ।",
+   "text_en": "When you use did, say go, not went.",
+   "show": "did … go"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Did you go?",
+   "punjabi": "ਤੁਸੀਂ ਗਏ ਸੀ?",
+   "picture": "p2"
+  },
+  {
+   "english": "I did not go.",
+   "punjabi": "ਮੈਂ ਨਹੀਂ ਗਈ ਸੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I did not go to work.",
+   "punjabi": "ਮੈਂ ਕੰਮ ’ਤੇ ਨਹੀਂ ਗਈ ਸੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "Did you go to the store?",
+   "punjabi": "ਤੁਸੀਂ ਦੁਕਾਨ ’ਤੇ ਗਏ ਸੀ?",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "i",
+  "sound": "ਇ",
+  "words": [
+   "did",
+   "in",
+   "is"
+  ],
+  "text": "did, in ਤੇ is ’ਚ i ਨੂੰ ‘ਇ’ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In did, in, and is, say the i like the Punjabi sound ਇ."
+ },
+ "yours": [
+  {
+   "ask": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕਿੱਥੇ ਜਾਣਾ ਸੀ ਪਰ ਗਏ ਨਹੀਂ?",
+   "ask_en": "Where were you going to go yesterday but didn’t?",
+   "start": "I did not",
+   "needs": "Say I did not go and name a place or destination. Use go, not went. Saying yesterday is optional.",
+   "example": "I did not go to work."
+  },
+  {
+   "ask": "ਘਰ ’ਚ ਕਿਸੇ ਨੂੰ ਕਿਵੇਂ ਪੁੱਛੋਗੇ ਕਿ ਉਹ ਕੱਲ੍ਹ ਦੁਕਾਨ ’ਤੇ ਗਏ ਸੀ ਜਾਂ ਨਹੀਂ?",
+   "ask_en": "How would you ask someone at home if they went to the store yesterday?",
+   "start": "Did you",
+   "needs": "Ask Did you go to the store? Use go, not went. Saying yesterday is optional.",
+   "example": "Did you go to the store?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I did not went.",
+   "right": "I did not go.",
+   "why": "did ਪਹਿਲਾਂ ਹੀ ਦੱਸ ਦਿੰਦਾ ਏ ਕਿ ਗੱਲ ਪਹਿਲਾਂ ਦੀ ਏ, ਤਾਂ went ਦੀ ਥਾਂ go ਬੋਲੋ।",
+   "why_en": "Did already tells us it’s about an earlier time, so say go instead of went."
+  },
+  {
+   "wrong": "Did you went to the store?",
+   "right": "Did you go to the store?",
+   "why": "ਪੁੱਛਣ ਵੇਲੇ ਵੀ did ਦੱਸ ਦਿੰਦਾ ਏ ਕਿ ਗੱਲ ਪਹਿਲਾਂ ਦੀ ਏ, ਤਾਂ go ਹੀ ਬੋਲੋ।",
+   "why_en": "In a question, did still tells us it’s about an earlier time, so say go."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are catching up the morning after a snowfall. Ask if she went to work and if she went to the store, and let her tell you which trips she did not make. Then have her ask you both questions.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Navneet tips one spoonful of sugar into a wide mug of tea. Show the slant of the spoon and the falling sugar as bold embroidered shapes. One person and two things: the spoon and mug."
+  },
+  {
+   "id": "p2",
+   "scene": "Amrita faces Navneet with raised eyebrows and an open palm turned outward through a wide doorway. Navneet turns toward Amrita to answer. Two people and one thing: the doorway."
+  },
+  {
+   "id": "p3",
+   "scene": "A city bus pulls away while Navneet stays on the curb, both feet planted and her hands at her sides. Keep a wide gap between her and the bus. One person and two things: the bus and curb."
+  },
+  {
+   "id": "p4",
+   "scene": "Navneet sits tucked up in bed, shaking her head. Her work apron hangs unused beside her, a bold shape against the plain wall. One person and two things: the bed and apron."
+  },
+  {
+   "id": "p5",
+   "scene": "Navneet holds a grocery bag with broad leafy tops sticking out. Amrita looks from the bag to Navneet and lifts an open palm, eyebrows raised. Two people and one thing: the full grocery bag."
+  }
+ ]
+}

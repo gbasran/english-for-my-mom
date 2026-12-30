@@ -1,0 +1,114 @@
+{
+ "id": "will",
+ "step": 4,
+ "title": "ਮੈਂ ਕਰ ਦਿਆਂਗੀ!",
+ "title_en": "I’ll do it!",
+ "goal": "ਤੁਸੀਂ I will ਜਾਂ I’ll ਨਾਲ ਦੱਸ ਸਕੋਗੇ ਕਿ ਹੁਣੇ ਕੀ ਕਰਨ ਦਾ ਮਨ ਬਣਾਇਆ ਏ ਜਾਂ ਕੀ ਕਰਨ ਦਾ ਵਾਅਦਾ ਕਰਦੇ ਓ।",
+ "goal_en": "You’ll be able to use I will or I’ll to say what you’ve just decided to do or what you promise to do.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਫ਼ੋਨ ਹੁਣੇ ਵੱਜਿਆ ਤੇ ਤੁਸੀਂ ਓਸੇ ਵੇਲੇ ਕਿਹਾ, «ਮੈਂ ਚੁੱਕ ਲੈਂਦੀ ਆਂ।»",
+   "text_en": "The phone just rang, and right then you said, “I’ll get it.”",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "I will get it ਕਹੋ ਤਾਂ ਕੋਲ ਬੈਠੇ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਫ਼ੋਨ ਤੁਸੀਂ ਚੁੱਕੋਗੇ।",
+   "text_en": "When you say I will get it, the person beside you knows you’ll answer the phone.",
+   "show": "I will get it."
+  },
+  {
+   "picture": "p2",
+   "text": "ਹੁਣੇ ਮਨ ਬਣਾਇਆ ਜਾਂ ਵਾਅਦਾ ਕਰ ਰਹੇ ਓ? I will ਕਹੋ ਜਾਂ ਛੋਟਾ ਕਰ ਕੇ I’ll।",
+   "text_en": "Just decided, or making a promise? Say I will, or say it the short way: I’ll.",
+   "show": "I + will = I’ll"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I will get it.",
+   "punjabi": "ਮੈਂ ਫ਼ੋਨ ਚੁੱਕ ਲੈਂਦੀ ਆਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I’ll help you with that.",
+   "punjabi": "ਮੈਂ ਇਹਦੇ ’ਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰ ਦਿਆਂਗੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I will wash the dishes.",
+   "punjabi": "ਮੈਂ ਭਾਂਡੇ ਧੋ ਦਿਆਂਗੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I’ll fill your water bottle for you.",
+   "punjabi": "ਮੈਂ ਤੁਹਾਡੀ ਪਾਣੀ ਵਾਲੀ ਬੋਤਲ ਭਰ ਦਿਆਂਗੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ill",
+  "sound": "ਇਲ",
+  "words": [
+   "will",
+   "fill",
+   "still"
+  ],
+  "text": "will, fill (ਭਰਨਾ) ਤੇ still (ਹਾਲੇ ਵੀ) ਦੇ ਅਖੀਰ ’ਚ ill ਨੂੰ «ਇਲ» ਪੜ੍ਹੋ।",
+  "text_en": "At the end of will, fill (make full), and still (even now), read ill the same way: ‘il,’ as in will."
+ },
+ "yours": [
+  {
+   "ask": "ਜੇ ਤੁਹਾਡੇ ਘਰ ਹੁਣੇ ਫ਼ੋਨ ਵੱਜੇ ਤੇ ਤੁਸੀਂ ਚੁੱਕਣਾ ਚਾਹੋ, ਤਾਂ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "If the phone rings at your home right now and you want to answer it, what will you say?",
+   "start": "I will",
+   "needs": "Use I will or I’ll and say you’ll answer the ringing phone.",
+   "example": "I’ll get it."
+  },
+  {
+   "ask": "ਅੱਜ ਤੁਸੀਂ ਘਰ ’ਚ ਕਿਸੇ ਦਾ ਕਿਹੜਾ ਕੰਮ ਕਰ ਦੇਣ ਦਾ ਵਾਅਦਾ ਕਰੋਗੇ?",
+   "ask_en": "What job will you promise to do today for someone at home?",
+   "start": "I will",
+   "needs": "Use I will or I’ll and name one thing you promise to do for someone at home.",
+   "example": "I will wash the dishes."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I will to get it.",
+   "right": "I will get it.",
+   "why": "I will ਤੋਂ ਬਾਅਦ ਸਿੱਧਾ get it ਕਹੋ, ਵਿੱਚ to ਨਾ ਲਾਓ।",
+   "why_en": "After I will, go straight to get it without adding to."
+  },
+  {
+   "wrong": "I’ll will help you.",
+   "right": "I’ll help you.",
+   "why": "I’ll ’ਚ will ਪਹਿਲਾਂ ਹੀ ਹੈ, ਇਸ ਕਰਕੇ ਫੇਰ will ਕਹਿਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+   "why_en": "I’ll already has will in it, so you don’t need to say will again."
+  }
+ ],
+ "talk": "Amrita, act out a visit at Navneet’s home: the phone rings, then you pick up a heavy grocery bag and pause to see what Navneet offers to do. Before you leave, show her your empty water bottle and let her make one last offer or promise, using I will or I’ll.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet and Amrita both turn toward a ringing home phone. Use a pair of broad embroidered vibration arcs beside the phone and keep its face blank."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet lifts the receiver of a big home phone to her ear while Amrita lowers the hand she had started to reach out. Keep the phone face blank."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Amrita bends under the weight of a big grocery bag as Navneet steps in and takes the other handle. Show the bag hanging between them."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet washes the top plate from a stack of dishes in a wide basin. Show the dishes as one bold shape and the suds as a broad scalloped edge inside the basin."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet tips a wide jug over an open water bottle. Make the stream one bold stitched line and show the rising water as a solid blue patch inside the clear bottle."
+  }
+ ]
+}

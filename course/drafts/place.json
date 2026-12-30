@@ -1,0 +1,114 @@
+{
+ "id": "place",
+ "step": 7,
+ "title": "ਕਿੱਥੇ ਹੈ? ਕਿਸ ਲਈ ਹੈ?",
+ "title_en": "Where is it? Who is it for?",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਚੀਜ਼ ਕਿੱਥੇ ਹੈ, ਤੁਸੀਂ ਕਿੱਥੇ ਤੇ ਕਿੰਨੇ ਵਜੇ ਜਾ ਰਹੇ ਹੋ ਤੇ ਤੋਹਫ਼ਾ ਕਿਸ ਲਈ ਹੈ।",
+ "goal_en": "You’ll be able to say where something is, where you’re going and at what time, and who a gift is for.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਡੱਬੇ ਵੱਲ ਵੇਖੋ: ਤੋਹਫ਼ਾ ਅੰਦਰ ਹੈ ਤੇ ਹੱਥ ਉੱਤੇ ਟਿਕਿਆ ਹੈ।",
+   "text_en": "Look at the box: the gift is inside, and the hand rests on top.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਜੋ ਗੱਲ ਤੁਸੀਂ ਹੱਥ ਨਾਲ ਵਿਖਾ ਸਕਦੇ ਹੋ, ਉਹ ਅੰਗਰੇਜ਼ੀ ’ਚ in ਤੇ on ਵਰਗੇ ਛੋਟੇ ਸ਼ਬਦਾਂ ਨਾਲ ਦੱਸ ਸਕਦੇ ਹੋ।",
+   "text_en": "What you can show with your hands, you can say in English with little words like in and on.",
+   "show": "in · on"
+  },
+  {
+   "picture": "p1",
+   "text": "in ਅੰਦਰ, on ਉੱਤੇ, at ਐਨ ਓਥੇ, to ਓਧਰ ਵੱਲ ਤੀਰ, for ਜਿਹਦੇ ਲਈ ਤੋਹਫ਼ਾ।",
+   "text_en": "in: inside; on: resting on top; at: right at the point; to: an arrow going there; for: who gets the gift.",
+   "show": "in · on · at · to · for"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I am in the kitchen.",
+   "punjabi": "ਮੈਂ ਰਸੋਈ ’ਚ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I have a gift for you.",
+   "punjabi": "ਮੇਰੇ ਕੋਲ ਤੁਹਾਡੇ ਲਈ ਇੱਕ ਤੋਹਫ਼ਾ ਹੈ।",
+   "picture": "p3"
+  },
+  {
+   "english": "The cup is on the table.",
+   "punjabi": "ਕੱਪ ਮੇਜ਼ ’ਤੇ ਹੈ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I am going to the store at six.",
+   "punjabi": "ਮੈਂ ਛੇ ਵਜੇ ਦੁਕਾਨ ਜਾ ਰਹੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "in",
+  "sound": "ਇਨ",
+  "words": [
+   "in",
+   "pin",
+   "tin"
+  ],
+  "text": "in ਦੀ ‘ਇਨ’ ਵਾਲੀ ਆਵਾਜ਼ pin (ਪਿਨ) ਤੇ tin (ਟਿਨ) ਦੇ ਅਖ਼ੀਰ ’ਚ ਵੀ ਸੁਣੋ।",
+  "text_en": "Listen for the sound of in at the end of pin and tin."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਹਾਡੇ ਘਰ ’ਚ ਕੱਪ ਕਿੱਥੇ ਪਿਆ ਹੈ?",
+   "ask_en": "Where is the cup in your home?",
+   "start": "The cup is",
+   "needs": "Say where the cup is, using in for somewhere it is inside or on for something it rests on.",
+   "example": "The cup is on the table."
+  },
+  {
+   "ask": "ਅੱਜ ਤੁਸੀਂ ਕਿੱਥੇ ਜਾ ਰਹੇ ਹੋ?",
+   "ask_en": "Where are you going today?",
+   "start": "I am going to",
+   "needs": "Use to followed by a place you are going to.",
+   "example": "I am going to the store."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I am going at the store.",
+   "right": "I am going to the store.",
+   "why": "ਤੁਸੀਂ ਦੁਕਾਨ ਜਾ ਰਹੇ ਹੋ, ਤਾਂ ਤੀਰ ਵਾਂਗ to ਲਾਓ।",
+   "why_en": "You’re going to the store, so use to, like an arrow pointing there."
+  },
+  {
+   "wrong": "I have a gift to you.",
+   "right": "I have a gift for you.",
+   "why": "ਤੋਹਫ਼ਾ ਤੁਹਾਨੂੰ ਮਿਲਣਾ ਹੈ, ਇਸ ਲਈ for you ਕਹੋ।",
+   "why_en": "You’re the one getting the gift, so say for you."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are getting ready to go to the store: ask where she is, where the cup is, and where she’s going at six. Then hand her a pretend gift and switch roles so she can offer it back to you.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet holds an open box out toward the viewer, with a large wrapped gift visible inside. Her free hand rests flat on the wide top rim, one fingertip touching the corner."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet stands well inside a kitchen, between a broad stove and a kitchen counter. Show the room from its open side so she is clearly inside, not at the doorway."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Navneet holds out a large ribbon-wrapped gift to Amrita. Amrita faces her with both palms open, ready to receive it."
+  },
+  {
+   "id": "p4",
+   "scene": "No people and two things: a large handled cup rests flat on a broad table. Show the tabletop from the side so the cup’s base visibly touches it."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet takes a long step toward a shopfront with a wide awning and a display window. Above the entrance, a plain round clock has its long hand up and its short hand down."
+  }
+ ]
+}

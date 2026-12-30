@@ -1,0 +1,32 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਪਹਿਲਾਂ ਕੀ ਕੀਤਾ, ਫੇਰ ਕੀ ਕੀਤਾ ਤੇ ਉਹਦੇ ਪਿੱਛੋਂ ਕੀ ਕੀਤਾ।",
+  "better": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਪਹਿਲਾਂ ਕੀ ਕੀਤਾ, ਫੇਰ ਕੀ ਤੇ ਉਹਦੇ ਪਿੱਛੋਂ ਕੀ ਕੀਤਾ।",
+  "reason": "Avoids repeating ਕੀ ਕੀਤਾ three times in a row."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ First ਤੇ Then ਰਾਹ ਦੇ ਨਿੱਕੇ ਨਿਸ਼ਾਨਾਂ ਵਰਗੇ ਨੇ: ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਪਹਿਲਾਂ ਕੀ ਹੋਇਆ ਤੇ ਫੇਰ ਕੀ।",
+  "better": "First ਤੇ Then ਰਾਹ ’ਚ ਲੱਗੇ ਬੋਰਡਾਂ ਵਰਗੇ ਨੇ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਪਹਿਲਾਂ ਕੀ ਹੋਇਆ ਤੇ ਫੇਰ ਕੀ।",
+  "reason": "ਰਾਹ ’ਚ ਲੱਗੇ ਬੋਰਡ is what people naturally call signs along the road."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਪਹਿਲੀ ਗੱਲ First ਨਾਲ ਦੱਸੋ, ਅਗਲੀ Then ਜਾਂ After that ਨਾਲ।",
+  "better": "ਪਹਿਲਾਂ First ਕਹੋ, ਫੇਰ Then ਜਾਂ After that।",
+  "reason": "ਪਹਿਲੀ ਗੱਲ First ਨਾਲ ਦੱਸੋ sounds translated rather than spoken."
+ },
+ {
+  "path": "sentences.1.punjabi",
+  "old": "ਫੇਰ ਮੈਂ ਆਪਣੇ ਮੁੰਡੇ ਨੂੰ ਲੈ ਆਈ।",
+  "better": "ਫੇਰ ਮੈਂ ਆਪਣੇ ਮੁੰਡੇ ਨੂੰ ਲੈਣ ਗਈ।",
+  "reason": "ਲੈ ਆਈ means she brought him back. ਲੈਣ ਗਈ is the everyday way to describe going to pick him up."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "After ਨਾਲ that ਵੀ ਕਹੋ, ਤਾਂ ਜੋ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗੇ ਕਿ ਰੋਟੀ ਬਣਾਉਣ ਦੀ ਗੱਲ ਪਿਛਲੇ ਕੰਮ ਤੋਂ ਪਿੱਛੋਂ ਦੀ ਏ।",
+  "better": "ਇੱਥੇ After that ਕਹੋ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗੂ ਕਿ ਤੁਸੀਂ ਪਹਿਲਾ ਕੰਮ ਮੁਕਾ ਕੇ ਰੋਟੀ ਬਣਾਈ।",
+  "reason": "The original ending is awkward. ਇੱਥੇ also makes clear that After does not always need that."
+ }
+]

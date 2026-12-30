@@ -1,0 +1,50 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਨ ਦਾ ਸੋਚ ਲਿਆ ਹੈ।",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਨਾ ਮਿੱਥਿਆ ਹੈ।",
+  "reason": "ਕੀ ਕਰਨ ਦਾ ਸੋਚ ਲਿਆ sounds translated. ਮਿੱਥਿਆ conveys a decision."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਤੁਸੀਂ ਬਾਹਰ ਜਾਣ ਦਾ ਸੋਚ ਲਿਆ। ਹੁਣ ਬੂਹੇ ਵੱਲ ਤੁਰ ਪਏ।",
+  "better": "ਤੁਸੀਂ ਬਾਹਰ ਜਾਣਾ ਮਿੱਥ ਲਿਆ। ਹੁਣ ਬੂਹੇ ਵੱਲ ਤੁਰ ਪਈਆਂ।",
+  "reason": "ਤੁਰ ਪਈਆਂ addresses a woman respectfully. ਜਾਣਾ ਮਿੱਥ ਲਿਆ sounds more natural."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਡਾਕਟਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਵੀ ਇੱਦਾਂ ਹੀ ਹੈ: ਸੋਚ ਲਿਆ, ਪਰ ਤੁਰਨਾ ਨਹੀਂ ਪੈਂਦਾ। ਅੰਗਰੇਜ਼ੀ ’ਚ ਆਖੋ I am going to call the doctor.",
+  "better": "ਡਾਕਟਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਮਿੱਥ ਲਿਆ। ਤੁਰਨਾ ਤਾਂ ਨਹੀਂ ਪੈਂਦਾ। ਫੇਰ ਵੀ ਆਖੋ I am going to call the doctor.",
+  "reason": "Makes the contrast clear in everyday Punjabi and keeps the spoken explanation under 25 words."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਜੋ ਕਰਨ ਦਾ ਸੋਚ ਲਿਆ, ਉਹ I am going to ਨਾਲ ਦੱਸੋ। ਛੇਤੀ ਬੋਲਣ ’ਚ going to, gonna ਵਰਗਾ ਲੱਗਦਾ ਹੈ।",
+  "better": "ਜੋ ਕਰਨਾ ਮਿੱਥ ਲਿਆ, I am going to ਨਾਲ ਦੱਸੋ। ਛੇਤੀ ਬੋਲਿਆਂ going to ਕਈ ਵਾਰ gonna ਸੁਣਦਾ ਹੈ।",
+  "reason": "More natural Punjabi. ਕਈ ਵਾਰ makes clear that fast speech does not always sound like gonna."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਕੱਲ੍ਹ ਸਵੇਰੇ ਤੁਸੀਂ ਕੀ ਕਰਨ ਦਾ ਸੋਚਿਆ ਹੈ?",
+  "better": "ਕੱਲ੍ਹ ਸਵੇਰੇ ਤੁਸੀਂ ਕੀ ਕਰਨਾ ਹੈ?",
+  "reason": "This is how someone would naturally ask about tomorrow morning’s plans."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਅੱਜ ਤੁਸੀਂ ਕਿਸ ਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਹੈ?",
+  "better": "ਅੱਜ ਤੁਸੀਂ ਕਿਹਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਹੈ?",
+  "reason": "ਕਿਹਨੂੰ is the everyday spoken form in Punjab."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਫ਼ੋਨ ਅਜੇ ਕਰਨਾ ਹੈ, ਇਸ ਲਈ I am going to ਨਾਲ call ਆਖੋ, calling ਨਹੀਂ।",
+  "better": "I am going to ਤੋਂ ਬਾਅਦ call ਆਖੋ, calling ਨਹੀਂ।",
+  "reason": "The call being in the future is not why calling is wrong here."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "You haven’t made the call yet, so say call, not calling, after I am going to.",
+  "better": "After I am going to, say call, not calling.",
+  "reason": "Removes the misleading explanation. “I am calling the doctor tomorrow” is also perfectly good English."
+ }
+]

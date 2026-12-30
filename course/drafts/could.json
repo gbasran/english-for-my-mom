@@ -1,0 +1,114 @@
+{
+ "id": "could",
+ "step": 6,
+ "title": "ਨਰਮੀ ਨਾਲ ਮਦਦ ਮੰਗੋ",
+ "title_en": "Ask for help politely",
+ "goal": "ਤੁਸੀਂ ‘Could you help me, please?’ ਕਹਿ ਕੇ ਨਰਮੀ ਨਾਲ ਮਦਦ ਮੰਗ ਸਕੋਗੇ।",
+ "goal_en": "You’ll be able to ask for help politely by saying, ‘Could you help me, please?’",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "‘ਕੌਲੀ ਫੜਾ ਦਿਓ’ ਨਾਲ ‘ਜੀ’ ਲਾ ਦਿਓ, ਤਾਂ ਉਹੀ ਗੱਲ ਨਰਮ ਲੱਗਦੀ ਏ।",
+   "text_en": "Add ji to ‘Pass me the bowl,’ and the same request sounds softer.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "Can you ਨਾਲ ਪੁੱਛਦੇ ਓ, ‘ਤੁਸੀਂ ਇਹ ਕਰ ਸਕਦੇ ਓ?’ Could you ਨਾਲ ਉਹੀ ਗੱਲ ਨਰਮ ਲੱਗਦੀ ਏ, ਜਿਵੇਂ ‘ਜੀ’ ਲਾਇਆ ਹੋਵੇ।",
+   "text_en": "With Can you, you ask if someone can do it. Could you makes the same request sound softer, like adding ji.",
+   "show": "Can you → Could you"
+  },
+  {
+   "picture": "p2",
+   "text": "ਮਦਦ ਮੰਗਣੀ ਹੋਵੇ, ਤਾਂ Could you ਨਾਲ ਗੱਲ ਸ਼ੁਰੂ ਕਰੋ: Could you help me, please?",
+   "text_en": "To ask for help, start with Could you: Could you help me, please?",
+   "show": "Could you help me, please?"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Could you help me?",
+   "punjabi": "ਮੇਰੀ ਮਦਦ ਕਰ ਦਿਓ ਜੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "Could you open the door?",
+   "punjabi": "ਦਰਵਾਜ਼ਾ ਖੋਲ੍ਹ ਦਿਓ ਜੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "Could you pass me the cup, please?",
+   "punjabi": "ਮੈਨੂੰ ਕੱਪ ਫੜਾ ਦਿਓ ਜੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "Could you hold my bag for a moment?",
+   "punjabi": "ਮੇਰਾ ਬੈਗ ਥੋੜ੍ਹੀ ਦੇਰ ਫੜ ਲਓ ਜੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ould",
+  "sound": "ਉੱਡ",
+  "words": [
+   "could",
+   "would",
+   "should"
+  ],
+  "text": "could, would ਤੇ should ਤਿੰਨਾਂ ਦੇ ਅਖੀਰ ’ਚ ‘ਉੱਡ’ ਬੋਲੋ। l ਲਿਖਿਆ ਹੁੰਦਾ ਏ, ਪਰ ਬੋਲਦੇ ਨਹੀਂ।",
+  "text_en": "Say ‘ਉੱਡ’ at the end of all three words: the l is written, but you don’t say it."
+ },
+ "yours": [
+  {
+   "ask": "ਆਪਣੇ ਕੰਮ ’ਤੇ ਕਿਸੇ ਤੋਂ ਮਦਦ ਚਾਹੀਦੀ ਹੋਵੇ, ਤਾਂ ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "What would you say if you needed someone at work to help you?",
+   "start": "Could you",
+   "needs": "A complete request with ‘Could you’ asking someone at work for help. ‘Please’ is optional.",
+   "example": "Could you help me, please?"
+  },
+  {
+   "ask": "ਜੇ ਫ਼ੋਨ ’ਤੇ ਤੁਹਾਨੂੰ ਕਿਸੇ ਦੀ ਗੱਲ ਸੁਣਾਈ ਨਾ ਦੇਵੇ, ਤਾਂ ਉਹੀ ਗੱਲ ਫੇਰ ਸੁਣਨ ਲਈ ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "If you didn’t hear what someone said on the phone, how would you ask them to say it again?",
+   "start": "Could you say",
+   "needs": "A complete request with ‘Could you’ asking the caller to repeat what they just said. ‘Please’ is optional.",
+   "example": "Could you say that again, please?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Could help me, please?",
+   "right": "Could you help me, please?",
+   "why": "ਜੀਹਨੂੰ ਮਦਦ ਲਈ ਆਖਦੇ ਓ, ਉਹਨੂੰ you ਕਹਿੰਦੇ ਓ। Could ਮਗਰੋਂ you ਕਹੋ।",
+   "why_en": "Say you after Could to show you’re asking the person you’re talking to."
+  },
+  {
+   "wrong": "Could you to open the door?",
+   "right": "Could you open the door?",
+   "why": "Could you ਤੋਂ ਪਿੱਛੇ ਸਿੱਧਾ open the door ਆਖੋ, ਵਿਚਾਲੇ to ਨਹੀਂ ਪਾਉਣਾ।",
+   "why_en": "Go straight from Could you to open the door, without putting to in between."
+  }
+ ],
+ "talk": "Amrita, play a neighbour as Navneet brings things in from the car. Let her ask you to open the front door, hold her bag while she takes off her shoes, and help her with a heavy box.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet smiles at her sister and holds out an open hand as her sister offers her a broad, shallow bowl."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet bends to lift a bulky box with one corner still on the ground. She looks up at her neighbour, who bends toward the other end."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Navneet gestures toward a closed front door and looks at her neighbour, who turns toward the door and reaches for its handle."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet reaches toward a bright blue cup with a large loop handle. Her coworker holds the cup by its base and moves it toward Navneet’s open hand."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet holds out a large shoulder bag by its strap. Her neighbour reaches to take it as Navneet balances on one foot, about to slip off her shoe."
+  }
+ ]
+}

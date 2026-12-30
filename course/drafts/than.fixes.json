@@ -1,0 +1,38 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਇੱਕ ਚੀਜ਼ ਦੂਜੀ ਨਾਲੋਂ ਵਧੀਆ ਏ ਜਾਂ ਸਸਤੀ ਏ।",
+  "better": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਇੱਕ ਚੀਜ਼ ਦੂਜੀ ਨਾਲੋਂ ਵਧੀਆ ਏ ਜਾਂ ਸਸਤੀ ਏ।",
+  "reason": "No change needed."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਤੱਕੜੀ ਸੋਚੋ, ਹਰ ਪੱਲੇ ’ਚ ਇੱਕ ਰੋਟੀ। ਜਿਹੜੀ ਰੋਟੀ ਵਧੀਆ ਲੱਗੇ, ਉਹਦਾ ਪੱਲਾ ਥੱਲੇ।",
+  "better": "ਤੱਕੜੀ ਦੇ ਦੋਹਾਂ ਪੱਲਿਆਂ ’ਚ ਇੱਕ-ਇੱਕ ਰੋਟੀ ਸੋਚੋ। ਵਧੀਆ ਰੋਟੀ ਵਾਲਾ ਪੱਲਾ ਥੱਲੇ।",
+  "reason": "More natural spoken Punjabi for picturing the two sides of a scale."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਥੱਲੇ ਵਾਲਾ ਪੱਲਾ ‘ਵੱਧ’ ਦੱਸਦਾ ਏ: cheap ਨਾਲ -er ਲਾਓ, ਲੰਮੇ ਲਫ਼ਜ਼ ਤੋਂ ਪਹਿਲਾਂ more ਲਾਓ, ਤੇ good ਦੀ ਥਾਂ better ਆਖੋ।",
+  "better": "ਥੱਲੇ ਵਾਲਾ ਪੱਲਾ ‘ਵੱਧ’ ਦੱਸਦਾ ਏ। cheap ਨਾਲ -er, ਲੰਮੇ ਲਫ਼ਜ਼ਾਂ ਅੱਗੇ ਅਕਸਰ more ਲਾਓ। good ਦੀ ਥਾਂ better ਆਖੋ।",
+  "reason": "ਅਕਸਰ avoids teaching that every long word takes more."
+ },
+ {
+  "path": "why.1.text_en",
+  "old": "The lower side shows ‘more’: add -er to cheap, put more before a long word, and say better instead of good.",
+  "better": "The lower side shows ‘more’: add -er to cheap, usually put more before long words, and say better instead of good.",
+  "reason": "The rule for long words is a useful guide, not an absolute rule."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਜਿੱਥੇ ਤੁਸੀਂ ਸਮਾਨ ਲੈਣ ਜਾਂਦੇ ਹੋ, ਉੱਥੇ ਜਾਣ ਲਈ ਬੱਸ ਸਸਤੀ ਪੈਂਦੀ ਏ ਜਾਂ ਟੈਕਸੀ?",
+  "better": "ਜਦੋਂ ਤੁਸੀਂ ਸੌਦਾ ਲੈਣ ਜਾਂਦੇ ਓ, ਬੱਸ ਸਸਤੀ ਪੈਂਦੀ ਏ ਜਾਂ ਟੈਕਸੀ?",
+  "reason": "ਸੌਦਾ ਲੈਣ is everyday Punjabi for grocery shopping, and the question is more direct."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਘਰ ਦੇ ਦੋ ਝੋਲੇ ਸੋਚੋ: ਸਮਾਨ ਲਿਆਉਣ ਲਈ ਕਿਹੜਾ ਵਧੀਆ ਏ?",
+  "better": "ਘਰ ਦੇ ਦੋ ਝੋਲੇ ਚੇਤੇ ਕਰੋ। ਸੌਦਾ ਲਿਆਉਣ ਲਈ ਕਿਹੜਾ ਵਧੀਆ ਏ?",
+  "reason": "ਚੇਤੇ ਕਰੋ sounds more natural than ਦੋ ਝੋਲੇ ਸੋਚੋ, and ਸੌਦਾ matches groceries."
+ }
+]

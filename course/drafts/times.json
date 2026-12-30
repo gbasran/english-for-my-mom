@@ -1,0 +1,114 @@
+{
+ "id": "times",
+ "step": 2,
+ "title": "ਦੱਸੋ, ਤੁਸੀਂ ਕਦੋਂ ਕੀ ਕਰਦੇ ਓ",
+ "title_en": "Say what you do and when",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਛੇ ਵਜੇ, ਸੋਮਵਾਰ ਨੂੰ ਜਾਂ ਸਵੇਰੇ ਕੀ ਕਰਦੇ ਓ।",
+ "goal_en": "You’ll be able to say what you do at six, on Monday, or in the morning.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਘੜੀ ’ਤੇ ਛੇ ਦੀ ਇੱਕੋ ਥਾਂ ਏ। ਕੈਲੰਡਰ ’ਚ ਸੋਮਵਾਰ ਦਾ ਇੱਕ ਖ਼ਾਨਾ ਏ। ਸਵੇਰ ਕਈ ਘੰਟਿਆਂ ਦੀ ਹੁੰਦੀ ਏ।",
+   "text_en": "Six has one spot on the clock. Monday has one square on the calendar, and the morning lasts several hours.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਘੜੀ ’ਤੇ ਬਿੰਦੀ ਹੋਵੇ ਤਾਂ at, ਕੈਲੰਡਰ ਦਾ ਖ਼ਾਨਾ ਹੋਵੇ ਤਾਂ on, ਤੇ ਸਵੇਰ ਵਰਗਾ ਲੰਮਾ ਵੇਲਾ ਹੋਵੇ ਤਾਂ in ਕਹੋ।",
+   "text_en": "In English, say at for the clock dot, on for the day’s square, and in for something inside a stretch of time like the morning.",
+   "show": "at · on · in"
+  },
+  {
+   "picture": "p1",
+   "text": "ਯਾਦ ਰੱਖੋ, ਬਿੰਦੀ: at six; ਖ਼ਾਨਾ: on Monday; ਲੰਮਾ ਵੇਲਾ: in the morning ਜਾਂ in June, ਯਾਨੀ ਜੂਨ ਦੇ ਮਹੀਨੇ ’ਚ।",
+   "text_en": "Remember: one dot, at six; one square, on Monday; a longer stretch, in the morning or in June.",
+   "show": "at six · on Monday · in the morning · in June"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I eat at six.",
+   "punjabi": "ਮੈਂ ਛੇ ਵਜੇ ਰੋਟੀ ਖਾਂਦੀ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I work on Monday.",
+   "punjabi": "ਮੈਂ ਸੋਮਵਾਰ ਨੂੰ ਕੰਮ ਕਰਦੀ ਹਾਂ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I walk in the morning.",
+   "punjabi": "ਮੈਂ ਸਵੇਰੇ ਸੈਰ ਕਰਦੀ ਹਾਂ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I walk at six on Monday.",
+   "punjabi": "ਮੈਂ ਸੋਮਵਾਰ ਨੂੰ ਛੇ ਵਜੇ ਸੈਰ ਕਰਦੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "at",
+  "sound": "ਐਟ",
+  "words": [
+   "at",
+   "cat",
+   "hat"
+  ],
+  "text": "at ਨੂੰ ਐਟ ਪੜ੍ਹੋ, ਜਿਵੇਂ cat (ਬਿੱਲੀ) ਤੇ hat (ਟੋਪੀ) ਦੇ ਅਖ਼ੀਰ ’ਚ ਸੁਣਦੇ ਹੋ।",
+  "text_en": "Read at with the same sound you hear at the end of cat and hat."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਰਾਤ ਦੀ ਰੋਟੀ ਕਿੰਨੇ ਵਜੇ ਖਾਂਦੇ ਹੋ?",
+   "ask_en": "What time do you eat dinner?",
+   "start": "I eat at",
+   "needs": "Use 'at' followed by a clock time to say when you eat dinner.",
+   "example": "I eat at six."
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਸਵੇਰੇ ਕੀ ਕਰਦੇ ਹੋ?",
+   "ask_en": "What do you do in the morning?",
+   "start": "In the morning, I",
+   "needs": "Say one thing you do and include 'in the morning', either at the start or at the end.",
+   "example": "In the morning, I walk."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I eat six.",
+   "right": "I eat at six.",
+   "why": "ਘੜੀ ’ਤੇ ਛੇ ਦੀ ਬਿੰਦੀ ਏ, ਤਾਂ ਹੀ at six ਕਹੋ।",
+   "why_en": "Six o’clock is one dot on the clock, so say at six."
+  },
+  {
+   "wrong": "I work in Monday.",
+   "right": "I work on Monday.",
+   "why": "ਕੈਲੰਡਰ ’ਚ ਸੋਮਵਾਰ ਦਾ ਖ਼ਾਨਾ ਏ, ਤਾਂ ਹੀ on Monday ਕਹੋ।",
+   "why_en": "Monday is one square on the calendar, so say on Monday."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are planning a walk together. Ask which day and what time, then check with “Do you mean in the morning?” Have Navneet say the whole plan back to you.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "No people, three large things side by side: a round clock at six with a bold dot at the bottom, a seven-square calendar strip with the second square marked ਸੋਮਵਾਰ and highlighted, and a wide gold band enclosing a sunrise."
+  },
+  {
+   "id": "p2",
+   "scene": "One person, two things: Navneet lifts a piece of roti to her mouth beside a large plain round clock, its long hand pointing straight up and its short hand pointing straight down."
+  },
+  {
+   "id": "p3",
+   "scene": "One person, two things: Navneet in her work apron sews at a large sewing machine. Beside her is a seven-square calendar strip with the second square marked ਸੋਮਵਾਰ and highlighted."
+  },
+  {
+   "id": "p4",
+   "scene": "One person, two things: Navneet takes a long step along a broad curved path. Ahead of her, a large golden sun is halfway over the horizon, with no clock or calendar in view."
+  },
+  {
+   "id": "p5",
+   "scene": "One person, two things: Navneet walks between a large round clock showing six and a seven-square calendar strip with the second square marked ਸੋਮਵਾਰ and highlighted."
+  }
+ ]
+}

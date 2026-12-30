@@ -1,0 +1,114 @@
+{
+ "id": "works",
+ "step": 2,
+ "title": "ਦੱਸੋ, ਉਹ ਕੀ ਕਰਦੀ ਏ",
+ "title_en": "Say what she does",
+ "goal": "ਤੁਸੀਂ ਕਿਸੇ ਹੋਰ ਬਾਰੇ ਦੱਸ ਸਕੋਗੇ: ਉਹ ਕਿੱਥੇ ਕੰਮ ਕਰਦੀ ਏ, ਕਿੱਥੇ ਜਾਂਦੀ ਏ ਤੇ ਉਹਦੇ ਕੋਲ ਕੀ ਏ।",
+ "goal_en": "You’ll be able to say where someone else works, where she goes, and what she has.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਡੱਬੇ ’ਤੇ ਨਿੱਕਾ ਜਿਹਾ ਨਿਸ਼ਾਨ ਹੋਵੇ ਤਾਂ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਡੱਬਾ ਕਿਹਦਾ ਏ।",
+   "text_en": "A little mark on a lunch box tells you whose it is.",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "I work, you work, ਪਰ she works। ਨਿੱਕਾ s ਦੱਸਦਾ ਏ ਕਿ ਗੱਲ ਮੇਰੀ ਜਾਂ ਤੁਹਾਡੀ ਨਹੀਂ, ਉਹਦੀ ਹੋ ਰਹੀ ਏ।",
+   "text_en": "I work, you work, but she works. The little s tells you we’re talking about her, not me or you.",
+   "show": "I work / you work / she works\nwork + s = works"
+  },
+  {
+   "picture": "p1",
+   "text": "ਗੱਲ ਕਿਸੇ ਇੱਕ ਹੋਰ ਜਣੇ ਦੀ ਹੋਵੇ ਤਾਂ ਅਖੀਰ ’ਤੇ ਨਿੱਕਾ s ਵੇਖੋ: work ਤੋਂ works, go ਤੋਂ goes, have ਤੋਂ has।",
+   "text_en": "When it’s one other person, look for the little s at the end: work becomes works, go becomes goes, and have becomes has.",
+   "show": "go + es = goes\nhave → has"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "She works here.",
+   "punjabi": "ਉਹ ਇੱਥੇ ਕੰਮ ਕਰਦੀ ਏ।",
+   "picture": "p2"
+  },
+  {
+   "english": "She has a dog.",
+   "punjabi": "ਉਹਦੇ ਕੋਲ ਕੁੱਤਾ ਏ।",
+   "picture": "p3"
+  },
+  {
+   "english": "She works at a shop.",
+   "punjabi": "ਉਹ ਦੁਕਾਨ ’ਤੇ ਕੰਮ ਕਰਦੀ ਏ।",
+   "picture": "p4"
+  },
+  {
+   "english": "Navneet goes to work by bus.",
+   "punjabi": "ਨਵਨੀਤ ਬੱਸ ਫੜ ਕੇ ਕੰਮ ’ਤੇ ਜਾਂਦੀ ਏ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "sh",
+  "sound": "ਸ਼",
+  "words": [
+   "she",
+   "shop",
+   "shirt"
+  ],
+  "text": "she, shop ਤੇ shirt (ਕਮੀਜ਼) ਦੇ ਸ਼ੁਰੂ ’ਚ sh ਵੇਖੋ ਤਾਂ ‘ਸ਼’ ਬੋਲੋ।",
+  "text_en": "When you see sh at the start of she, shop, and shirt, say the one sound ‘sh.’"
+ },
+ "yours": [
+  {
+   "ask": "ਆਪਣੀ ਕਿਸੇ ਸਹੇਲੀ ਬਾਰੇ ਸੋਚੋ: ਉਹ ਕਿੱਥੇ ਕੰਮ ਕਰਦੀ ਏ?",
+   "ask_en": "Think of a friend of yours: where does she work?",
+   "start": "She works",
+   "needs": "The answer must use works with she or the friend’s name and say where she works.",
+   "example": "She works at a shop."
+  },
+  {
+   "ask": "ਉਹ ਕੰਮ ’ਤੇ ਕਿਵੇਂ ਜਾਂਦੀ ਏ?",
+   "ask_en": "How does she get to work?",
+   "start": "She goes to",
+   "needs": "The answer must use goes with she or the friend’s name and say how she gets to work.",
+   "example": "She goes to work by bus."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "She work here.",
+   "right": "She works here.",
+   "why": "ਗੱਲ ਉਹਦੀ ਏ, ਇਸ ਲਈ work ਦੇ ਅਖੀਰ ’ਤੇ ਨਿੱਕਾ s ਲੱਗਦਾ ਏ।",
+   "why_en": "You’re talking about her, so work gets a little s at the end."
+  },
+  {
+   "wrong": "She have a dog.",
+   "right": "She has a dog.",
+   "why": "ਜਦੋਂ ਗੱਲ ਉਹਦੀ ਹੋਵੇ ਤਾਂ have ਦੀ ਥਾਂ has ਕਹਿੰਦੇ ਆਂ।",
+   "why_en": "When you’re talking about her, say has instead of have."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are waiting for the bus when a neighbour walks past with her dog. Ask Navneet to tell you about that one neighbour: what pet she has, where she works, and how she goes to work.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things. Navneet sets two broad lunch boxes side by side, then turns the one with a bright cloth loop on its handle so the loop faces us."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing. Amrita stands beside Navneet and gestures toward the spot where Navneet is working, leaning over a large sewing machine with one foot on its broad pedal."
+  },
+  {
+   "id": "p3",
+   "scene": "One person, one dog, and one thing. Navneet holds the broad loop of her dog’s leash as the dog leans against her leg and looks up at her."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing. Navneet wears a plain apron behind a shop checkout counter with a large built-in till. A customer faces her from the other side. Leave the till unmarked."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things. Navneet, still in her plain work apron, steps through the open door of an unmarked city bus with a large lunch bag tucked against her side."
+  }
+ ]
+}

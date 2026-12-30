@@ -1,0 +1,15 @@
+{
+  "name": "gall-baat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-force-exit",
+    "people": "node src/people.mjs",
+    "start": "npx wrangler@4.85.0 dev",
+    "deploy": "npx wrangler@4.85.0 deploy"
+  }
+}

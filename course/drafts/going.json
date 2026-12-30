@@ -1,0 +1,114 @@
+{
+ "id": "going",
+ "step": 4,
+ "title": "ਦੱਸੋ, ਅੱਗੇ ਕੀ ਕਰਨਾ ਹੈ",
+ "title_en": "Say what you’re going to do",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਨਾ ਮਿੱਥਿਆ ਹੈ।",
+ "goal_en": "You’ll be able to say what you’ve decided to do.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਤੁਸੀਂ ਬਾਹਰ ਜਾਣਾ ਮਿੱਥ ਲਿਆ। ਹੁਣ ਬੂਹੇ ਵੱਲ ਤੁਰ ਪਈਆਂ।",
+   "text_en": "You’ve decided to go out. Now you’re on your way to the door.",
+   "show": ""
+  },
+  {
+   "picture": "p5",
+   "text": "ਡਾਕਟਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਮਿੱਥ ਲਿਆ। ਤੁਰਨਾ ਤਾਂ ਨਹੀਂ ਪੈਂਦਾ। ਫੇਰ ਵੀ ਆਖੋ I am going to call the doctor.",
+   "text_en": "Calling the doctor is like that too: you’ve decided, but you don’t have to walk. In English, say I am going to call the doctor.",
+   "show": "I am going to"
+  },
+  {
+   "picture": "p5",
+   "text": "ਜੋ ਕਰਨਾ ਮਿੱਥ ਲਿਆ, I am going to ਨਾਲ ਦੱਸੋ। ਛੇਤੀ ਬੋਲਿਆਂ going to ਕਈ ਵਾਰ gonna ਸੁਣਦਾ ਹੈ।",
+   "text_en": "Say what you’ve decided to do with I am going to. In fast speech, going to can sound like gonna.",
+   "show": "going to → gonna"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I am going to cook.",
+   "punjabi": "ਮੈਂ ਖਾਣਾ ਬਣਾਉਣਾ ਹੈ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I am going to get dressed.",
+   "punjabi": "ਮੈਂ ਕੱਪੜੇ ਪਾਉਣੇ ਨੇ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I am going to take the bus.",
+   "punjabi": "ਮੈਂ ਬੱਸ ਫੜਨੀ ਹੈ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I am going to call the doctor.",
+   "punjabi": "ਮੈਂ ਡਾਕਟਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਹੈ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "oo",
+  "sound": "ਉ",
+  "words": [
+   "cook",
+   "look",
+   "book"
+  ],
+  "text": "cook (ਖਾਣਾ ਬਣਾਉਣਾ), look (ਵੇਖਣਾ) ਤੇ book (ਕਿਤਾਬ) ਵਿੱਚ oo ਨੂੰ ਛੋਟਾ ਜਿਹਾ ‘ਉ’ ਬੋਲੋ।",
+  "text_en": "In cook, look, and book, say oo with a short ‘ਉ’ sound."
+ },
+ "yours": [
+  {
+   "ask": "ਕੱਲ੍ਹ ਸਵੇਰੇ ਤੁਸੀਂ ਕੀ ਕਰਨਾ ਹੈ?",
+   "ask_en": "What are you going to do tomorrow morning?",
+   "start": "I am going to",
+   "needs": "Say what you are going to do tomorrow morning. Start with “I am going to” and name one thing you’ll do; you don’t have to repeat the time.",
+   "example": "I am going to cook."
+  },
+  {
+   "ask": "ਅੱਜ ਤੁਸੀਂ ਕਿਹਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਹੈ?",
+   "ask_en": "Who are you going to call today?",
+   "start": "I am going to",
+   "needs": "Start with “I am going to call” and say who you plan to call. You don’t have to say “today.”",
+   "example": "I am going to call the doctor."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I going to cook.",
+   "right": "I am going to cook.",
+   "why": "ਆਪਣੀ ਗੱਲ ਦੱਸਣ ਲਈ ਪਹਿਲਾਂ I am ਆਖੋ, ਫੇਰ going to cook।",
+   "why_en": "To say what you’re going to do, start with I am, then say going to cook."
+  },
+  {
+   "wrong": "I am going to calling the doctor.",
+   "right": "I am going to call the doctor.",
+   "why": "I am going to ਤੋਂ ਬਾਅਦ call ਆਖੋ, calling ਨਹੀਂ।",
+   "why_en": "After I am going to, say call, not calling."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are chatting at the door before she starts her day. Ask what she’s going to do at home, how she’s going to get to the shops, and who she’s going to call. Ask one question at a time and give her a moment to answer each with “I am going to.”",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet has picked up her bag and is taking a long step toward the open front door. Use broad stitched shapes, with a bright patch of daylight beyond the doorway."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet holds an empty cooking pot just above an unlit stove, ready to set it down. Keep the pot and stove large and leave the rest of the kitchen out."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet is still in her sleep clothes and holds up the shirt and trousers she’s about to put on. Show each piece of clothing as a large, distinct embroidered shape."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and one thing: Navneet stands at the open door of a city bus with one foot raised, ready to step up. Show the bus side-on in broad blocks of colour, with no markings."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one separate thing: Navneet sits with a phone still in her lap. Across a wide blank gap, show the doctor she’s about to call, recognizable by a white coat and a bold stethoscope shape."
+  }
+ ]
+}

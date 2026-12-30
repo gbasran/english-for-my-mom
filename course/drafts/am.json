@@ -1,0 +1,114 @@
+{
+ "id": "am",
+ "step": 0,
+ "title": "ਦੱਸੋ, ਤੁਸੀਂ ਕੌਣ ਓ",
+ "title_en": "Say who you are",
+ "goal": "ਤੁਸੀਂ ਆਪਣਾ ਨਾਂ ਦੱਸ ਸਕੋਗੇ ਤੇ ਆਪਣੇ ਟੱਬਰ ਦੇ ਕਿਸੇ ਜੀਅ ਨਾਲ ਜਾਂ ਉਹਦੇ ਬਾਰੇ ਛੋਟੀ ਜਿਹੀ ਗੱਲ ਕਰ ਸਕੋਗੇ।",
+ "goal_en": "You’ll be able to say your name and say something simple to or about someone in your family.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "‘ਮੈਂ ਨਵਨੀਤ ਹਾਂ’ ਤੇ ‘ਉਹ ਮੇਰੀ ਭੈਣ ਹੈ’ ਬੋਲ ਕੇ ਦੇਖੋ। ‘ਹਾਂ’ ਤੇ ‘ਹੈ’ ਅਖ਼ੀਰ ’ਚ ਆਉਂਦੇ ਨੇ।",
+   "text_en": "Try saying the Punjabi for “I am Navneet” and “She is my sister.” In Punjabi, ਹਾਂ and ਹੈ come at the end.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "I am Navneet ’ਚ am ਵਿਚਾਲੇ ਏ, ਜਿਵੇਂ ਕੱਪੜੇ ਦੇ ਦੋ ਟੋਟਿਆਂ ਵਿਚਾਲੇ ਟਾਂਕਾ। am ਕੱਢੋ ਤਾਂ ਗੱਲ ਨਹੀਂ ਜੁੜਦੀ।",
+   "text_en": "In “I am Navneet,” am goes in the middle, like a stitch joining two pieces of cloth. Take am out and the pieces don’t hold together.",
+   "show": "I am Navneet"
+  },
+  {
+   "picture": "p1",
+   "text": "ਆਪਣੇ ਲਈ I am, ਔਰਤ ਬਾਰੇ she is, ਤੇ ਕਿਸੇ ਨਾਲ ਗੱਲ ਕਰਦਿਆਂ you are, ਭਾਵੇਂ ਇੱਕ ਹੋਵੇ ਜਾਂ ਕਈ।",
+   "text_en": "Use I am for yourself, she is for a woman, and you are when talking to one person or several.",
+   "show": "I am   |   she is   |   you are"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I am cold.",
+   "punjabi": "ਮੈਨੂੰ ਠੰਢ ਲੱਗ ਰਹੀ ਏ।",
+   "picture": "p2"
+  },
+  {
+   "english": "You are next.",
+   "punjabi": "ਹੁਣ ਤੁਹਾਡੀ ਵਾਰੀ ਏ।",
+   "picture": "p3"
+  },
+  {
+   "english": "She is at the door.",
+   "punjabi": "ਉਹ ਬੂਹੇ ’ਤੇ ਏ।",
+   "picture": "p4"
+  },
+  {
+   "english": "You are both ready to go.",
+   "punjabi": "ਤੁਸੀਂ ਦੋਵੇਂ ਜਾਣ ਨੂੰ ਤਿਆਰ ਓ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "sh",
+  "sound": "ਸ਼",
+  "words": [
+   "she",
+   "shoe",
+   "shop"
+  ],
+  "text": "she (ਉਹ), shoe (ਜੁੱਤੀ) ਤੇ shop (ਦੁਕਾਨ) ਦੇ ਸ਼ੁਰੂ ’ਚ sh ਨੂੰ ‘ਸ਼’ ਬੋਲੋ।",
+  "text_en": "At the start of she, shoe, and shop, say sh as one sound, like ਸ਼."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਹਾਡਾ ਨਾਂ ਕੀ ਏ?",
+   "ask_en": "What’s your name?",
+   "start": "I am",
+   "needs": "Say I am followed by your own name. Keep am between I and the name.",
+   "example": "I am Navneet."
+  },
+  {
+   "ask": "ਆਪਣੇ ਟੱਬਰ ਦੀ ਕਿਸੇ ਔਰਤ ਦੀ ਫੋਟੋ ਚੇਤੇ ਕਰੋ। ਉਹ ਕੌਣ ਏ?",
+   "ask_en": "Think of a photo of a woman in your family. Who is she?",
+   "start": "She is",
+   "needs": "Say She is followed by her name or how she is related to you.",
+   "example": "She is Kiran."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I Navneet.",
+   "right": "I am Navneet.",
+   "why": "I ਤੇ Navneet ਨੂੰ ਜੋੜਨ ਲਈ ਵਿਚਾਲੇ am ਚਾਹੀਦਾ ਏ।",
+   "why_en": "Put am in the middle to join I and Navneet."
+  },
+  {
+   "wrong": "You is next.",
+   "right": "You are next.",
+   "why": "ਇੱਕ ਜਣੇ ਨਾਲ ਗੱਲ ਕਰੋ ਤਾਂ ਵੀ you ਦੇ ਨਾਲ are ਆਉਂਦਾ ਏ।",
+   "why_en": "Use are with you even when you’re talking to just one person."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are helping with family photos at a community centre. Ask Navneet to introduce herself, then point to the woman in the doorway and ask Navneet where she is. Take turns calling people up for a photo: say “You are next” to one person, then say it to a pair.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Show no people and three large things: two broad cloth patches and one thick loop of thread. The patches meet edge to edge, and the single stitch visibly holds them together."
+  },
+  {
+   "id": "p2",
+   "scene": "Show one person and one thing: Navneet beside a wide window. She hunches her shoulders and hugs herself tightly, with a broad white bank of snow visible through the window."
+  },
+  {
+   "id": "p3",
+   "scene": "Show two people and one thing: Amrita and Navneet at a broad counter. From behind it, Amrita beckons Navneet forward with an open hand; Navneet is just stepping up to take her turn."
+  },
+  {
+   "id": "p4",
+   "scene": "Show two people and one thing: Navneet, Amrita, and a wide-open door. Navneet stands well to one side and points toward Amrita, who has stopped right on the threshold and is looking in."
+  },
+  {
+   "id": "p5",
+   "scene": "Show two people and one thing: Navneet and Amrita in their outdoor coats with one big suitcase. Amrita grips the handle, and both women look toward the viewer, poised to set off together."
+  }
+ ]
+}

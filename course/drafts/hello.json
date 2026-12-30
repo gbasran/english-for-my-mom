@@ -1,0 +1,114 @@
+{
+ "id": "hello",
+ "step": 8,
+ "title": "ਫ਼ੋਨ ’ਤੇ ਗੱਲ ਕਿਵੇਂ ਸ਼ੁਰੂ ਕਰੀਏ",
+ "title_en": "How to start a phone call",
+ "goal": "ਤੁਸੀਂ ਫ਼ੋਨ ’ਤੇ ਆਪਣਾ ਨਾਂ ਦੱਸ ਕੇ ਨਾਲ ਹੀ ਦੱਸ ਸਕੋਗੀਆਂ ਕਿ ਫ਼ੋਨ ਕਿਉਂ ਕੀਤਾ ਹੈ।",
+ "goal_en": "You’ll be able to say your name on the phone and tell the person right away why you’re calling.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਫ਼ੋਨ ’ਤੇ ਅਗਲੇ ਦੀ ਆਵਾਜ਼ ਤਾਂ ਸੁਣਦੀ ਹੈ, ਪਰ ਉਹ ਦਿਸਦਾ ਨਹੀਂ।",
+   "text_en": "On the phone, you can hear the other person, but you can’t see them.",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "ਅਗਲੇ ਨੂੰ ਤੁਸੀਂ ਦਿਸਦੀਆਂ ਨਹੀਂ, ਸੋ ਫ਼ੋਨ ’ਤੇ ਆਪਣਾ ਨਾਂ ਇੰਝ ਦੱਸੋ, Hi, this is Navneet.",
+   "text_en": "The other person can’t see you, so to tell them who’s calling, say, Hi, this is Navneet.",
+   "show": "Hi, this is Navneet."
+  },
+  {
+   "picture": "p3",
+   "text": "ਪਹਿਲਾਂ This is ਨਾਲ ਆਪਣਾ ਨਾਂ ਦੱਸੋ, ਫੇਰ I am calling about ਨਾਲ ਦੱਸੋ ਕਿ ਫ਼ੋਨ ਕਿਉਂ ਕੀਤਾ।",
+   "text_en": "First say your name with This is, then say why you’re calling with I am calling about.",
+   "show": "This is … | I am calling about …"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Hi, this is Navneet.",
+   "punjabi": "ਹੈਲੋ, ਮੈਂ ਨਵਨੀਤ ਬੋਲ ਰਹੀ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I am calling about my car.",
+   "punjabi": "ਮੈਂ ਆਪਣੀ ਗੱਡੀ ਬਾਰੇ ਫ਼ੋਨ ਕੀਤਾ ਹੈ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I am calling about my appointment.",
+   "punjabi": "ਮੈਂ ਆਪਣੀ ਅਪਾਇੰਟਮੈਂਟ ਬਾਰੇ ਫ਼ੋਨ ਕੀਤਾ ਹੈ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I am calling about the kitchen sink.",
+   "punjabi": "ਮੈਂ ਰਸੋਈ ਦੇ ਸਿੰਕ ਬਾਰੇ ਫ਼ੋਨ ਕੀਤਾ ਹੈ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ar",
+  "sound": "ਆਰ",
+  "words": [
+   "car",
+   "far",
+   "park"
+  ],
+  "text": "ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਵਿੱਚ ਜਿੱਥੇ ar ਦਿਸੇ, ਉੱਥੇ ‘ਆਰ’ ਪੜ੍ਹੋ।",
+  "text_en": "In these three words, read ar like the end of car."
+ },
+ "yours": [
+  {
+   "ask": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਆਪਣਾ ਨਾਂ ਕਿਵੇਂ ਦੱਸੋਗੀਆਂ?",
+   "ask_en": "How will you say your name on the phone?",
+   "start": "Hi, this is",
+   "needs": "Say “Hi, this is” followed by your own name.",
+   "example": "Hi, this is Navneet."
+  },
+  {
+   "ask": "ਜੇ ਤੁਸੀਂ ਅੱਜ ਕਿਤੇ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਕਿਵੇਂ ਦੱਸੋਗੀਆਂ ਕਿ ਫ਼ੋਨ ਕਾਹਦੇ ਲਈ ਕੀਤਾ?",
+   "ask_en": "If you made a call today, how would you say what you’re calling about?",
+   "start": "I am calling about",
+   "needs": "Say “I am calling about” followed by something from your own life that you could call about.",
+   "example": "I am calling about my appointment."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Hi, I am Navneet.",
+   "right": "Hi, this is Navneet.",
+   "why": "ਫ਼ੋਨ ’ਤੇ ਆਪਣਾ ਨਾਂ ਦੱਸਣ ਵੇਲੇ ਆਮ ਕਰਕੇ this is ਕਹਿੰਦੇ ਨੇ।",
+   "why_en": "On the phone, people usually say “this is” before their name."
+  },
+  {
+   "wrong": "I am calling my appointment.",
+   "right": "I am calling about my appointment.",
+   "why": "I am calling ਪਿੱਛੋਂ about ਕਹੋ, ਫੇਰ ਦੱਸੋ ਕਾਹਦੇ ਬਾਰੇ।",
+   "why_en": "Say “about” after “I am calling” in this example."
+  }
+ ],
+ "talk": "Navneet has two quick calls to make before work. Amrita, answer first at the garage and then at the clinic, giving Navneet time to say her name and why she’s calling each time.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and one thing: Amrita holds a phone to her ear and tilts her head as she listens. Leave the stitched space across from her empty."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and one thing: Navneet smiles into her phone and rests her free hand on her chest as she introduces herself, against a plain stitched background."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet holds a phone to her ear as she looks at her parked car. The car’s raised hood makes one bold shape."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet talks on her phone while pointing to a large wall calendar. The calendar has a few big empty squares, with just one square filled with colour."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet holds her phone to her ear beside a kitchen sink with a curved tap and a broad ribbon of water spilling over the rim."
+  }
+ ]
+}

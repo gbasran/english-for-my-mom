@@ -1,0 +1,114 @@
+{
+ "id": "went",
+ "step": 5,
+ "title": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਦੱਸੋ",
+ "title_en": "Talk about yesterday",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕੱਲ੍ਹ ਤੁਸੀਂ ਕਿੱਥੇ ਗਏ ਸੀ, ਕੀ ਖਾਧਾ ਸੀ ਤੇ ਕੀ ਖਰੀਦਿਆ ਸੀ।",
+ "goal_en": "You’ll be able to say in English where you went, what you ate, and what you bought yesterday.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "‘ਮੈਂ ਰੋਜ਼ ਜਾਂਦੀ ਹਾਂ’ ਤੇ ‘ਮੈਂ ਕੱਲ੍ਹ ਗਈ ਸੀ’, ਜਾਣਾ ਉਹੀ ਹੈ, ਪਰ ‘ਜਾਂਦੀ’ ਦੀ ਥਾਂ ‘ਗਈ’ ਆ ਗਿਆ।",
+   "text_en": "In Punjabi, you say ਜਾਂਦੀ when you go every day and ਗਈ when you went yesterday. The going is the same, but the word changes.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ go ਦੀ ਥਾਂ went ਸੁਣ ਕੇ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਗੱਲ ਬੀਤੇ ਵੇਲੇ ਦੀ ਹੈ।",
+   "text_en": "English does the same thing: when someone hears went instead of go, they know the trip already happened.",
+   "show": "go → went"
+  },
+  {
+   "picture": "p1",
+   "text": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਲਈ ਇਹ ਪੁਰਾਣੇ ਲਫ਼ਜ਼ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਚੇਤੇ ਰੱਖੋ: go ਦੀ ਥਾਂ went, eat ਦੀ ਥਾਂ ate, buy ਦੀ ਥਾਂ bought।",
+   "text_en": "For yesterday, learn these old words one at a time: went instead of go, ate instead of eat, and bought instead of buy.",
+   "show": "go → went · eat → ate · buy → bought"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I went home.",
+   "punjabi": "ਮੈਂ ਘਰ ਗਈ ਸੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I ate an apple.",
+   "punjabi": "ਮੈਂ ਇੱਕ ਸੇਬ ਖਾਧਾ ਸੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I bought some milk.",
+   "punjabi": "ਮੈਂ ਦੁੱਧ ਖਰੀਦਿਆ ਸੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I went to the park.",
+   "punjabi": "ਮੈਂ ਪਾਰਕ ਗਈ ਸੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "en",
+  "sound": "ਐਨ",
+  "words": [
+   "went",
+   "ten",
+   "pen"
+  ],
+  "text": "went, ten (ਦਸ) ਤੇ pen (ਪੈੱਨ) ਵਿੱਚ en ਨੂੰ ‘ਐਨ’ ਪੜ੍ਹੋ।",
+  "text_en": "In went, ten (the number), and pen (for writing), read en with a short ‘eh’ followed by ‘n’."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਕੱਲ੍ਹ ਕਿੱਥੇ ਗਏ ਸੀ?",
+   "ask_en": "Where did you go yesterday?",
+   "start": "I went",
+   "needs": "Use 'I went' and say where you went. You do not need to say 'yesterday' again.",
+   "example": "I went to work."
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਕੱਲ੍ਹ ਕੀ ਖਾਧਾ ਸੀ?",
+   "ask_en": "What did you eat yesterday?",
+   "start": "I ate",
+   "needs": "Use 'I ate' and name something you ate. You do not need to say 'yesterday' again.",
+   "example": "I ate an apple."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I go home yesterday.",
+   "right": "I went home yesterday.",
+   "why": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਹੈ, ਇਸ ਲਈ go ਦੀ ਥਾਂ went ਕਹੋ।",
+   "why_en": "It happened yesterday, so say went instead of go."
+  },
+  {
+   "wrong": "I buyed some milk.",
+   "right": "I bought some milk.",
+   "why": "ਕੱਲ੍ਹ ਦੀ ਗੱਲ ਕਰਦਿਆਂ buy ਦੀ ਥਾਂ bought ਕਹੋ। ਇਹ ਚੇਤੇ ਰੱਖੋ।",
+   "why_en": "When talking about yesterday, say bought instead of buy. Remember that."
+  }
+ ],
+ "talk": "Amrita and Navneet are having tea the morning after Navneet went shopping. Amrita asks in Punjabi where Navneet went, what she bought, and what she ate when she got home. Ask one question at a time and let Navneet answer in English with 'I went …', 'I bought …', or 'I ate …'.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: back from the shop, Navneet holds up a full grocery bag for Amrita to see. Amrita leans toward Navneet to listen. Make the bag one broad embroidered shape."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and one thing: Navneet steps through the open front door of her house, with one foot already inside. Show the house as one large shape with a low roof and a welcoming open doorway."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and one thing: show Navneet from the shoulders up, taking a bite of a big red apple. Give the apple a clear leaf and a broad pale bite mark."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people at a checkout: Navneet pays the cashier with a bank card as the cashier hands her a blue-and-white milk carton. Show the counter as a flat band of colour."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet walks across the grass toward a broad park bench under a spreading maple tree. Leave open green space around her so the bench and tree stand out."
+  }
+ ]
+}

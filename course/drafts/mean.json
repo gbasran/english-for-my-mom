@@ -1,0 +1,114 @@
+{
+ "id": "mean",
+ "step": 1,
+ "title": "ਸੁਣੀ ਗੱਲ ਪੱਕੀ ਕਰੋ",
+ "title_en": "Check What You Heard",
+ "goal": "ਤੁਸੀਂ Do you mean ਕਹਿ ਕੇ ਪੁੱਛ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਗੱਲ ਠੀਕ ਸਮਝੀ ਏ ਜਾਂ ਨਹੀਂ।",
+ "goal_en": "You’ll be able to say Do you mean to check that you understood right.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਘਰੇ ਕੋਈ ਆਖੇ, ‘ਉੱਪਰ ਵਾਲਾ ਖੋਲ੍ਹ ਦਿਓ।’ ਤੁਸੀਂ ਹੇਠਲੇ ਪੱਲੇ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰ ਕੇ ਪੁੱਛਦੇ ਓ, ‘ਇਹ ਵਾਲਾ?’",
+   "text_en": "At home, someone says, ‘Open the top one.’ You point to the lower door and ask, ‘This one?’",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ Do you mean ਕਹੋ, ਫੇਰ ਜੋ ਸਮਝ ਆਇਆ ਉਹ ਕਹੋ। ਜੇ ਗੱਲ ਹੋਰ ਸੀ, ਸਾਹਮਣੇ ਵਾਲਾ ਝੱਟ ਦੱਸ ਦੇਵੇਗਾ।",
+   "text_en": "In English, say Do you mean, then say what you understood. If they meant something else, they’ll tell you right away.",
+   "show": "Do you mean"
+  },
+  {
+   "picture": "p2",
+   "text": "ਜੋ ਸਮਝ ਆਇਆ, ਉਹੀ ਪੁੱਛ ਲਓ: Do you mean tea?",
+   "text_en": "Say back what you understood as a question: Do you mean tea?",
+   "show": "Do you mean tea?"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Do you mean tea?",
+   "punjabi": "ਤੁਸੀਂ ਚਾਹ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+   "picture": "p2"
+  },
+  {
+   "english": "Do you mean this seat?",
+   "punjabi": "ਤੁਸੀਂ ਇਸ ਕੁਰਸੀ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+   "picture": "p3"
+  },
+  {
+   "english": "Do you mean the red bag?",
+   "punjabi": "ਤੁਸੀਂ ਲਾਲ ਬੈਗ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+   "picture": "p4"
+  },
+  {
+   "english": "Do you mean the milk in the fridge?",
+   "punjabi": "ਫਰਿੱਜ ਵਾਲੇ ਦੁੱਧ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ea",
+  "sound": "ਈ",
+  "words": [
+   "mean",
+   "tea",
+   "seat"
+  ],
+  "text": "mean, tea ਤੇ seat ’ਚ ea ਨੂੰ ਈ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In mean, tea, and seat, read ea like the long ee sound."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਹਾਡੇ ਘਰੇ ਕੋਈ ਫਰਿੱਜ ’ਚੋਂ ਕੁਝ ਮੰਗੇ ਤੇ ਤੁਹਾਨੂੰ ਲੱਗੇ ਕਿ ਉਹਨੇ ਦੁੱਧ ਮੰਗਿਆ ਏ, ਤਾਂ ਤੁਸੀਂ ਕਿਵੇਂ ਪੁੱਛੋਗੇ?",
+   "ask_en": "At home, someone asks for something from the fridge and you think they asked for milk. What would you say to check?",
+   "start": "Do you mean",
+   "needs": "Say Do you mean and ask about milk. The words in the fridge are optional.",
+   "example": "Do you mean the milk?"
+  },
+  {
+   "ask": "ਆਪਣੇ ਕਿਸੇ ਬੈਗ ਬਾਰੇ ਸੋਚੋ। ਜੇ ਤੁਹਾਨੂੰ ਲੱਗੇ ਕਿ ਕੋਈ ਉਹੀ ਬੈਗ ਮੰਗ ਰਿਹਾ ਏ, ਤਾਂ ਤੁਸੀਂ ਕਿਵੇਂ ਪੁੱਛੋਗੇ?",
+   "ask_en": "Think of a bag you own. If you think someone is asking for that bag, what would you say to check?",
+   "start": "Do you mean",
+   "needs": "Say Do you mean and make clear which bag you think they want, either by pointing and saying this bag or by naming a detail such as its colour.",
+   "example": "Do you mean this bag?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Do mean tea?",
+   "right": "Do you mean tea?",
+   "why": "ਤੁਸੀਂ ਸਾਹਮਣੇ ਵਾਲੇ ਦੀ ਗੱਲ ਪੱਕੀ ਕਰ ਰਹੇ ਓ, ਇਸ ਲਈ Do ਤੋਂ ਬਾਅਦ you ਵੀ ਕਹੋ।",
+   "why_en": "You’re checking what the other person meant, so say you after Do."
+  },
+  {
+   "wrong": "Are you mean the red bag?",
+   "right": "Do you mean the red bag?",
+   "why": "ਗੱਲ ਪੱਕੀ ਕਰਨ ਲਈ Are you mean ਨਹੀਂ, Do you mean ਕਹੋ।",
+   "why_en": "To check, say Do you mean, not Are you mean."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are getting tea ready for a break at work. Ask for tea, point out a seat, and ask for the milk, leaving room each time for Navneet to check with Do you mean. Confirm some guesses, but gently correct one so she can check again.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet touches the lower door of a tall kitchen cupboard and looks at Amrita for a nod. Amrita gently shakes her head and points to the upper door. Use broad stitched shapes."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet holds up a clear cup of amber tea, looking at Amrita with raised eyebrows before handing it over. A broad curl of steam rises above the cup in flat embroidery."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Amrita gestures toward an empty chair. Navneet puts a hand on the chair back and glances at Amrita to check before sitting. Show the chair in one broad patch of stitching."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet reaches toward a red shopping bag beside a blue one, pausing to look back at someone out of view. Make the two bags bold, solid blocks of stitched colour."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet stands at an open fridge and touches the handle of a clear jug full of white milk on its shelf. She looks back before taking it. Keep the stitched shapes large."
+  }
+ ]
+}

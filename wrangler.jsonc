@@ -1,0 +1,15 @@
+{
+  "name": "my-english-teacher",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "assets": { "directory": "./web", "binding": "ASSETS", "run_worker_first": ["/api/*", "/live", "/say/*"], "not_found_handling": "none" },
+  "durable_objects": { "bindings": [{ "name": "HOUSE", "class_name": "House" }] },
+  "ratelimits": [{ "name": "DOOR", "namespace_id": "4101", "simple": { "limit": 20, "period": 60 } }, { "name": "ROOMS", "namespace_id": "4102", "simple": { "limit": 300, "period": 60 } }],
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["House"] }],
+  "vars": { "MONTHLY_CREDITS": "90", "MONTHLY_DOLLARS": "20" }
+  // Secrets, set once and never written here: OPENAI_KEY, GEMINI_API_KEY and ADMIN_KEY
+}

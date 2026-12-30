@@ -1,0 +1,50 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਫ਼ੋਨ ’ਤੇ ਆਪਣਾ ਨਾਂ ਦੱਸ ਕੇ ਨਾਲ ਹੀ ਦੱਸ ਸਕੋਗੇ ਕਿ ਫ਼ੋਨ ਕਿਉਂ ਕੀਤਾ ਹੈ।",
+  "better": "ਤੁਸੀਂ ਫ਼ੋਨ ’ਤੇ ਆਪਣਾ ਨਾਂ ਦੱਸ ਕੇ ਨਾਲ ਹੀ ਦੱਸ ਸਕੋਗੀਆਂ ਕਿ ਫ਼ੋਨ ਕਿਉਂ ਕੀਤਾ ਹੈ।",
+  "reason": "Use the respectful feminine form for the learner."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਅਗਲੇ ਦੀ ਆਵਾਜ਼ ਸੁਣਦੇ ਹੋ, ਪਰ ਉਹ ਤੁਹਾਨੂੰ ਦਿਸਦਾ ਨਹੀਂ।",
+  "better": "ਫ਼ੋਨ ’ਤੇ ਅਗਲੇ ਦੀ ਆਵਾਜ਼ ਤਾਂ ਸੁਣਦੀ ਹੈ, ਪਰ ਉਹ ਦਿਸਦਾ ਨਹੀਂ।",
+  "reason": "More natural spoken Punjabi; avoids addressing the woman as a man."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਅਗਲੇ ਨੂੰ ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ, ਤਾਂ ਆਪਣਾ ਨਾਂ ਦੱਸਣ ਲਈ ਇੰਗਲਿਸ਼ ਵਿੱਚ ਕਹੋ, Hi, this is Navneet.",
+  "better": "ਅਗਲੇ ਨੂੰ ਤੁਸੀਂ ਦਿਸਦੀਆਂ ਨਹੀਂ, ਸੋ ਫ਼ੋਨ ’ਤੇ ਆਪਣਾ ਨਾਂ ਇੰਝ ਦੱਸੋ, Hi, this is Navneet.",
+  "reason": "ਦਿਸਦੀਆਂ is the respectful feminine form. ਇੰਝ ਦੱਸੋ sounds more natural here."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਆਪਣਾ ਨਾਂ ਕਿਵੇਂ ਦੱਸੋਗੇ?",
+  "better": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਆਪਣਾ ਨਾਂ ਕਿਵੇਂ ਦੱਸੋਗੀਆਂ?",
+  "reason": "Use the respectful feminine form."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਜੇ ਤੁਸੀਂ ਅੱਜ ਕਿਸੇ ਕੰਮ ਲਈ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਕਿਵੇਂ ਦੱਸੋਗੇ ਕਿ ਫ਼ੋਨ ਕਾਹਦੇ ਲਈ ਕੀਤਾ?",
+  "better": "ਜੇ ਤੁਸੀਂ ਅੱਜ ਕਿਤੇ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਕਿਵੇਂ ਦੱਸੋਗੀਆਂ ਕਿ ਫ਼ੋਨ ਕਾਹਦੇ ਲਈ ਕੀਤਾ?",
+  "reason": "Use the respectful feminine form and avoid repeating ਲਈ unnecessarily."
+ },
+ {
+  "path": "slips.0.why_en",
+  "old": "On the phone, this is is the usual way to give your name.",
+  "better": "On the phone, people usually say “this is” before their name.",
+  "reason": "Make the English phrase stand out so the two consecutive instances of “is” do not confuse the learner."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਜਿਸ ਗੱਲ ਲਈ ਫ਼ੋਨ ਕੀਤਾ ਹੈ, ਉਹ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ about ਬੋਲੋ।",
+  "better": "I am calling ਪਿੱਛੋਂ about ਕਹੋ, ਫੇਰ ਦੱਸੋ ਕਾਹਦੇ ਬਾਰੇ।",
+  "reason": "Show exactly where about goes in the expression being practised, without suggesting every reason for calling needs about."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "Say about before you tell them what you’re calling about.",
+  "better": "Say “about” after “I am calling” in this example.",
+  "reason": "Keep the advice specific to this example. English also allows other ways to explain why you’re calling."
+ }
+]

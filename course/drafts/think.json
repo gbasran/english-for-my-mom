@@ -1,0 +1,114 @@
+{
+ "id": "think",
+ "step": 1,
+ "title": "ਸੋਚਣ ਲਈ ਥੋੜ੍ਹਾ ਵੇਲਾ ਲਓ",
+ "title_en": "Take a Moment to Think",
+ "goal": "ਜਦੋਂ ਜਵਾਬ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਥੋੜ੍ਹਾ ਸੋਚਣਾ ਹੋਵੇ, ਤੁਸੀਂ ਕਹਿ ਸਕੋਗੀਆਂ, “Let me think for a moment.”",
+ "goal_en": "When you need a little time before you answer, you’ll be able to say, “Let me think for a moment.”",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਘਰੇ ਕੋਈ ਕੁਝ ਪੁੱਛੇ ਤੇ ਤੁਸੀਂ ਚੁੱਪ ਰਹੋ, ਤਾਂ ਉਹ ਸੋਚੇ, ‘ਮੇਰੀ ਗੱਲ ਸੁਣੀ ਵੀ ਕਿ ਨਹੀਂ?’",
+   "text_en": "At home, if someone asks you something and you go quiet, they might wonder, “Did you hear me?”",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ Let me think ਕਹੋ। ਅਗਲੇ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਤੁਸੀਂ ਸੁਣ ਲਿਆ ਤੇ ਹੁਣ ਸੋਚ ਰਹੀਆਂ ਹੋ।",
+   "text_en": "In English, say “Let me think.” The other person knows you heard them and are thinking.",
+   "show": "Let me think"
+  },
+  {
+   "picture": "p4",
+   "text": "ਜਵਾਬ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਥੋੜ੍ਹਾ ਵੇਲਾ ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ ਆਰਾਮ ਨਾਲ ਕਹੋ, Let me think for a moment.",
+   "text_en": "When you need a little time before you answer, just say, “Let me think for a moment.”",
+   "show": "Let me think for a moment."
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Let me think.",
+   "punjabi": "ਮੈਂ ਜ਼ਰਾ ਸੋਚ ਲਵਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "Let me think about it.",
+   "punjabi": "ਮੈਂ ਇਹਦੇ ਬਾਰੇ ਸੋਚ ਲਵਾਂ।",
+   "picture": "p3"
+  },
+  {
+   "english": "Let me think for a moment.",
+   "punjabi": "ਮੈਨੂੰ ਥੋੜ੍ਹਾ ਜਿਹਾ ਸੋਚ ਲੈਣ ਦਿਓ।",
+   "picture": "p4"
+  },
+  {
+   "english": "Let me think about it for a moment.",
+   "punjabi": "ਮੈਨੂੰ ਇਹਦੇ ਬਾਰੇ ਥੋੜ੍ਹਾ ਜਿਹਾ ਸੋਚ ਲੈਣ ਦਿਓ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ink",
+  "sound": "ਇੰਕ",
+  "words": [
+   "think",
+   "pink",
+   "drink"
+  ],
+  "text": "think (ਸੋਚਣਾ), pink (ਗੁਲਾਬੀ) ਤੇ drink (ਪੀਣਾ) ਦੇ ਅਖੀਰ ’ਚ ink ਨੂੰ ‘ਇੰਕ’ ਪੜ੍ਹੋ।",
+  "text_en": "The last three letters in think, pink, and drink all sound like ink."
+ },
+ "yours": [
+  {
+   "ask": "ਘਰੇ ਕੋਈ ਪੁੱਛੇ ਕਿ ਤੁਸੀਂ ਚਾਬੀਆਂ ਕਿੱਥੇ ਰੱਖੀਆਂ ਨੇ ਤੇ ਤੁਹਾਨੂੰ ਯਾਦ ਕਰਨ ਲਈ ਥੋੜ੍ਹਾ ਵੇਲਾ ਚਾਹੀਦਾ ਹੋਵੇ, ਤਾਂ ਕੀ ਕਹੋਗੀਆਂ?",
+   "ask_en": "Someone at home asks where you put the keys. What do you say if you need a moment to remember?",
+   "start": "Let me think",
+   "needs": "Say “Let me think” to ask for time before answering; “for a moment” can make the short wait clear.",
+   "example": "Let me think for a moment."
+  },
+  {
+   "ask": "ਤੁਹਾਡੀ ਸਹੇਲੀ ਪੁੱਛੇ ਕਿ ਤੁਸੀਂ ਕਦੋਂ ਮਿਲ ਸਕਦੀਆਂ ਹੋ ਤੇ ਪਹਿਲਾਂ ਥੋੜ੍ਹਾ ਸੋਚਣਾ ਪਵੇ, ਤਾਂ ਤੁਸੀਂ ਕੀ ਕਹੋਗੀਆਂ?",
+   "ask_en": "Your friend asks when you can meet. What do you say if you need a little time to think?",
+   "start": "Let me think",
+   "needs": "Say “Let me think” before giving a time to meet; use “about it” to show you’re thinking about the plan.",
+   "example": "Let me think about it for a moment."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Let think for a moment.",
+   "right": "Let me think for a moment.",
+   "why": "me ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਤੁਸੀਂ ਆਪਣੇ ਲਈ ਥੋੜ੍ਹਾ ਵੇਲਾ ਮੰਗ ਰਹੀਆਂ ਹੋ।",
+   "why_en": "Saying “me” makes it clear that you’re asking for a little time for yourself."
+  },
+  {
+   "wrong": "Let me think for moment.",
+   "right": "Let me think for a moment.",
+   "why": "ਜਿਵੇਂ ਤੁਸੀਂ ‘ਇੱਕ ਮਿੰਟ’ ਕਹਿੰਦੀਆਂ ਹੋ, ਉਵੇਂ ਥੋੜ੍ਹਾ ਵੇਲਾ ਮੰਗਣ ਲਈ ‘a moment’ ਇਕੱਠਾ ਕਹੋ।",
+   "why_en": "Just as you say “one minute” in Punjabi, say “a moment” together when you ask for a little time."
+  }
+ ],
+ "talk": "Amrita, pretend you’re a friend planning to come over. Ask Navneet when to come, what to bring, and where to park, one question at a time and in Punjabi if needed. Each time, let her say “Let me think for a moment,” then give her a quiet moment before she answers.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet and her sister face each other over a large mixing bowl. Navneet looks down silently; her sister leans forward with raised eyebrows, unsure whether Navneet heard her."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: a coworker holds up a key for Navneet to recognize. Navneet looks up in thought and lifts one finger toward her coworker, who relaxes and waits."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: a friend holds out a broad winter coat for Navneet to take. Navneet studies the coat with one hand at her chin and the other palm gently raised."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet and Amrita face each other beside a plain round clock. Navneet lifts one finger with a calm smile and looks up thoughtfully; Amrita settles back to wait."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: a neighbour offers Navneet a tall potted plant. Navneet looks it over, tilts her head in thought, and holds up one finger before deciding whether to take it."
+  }
+ ]
+}

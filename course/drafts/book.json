@@ -1,0 +1,114 @@
+{
+ "id": "book",
+ "step": 8,
+ "title": "ਫ਼ੋਨ ’ਤੇ ਮਿਲਣ ਦਾ ਟਾਈਮ ਲਓ",
+ "title_en": "Book an appointment by phone",
+ "goal": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਮਿਲਣ ਦਾ ਟਾਈਮ ਮੰਗ ਸਕੋਗੇ, ਦੱਸ ਸਕੋਗੇ ਕਿ ਕਦੋਂ ਆ ਸਕਦੀਆਂ ਹੋ ਤੇ ਪੱਕਾ ਹੋਇਆ ਦਿਨ ਤੇ ਟਾਈਮ ਦੁਹਰਾ ਸਕੋਗੇ।",
+ "goal_en": "You’ll be able to ask for an appointment by phone, say when you can come, and repeat the day and time you agree on.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਜਦੋਂ ਕਿਸੇ ਨੂੰ ਘਰੇ ਰੋਟੀ ’ਤੇ ਸੱਦਦੀਆਂ ਹੋ, ਪਹਿਲਾਂ ਰੋਟੀ ਦੀ ਗੱਲ ਕਰਦੀਆਂ ਹੋ, ਫੇਰ ਪੁੱਛਦੀਆਂ ਹੋ ਕਦੋਂ ਆ ਸਕਦੇ ਨੇ।",
+   "text_en": "When you invite someone over for a meal, you tell them what it’s for, then ask when they can come.",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "ਪਹਿਲਾਂ appointment ਮੰਗੋ। ਫੇਰ ਦੱਸੋ ਕਦੋਂ ਆ ਸਕਦੀਆਂ ਹੋ। ਪੱਕਾ ਹੋਇਆ ਟਾਈਮ ਦੁਹਰਾਓ ਤਾਂ ਜੋ ਦੋਵਾਂ ਨੂੰ ਇੱਕੋ ਟਾਈਮ ਯਾਦ ਰਹੇ।",
+   "text_en": "Ask for an appointment, then offer a time. Say the agreed time back so you both have the same time.",
+   "show": "appointment"
+  },
+  {
+   "picture": "p4",
+   "text": "ਪਹਿਲਾਂ ਦੱਸੋ ਕੀ ਚਾਹੀਦਾ, ਫੇਰ ਕਦੋਂ ਆ ਸਕਦੀਆਂ ਹੋ। ਅਖ਼ੀਰ ’ਚ ਪੱਕਾ ਦਿਨ ਤੇ ਟਾਈਮ ਦੁਹਰਾਓ।",
+   "text_en": "Say what you want, say when you can come, then say the agreed day and time back.",
+   "show": "appointment → Friday at ten → So that is…"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I would like to make an appointment.",
+   "punjabi": "ਮੈਂ ਮਿਲਣ ਦਾ ਟਾਈਮ ਲੈਣਾ ਚਾਹੁੰਦੀ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "Is Friday at ten OK?",
+   "punjabi": "ਸ਼ੁੱਕਰਵਾਰ ਦਸ ਵਜੇ ਠੀਕ ਏ?",
+   "picture": "p3"
+  },
+  {
+   "english": "So that is Friday at ten.",
+   "punjabi": "ਠੀਕ ਏ, ਫੇਰ ਸ਼ੁੱਕਰਵਾਰ ਦਸ ਵਜੇ।",
+   "picture": "p4"
+  },
+  {
+   "english": "So that is Monday at nine in the morning.",
+   "punjabi": "ਠੀਕ ਏ, ਫੇਰ ਸੋਮਵਾਰ ਸਵੇਰੇ ਨੌਂ ਵਜੇ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ay",
+  "sound": "ਏ",
+  "words": [
+   "day",
+   "say",
+   "way"
+  ],
+  "text": "Friday ਤੇ Monday ਦੇ ਅਖ਼ੀਰ ’ਚ ay ਨੂੰ ਏ ਵਾਂਗ ਪੜ੍ਹੋ, ਜਿਵੇਂ day ’ਚ।",
+  "text_en": "At the end of Friday and Monday, ay sounds like the ay in day."
+ },
+ "yours": [
+  {
+   "ask": "ਜੇ ਤੁਹਾਨੂੰ ਦੰਦਾਂ ਦੇ ਡਾਕਟਰ ਕੋਲ ਜਾਣਾ ਹੋਵੇ, ਫ਼ੋਨ ’ਤੇ ਟਾਈਮ ਕਿਵੇਂ ਮੰਗੋਗੇ ਤੇ ਕਿਹੜਾ ਦਿਨ ਤੇ ਟਾਈਮ ਦੱਸੋਗੇ?",
+   "ask_en": "If you need to see the dentist, how will you ask for an appointment and what day and time will you offer?",
+   "start": "I would like",
+   "needs": "Ask to make an appointment first, then ask if a day and clock time that work for you are OK.",
+   "example": "I would like to make an appointment. Is Monday at nine OK?"
+  },
+  {
+   "ask": "ਜੇ ਉਹ ਤੁਹਾਡੇ ਦੱਸੇ ਦਿਨ ਤੇ ਟਾਈਮ ਲਈ ਹਾਂ ਕਰ ਦੇਣ, ਤੁਸੀਂ ਕੀ ਕਹਿ ਕੇ ਪੱਕਾ ਕਰੋਗੇ?",
+   "ask_en": "If they say yes to the day and time you offered, what will you say back?",
+   "start": "So that is",
+   "needs": "Say back the same day and clock time you offered in your first answer.",
+   "example": "So that is Monday at nine."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I would like to make appointment.",
+   "right": "I would like to make an appointment.",
+   "why": "ਟਾਈਮ ਮੰਗਣ ਵੇਲੇ an appointment ਇਕੱਠੇ ਬੋਲੋ।",
+   "why_en": "When you ask to book a time, say an appointment together."
+  },
+  {
+   "wrong": "So that is Friday ten.",
+   "right": "So that is Friday at ten.",
+   "why": "ਦਿਨ ਤੇ ਟਾਈਮ ਦੁਹਰਾਉਣ ਵੇਲੇ ਦਸ ਵਜੇ ਲਈ at ten ਕਹੋ।",
+   "why_en": "When you say back the day and time, use at ten for ten o’clock."
+  }
+ ],
+ "talk": "Amrita, answer the phone at a dental office and let Navneet ask for an appointment and offer a day and time. Say her first choice is not OK, offer another day and time, and let her say it back. Switch roles and make another appointment.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet holds a phone to her ear and proudly lifts a big bowl of food, as if inviting someone over to eat."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet speaks into her phone with her free hand extended toward a large empty dental chair across the picture."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet tilts her head and raises a questioning palm beside a plain round clock at ten and a blank Sunday-first week strip with its sixth patch bright."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet and a receptionist nod and point to the same patch on a blank Sunday-first week strip. The sixth patch bears a plain round clock face at ten."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: in warm morning light, Navneet nods into her phone beside a blank Sunday-first week strip whose second patch bears a plain round clock face at nine."
+  }
+ ]
+}

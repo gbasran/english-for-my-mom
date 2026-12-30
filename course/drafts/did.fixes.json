@@ -1,0 +1,26 @@
+[
+ {
+  "path": "title",
+  "old": "ਕੱਲ੍ਹ ਗਏ ਸੀ ਕਿ ਨਹੀਂ?",
+  "better": "ਕੱਲ੍ਹ ਗਏ ਸੀ?",
+  "reason": "The English asks a simple question without adding “or not.”"
+ },
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੱਲ੍ਹ ਨਹੀਂ ਗਏ ਤੇ ਕਿਸੇ ਨੂੰ ਪੁੱਛ ਸਕੋਗੇ ਕਿ ਉਹ ਕੱਲ੍ਹ ਗਏ ਸੀ ਜਾਂ ਨਹੀਂ।",
+  "better": "ਤੁਸੀਂ ਕਹਿ ਸਕੋਗੇ, “ਮੈਂ ਕੱਲ੍ਹ ਨਹੀਂ ਗਈ ਸੀ।” ਤੇ ਕਿਸੇ ਨੂੰ ਪੁੱਛ ਸਕੋਗੇ, “ਤੁਸੀਂ ਕੱਲ੍ਹ ਗਏ ਸੀ?”",
+  "reason": "Give her the exact words she can say, with ਗਈ for herself."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕਿੱਥੇ ਜਾਣਾ ਸੀ, ਪਰ ਨਹੀਂ ਗਏ?",
+  "better": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕਿੱਥੇ ਜਾਣਾ ਸੀ ਪਰ ਗਏ ਨਹੀਂ?",
+  "reason": "ਗਏ ਨਹੀਂ sounds more natural here when contrasting what she planned with what she did."
+ },
+ {
+  "path": "yours.0.ask_en",
+  "old": "Where did you plan to go yesterday but not go?",
+  "better": "Where were you going to go yesterday but didn’t?",
+  "reason": "The original ending sounds awkward in spoken English."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ the ਲਾ ਕੇ ਉਸ ਚੀਜ਼, ਥਾਂ ਜਾਂ ਬੰਦੇ ਦੀ ਗੱਲ ਕਰ ਸਕੋਗੇ ਜਿਹਦਾ ਤੁਹਾਨੂੰ ਤੇ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਹੈ।",
+  "better": "ਤੁਸੀਂ the ਲਾ ਸਕੋਗੇ ਜਦੋਂ ਤੁਹਾਨੂੰ ਤੇ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਹੋਵੇ ਕਿ ਕਿਹੜੀ ਚੀਜ਼, ਥਾਂ ਜਾਂ ਬੰਦੇ ਦੀ ਗੱਲ ਹੈ।",
+  "reason": "Makes it clear that both people know which one, not just that they know about it."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਕੁਰਸੀ ਖ਼ਰੀਦਣ ਦੀ ਗੱਲ ਪਹਿਲੀ ਵਾਰੀ ਦੱਸੋ ਤਾਂ a chair ਕਹੋ। ਫੇਰ the chair ਕਹੋ, ਕਿਉਂਕਿ ਹੁਣ ਦੋਵਾਂ ਨੂੰ ਪਤਾ ਹੈ ਕਿਹੜੀ।",
+  "better": "ਪਹਿਲੀ ਵਾਰ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕੁਰਸੀ ਖ਼ਰੀਦੀ ਤਾਂ a chair ਕਹੋ। ਫੇਰ the chair ਕਹੋ। ਹੁਣ ਦੋਵਾਂ ਨੂੰ ਪਤਾ ਹੈ ਕਿਹੜੀ।",
+  "reason": "More natural spoken Punjabi for telling someone you bought a chair."
+ },
+ {
+  "path": "read.text",
+  "old": "ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਵਿੱਚ th ਬੋਲਣ ਲਈ ਜੀਭ ਦਾ ਸਿਰਾ ਦੰਦਾਂ ਵਿਚਕਾਰ ਹੌਲੀ ਜਿਹੀ ਰੱਖੋ ਤੇ ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢੋ।",
+  "better": "ਤਿੰਨਾਂ ਵਿੱਚ th ਲਈ ਜੀਭ ਦਾ ਸਿਰਾ ਦੰਦਾਂ ਵਿਚਕਾਰ ਹੌਲੀ ਜਿਹਾ ਰੱਖੋ। ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢਦਿਆਂ ਹਵਾ ਲੰਘਣ ਦਿਓ।",
+  "reason": "ਹੌਲੀ ਜਿਹਾ goes with ਸਿਰਾ. Letting air through helps distinguish this English sound from Punjabi ਦ."
+ },
+ {
+  "path": "read.text_en",
+  "old": "For th in these three words, rest the tip of your tongue lightly between your teeth and make a sound like ਦ.",
+  "better": "For th, rest your tongue tip lightly between your teeth. Let air through as you make a sound like ਦ.",
+  "reason": "Matches the corrected Punjabi pronunciation guidance."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਪੈਸੇ ਕਢਵਾਉਣ ਲਈ ਤੁਸੀਂ ਆਮ ਤੌਰ ’ਤੇ ਕਿੱਥੇ ਜਾਂਦੇ ਹੋ?",
+  "better": "ਪੈਸੇ ਕਢਵਾਉਣ ਲਈ ਤੁਸੀਂ ਆਮ ਤੌਰ ’ਤੇ ਕਿੱਥੇ ਜਾਂਦੀਆਂ ਹੋ?",
+  "reason": "ਜਾਂਦੀਆਂ ਹੋ addresses a woman respectfully."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਜੇ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਹੈ ਕਿ ਤੁਸੀਂ ਉਸੇ ਬੈਂਕ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਹੋ ਜਿੱਥੇ ਤੁਸੀਂ ਜਾਂਦੇ ਹੋ, ਤਾਂ the bank ਕਹੋ।",
+  "better": "ਜੇ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਹੜੇ ਬੈਂਕ ਜਾਂਦੀਆਂ ਹੋ, ਤਾਂ ਉਸ ਬੈਂਕ ਦੀ ਗੱਲ ਕਰਦਿਆਂ the bank ਕਹੋ।",
+  "reason": "Uses the respectful feminine form and makes the shared understanding clearer."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਚੀਜ਼ ਕਿੱਥੇ ਹੈ, ਤੁਸੀਂ ਕਿੱਧਰ ਤੇ ਕਿੰਨੇ ਵਜੇ ਜਾ ਰਹੇ ਹੋ, ਤੇ ਤੋਹਫ਼ਾ ਕਿਸ ਲਈ ਹੈ।",
+  "better": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਚੀਜ਼ ਕਿੱਥੇ ਹੈ, ਤੁਸੀਂ ਕਿੱਥੇ ਤੇ ਕਿੰਨੇ ਵਜੇ ਜਾ ਰਹੇ ਹੋ ਤੇ ਤੋਹਫ਼ਾ ਕਿਸ ਲਈ ਹੈ।",
+  "reason": "ਕਿੱਥੇ asks about the destination; ਕਿੱਧਰ asks more about the direction."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਜੋ ਗੱਲ ਹੱਥ ਨਾਲ ਵਿਖਾ ਸਕਦੇ ਹੋ, ਅੰਗਰੇਜ਼ੀ ’ਚ ਉਹ in ਤੇ on ਵਰਗੇ ਨਿੱਕੇ ਬੋਲਾਂ ਨਾਲ ਦੱਸ ਸਕਦੇ ਹੋ।",
+  "better": "ਜੋ ਗੱਲ ਤੁਸੀਂ ਹੱਥ ਨਾਲ ਵਿਖਾ ਸਕਦੇ ਹੋ, ਉਹ ਅੰਗਰੇਜ਼ੀ ’ਚ in ਤੇ on ਵਰਗੇ ਛੋਟੇ ਸ਼ਬਦਾਂ ਨਾਲ ਦੱਸ ਸਕਦੇ ਹੋ।",
+  "reason": "ਛੋਟੇ ਸ਼ਬਦ is natural here. ਨਿੱਕੇ ਬੋਲ sounds like a direct translation of ‘little words.’"
+ },
+ {
+  "path": "why.2.text",
+  "old": "in ਅੰਦਰ, on ਉੱਤੇ ਟਿਕਿਆ, at ਠੀਕ ਓਥੇ, to ਓਧਰ ਜਾਂਦਾ ਤੀਰ, for ਜੀਹਦੇ ਲਈ ਤੋਹਫ਼ਾ।",
+  "better": "in ਅੰਦਰ, on ਉੱਤੇ, at ਐਨ ਓਥੇ, to ਓਧਰ ਵੱਲ ਤੀਰ, for ਜਿਹਦੇ ਲਈ ਤੋਹਫ਼ਾ।",
+  "reason": "ਐਨ ਓਥੇ is everyday Punjabi for ‘right there.’ ਓਧਰ ਵੱਲ ਤੀਰ gives a clearer picture of an arrow pointing there."
+ },
+ {
+  "path": "read.text",
+  "old": "in ’ਚ ਜਿਹੜੀ ‘ਇਨ’ ਦੀ ਆਵਾਜ਼ ਹੈ, ਉਹੀ pin (ਪਿੰਨ) ਤੇ tin (ਟੀਨ ਦਾ ਡੱਬਾ) ਦੇ ਅਖ਼ੀਰ ’ਚ ਸੁਣੋ।",
+  "better": "in ਦੀ ‘ਇਨ’ ਵਾਲੀ ਆਵਾਜ਼ pin (ਪਿਨ) ਤੇ tin (ਟਿਨ) ਦੇ ਅਖ਼ੀਰ ’ਚ ਵੀ ਸੁਣੋ।",
+  "reason": "ਪਿੰਨ and ਟੀਨ can lead her away from the English sound being taught. ਪਿਨ and ਟਿਨ keep the same short sound as ਇਨ."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਤੁਸੀਂ ਦੁਕਾਨ ਵੱਲ ਜਾ ਰਹੇ ਹੋ, ਸੋ ਤੀਰ ਵਰਗਾ to ਲਾਓ।",
+  "better": "ਤੁਸੀਂ ਦੁਕਾਨ ਜਾ ਰਹੇ ਹੋ, ਤਾਂ ਤੀਰ ਵਾਂਗ to ਲਾਓ।",
+  "reason": "ਦੁਕਾਨ ਜਾ ਰਹੇ ਹੋ names the destination. ਦੁਕਾਨ ਵੱਲ can mean merely heading in that direction."
+ },
+ {
+  "path": "slips.0.why_en",
+  "old": "You’re going toward the store, so use to, like an arrow pointing there.",
+  "better": "You’re going to the store, so use to, like an arrow pointing there.",
+  "reason": "‘Toward’ gives a direction but does not necessarily make the store the destination."
+ }
+]

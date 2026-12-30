@@ -1,0 +1,44 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ Do you mean ਕਹਿ ਕੇ ਪੁੱਛ ਸਕੋਗੇ ਕਿ ਜੋ ਤੁਹਾਨੂੰ ਸਮਝ ਆਇਆ, ਉਹ ਠੀਕ ਏ ਜਾਂ ਨਹੀਂ।",
+  "better": "ਤੁਸੀਂ Do you mean ਕਹਿ ਕੇ ਪੁੱਛ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਗੱਲ ਠੀਕ ਸਮਝੀ ਏ ਜਾਂ ਨਹੀਂ।",
+  "reason": "ਗੱਲ ਠੀਕ ਸਮਝੀ ਏ sounds more natural in everyday Punjabi."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਘਰੇ ਕੋਈ ਆਖੇ, ‘ਉੱਪਰ ਵਾਲਾ ਖੋਲ੍ਹ ਦਿਓ।’ ਤੁਸੀਂ ਅਲਮਾਰੀ ਵੱਲ ਉਂਗਲ ਕਰ ਕੇ ਪੁੱਛਦੇ ਓ, ‘ਇਹ ਵਾਲਾ?’",
+  "better": "ਘਰੇ ਕੋਈ ਆਖੇ, ‘ਉੱਪਰ ਵਾਲਾ ਖੋਲ੍ਹ ਦਿਓ।’ ਤੁਸੀਂ ਹੇਠਲੇ ਪੱਲੇ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰ ਕੇ ਪੁੱਛਦੇ ਓ, ‘ਇਹ ਵਾਲਾ?’",
+  "reason": "ਪੱਲੇ makes clear which part of the cupboard she means and matches the picture."
+ },
+ {
+  "path": "why.0.text_en",
+  "old": "At home, someone says, ‘Open the top one.’ You point at the cupboard and ask, ‘This one?’",
+  "better": "At home, someone says, ‘Open the top one.’ You point to the lower door and ask, ‘This one?’",
+  "reason": "Matches the Punjabi and the picture."
+ },
+ {
+  "path": "sentences.1.punjabi",
+  "old": "ਤੁਸੀਂ ਇਹ ਵਾਲੀ ਕੁਰਸੀ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+  "better": "ਤੁਸੀਂ ਇਸ ਕੁਰਸੀ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+  "reason": "ਇਸ ਕੁਰਸੀ ਦੀ is the natural wording here."
+ },
+ {
+  "path": "sentences.3.punjabi",
+  "old": "ਤੁਸੀਂ ਫਰਿੱਜ ਵਾਲਾ ਦੁੱਧ ਕਹਿ ਰਹੇ ਓ?",
+  "better": "ਫਰਿੱਜ ਵਾਲੇ ਦੁੱਧ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ?",
+  "reason": "ਦੁੱਧ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਓ naturally asks which milk the other person means."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਜੋ ਸਮਝ ਆਇਆ ਉਹ ਮੁੜ ਪੁੱਛਣ ਲਈ Are you ਦੀ ਥਾਂ Do you mean ਕਹੋ।",
+  "better": "ਗੱਲ ਪੱਕੀ ਕਰਨ ਲਈ Are you mean ਨਹੀਂ, Do you mean ਕਹੋ।",
+  "reason": "Contrasts the two complete openings so she does not accidentally say mean twice."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "To check what you understood, start with Do you mean, not Are you.",
+  "better": "To check, say Do you mean, not Are you mean.",
+  "reason": "Matches the corrected Punjabi and avoids suggesting that Are you is always wrong when checking something."
+ }
+]

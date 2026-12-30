@@ -1,0 +1,114 @@
+{
+ "id": "because",
+ "step": 9,
+ "title": "ਦੱਸੋ ਕੀ ਹੋਇਆ ਤੇ ਕਿਉਂ",
+ "title_en": "Say what happened and why",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕੁਝ ਕਿਉਂ ਹੋਇਆ ਤੇ ਉਹਦੇ ਕਰਕੇ ਕੀ ਹੋਇਆ।",
+ "goal_en": "You’ll be able to say why something happened and what happened because of it.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਬੱਸ ਰਾਹ ’ਚ ਖ਼ਰਾਬ ਹੋ ਗਈ। ਉਹਦੇ ਕਰਕੇ ਤੁਹਾਨੂੰ ਕੰਮ ’ਤੇ ਪਹੁੰਚਣ ’ਚ ਦੇਰ ਹੋ ਗਈ।",
+   "text_en": "The bus broke down on the way. That made you late for work.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਦੇਰ ਕਿਉਂ ਹੋਈ, I was late because the bus broke down. ਉਹਦੇ ਕਰਕੇ ਕੀ ਹੋਇਆ, The bus broke down, so I was late.",
+   "text_en": "Why were you late? I was late because the bus broke down. What happened because of that? The bus broke down, so I was late.",
+   "show": "because     so"
+  },
+  {
+   "picture": "p1",
+   "text": "because ਨਾਲ ਪਿੱਛੇ ਵੇਖੋ, ਇਹ ਕਿਉਂ ਹੋਇਆ; so ਨਾਲ ਅੱਗੇ ਵੇਖੋ, ਇਹਦੇ ਕਰਕੇ ਕੀ ਹੋਇਆ।",
+   "text_en": "With because, look back to why it happened; with so, look ahead to what happened because of it.",
+   "show": "because     so"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "It rained, so I stayed home.",
+   "punjabi": "ਮੀਂਹ ਪਿਆ, ਤਾਂਹੀਂ ਮੈਂ ਘਰੇ ਰਹੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I sat down because I was tired.",
+   "punjabi": "ਮੈਂ ਬਹਿ ਗਈ ਕਿਉਂਕਿ ਮੈਂ ਥੱਕ ਗਈ ਸੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I was cold, so I put on my coat.",
+   "punjabi": "ਮੈਨੂੰ ਠੰਢ ਲੱਗੀ, ਤਾਂਹੀਂ ਮੈਂ ਕੋਟ ਪਾ ਲਿਆ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I was late because the bus broke down.",
+   "punjabi": "ਮੈਨੂੰ ਦੇਰ ਹੋ ਗਈ ਕਿਉਂਕਿ ਬੱਸ ਖ਼ਰਾਬ ਹੋ ਗਈ ਸੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "oa",
+  "sound": "ਓ",
+  "words": [
+   "coat",
+   "boat",
+   "road"
+  ],
+  "text": "coat, boat ਤੇ road ਵਿੱਚ oa ਨੂੰ ‘ਓ’ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In coat, boat, and road, read oa like the “oh” sound."
+ },
+ "yours": [
+  {
+   "ask": "ਪਿਛਲੀ ਵਾਰ ਤੁਸੀਂ ਬਾਹਰ ਜਾਣ ਦੀ ਥਾਂ ਘਰੇ ਕਿਉਂ ਰਹੇ ਸੀ?",
+   "ask_en": "Last time you stayed home instead of going out, why did you stay home?",
+   "start": "I stayed home",
+   "needs": "Say that you stayed home, then use because to give a reason from your own life.",
+   "example": "I stayed home because I was tired."
+  },
+  {
+   "ask": "ਪਿਛਲੀ ਵਾਰ ਜਦੋਂ ਤੁਹਾਨੂੰ ਠੰਢ ਲੱਗੀ ਸੀ, ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+   "ask_en": "What did you do the last time you felt cold?",
+   "start": "I was cold",
+   "needs": "Say that you were cold, then use so to say what you did about it.",
+   "example": "I was cold, so I went in."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I sat down, so I was tired.",
+   "right": "I sat down because I was tired.",
+   "why": "ਤੁਸੀਂ ਥੱਕ ਕੇ ਬੈਠੇ ਸੀ, ਬੈਠ ਕੇ ਨਹੀਂ ਥੱਕੇ ਸੀ।",
+   "why_en": "You sat down because you were tired; sitting down didn’t make you tired."
+  },
+  {
+   "wrong": "Because it rained, so I stayed home.",
+   "right": "It rained, so I stayed home.",
+   "why": "ਮੀਂਹ ਦੀ ਗੱਲ ਪਹਿਲਾਂ ਆ ਗਈ, ਹੁਣ ਉਹਦੇ ਕਰਕੇ ਕੀ ਹੋਇਆ ਦੱਸਣ ਲਈ ਇਕੱਲਾ so ਕਾਫ਼ੀ ਹੈ।",
+   "why_en": "You mentioned the rain first. Just use ‘so’ to say what happened because of it."
+  }
+ ],
+ "talk": "Navneet arrives late for class after her bus breaks down and she has to wait in the cold. As Amrita, ask why she was late, then point to the bus and ask what happened because it broke down. Finally, ask what Navneet did to get warm while she waited.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person, two things: a bus with its engine hatch wide open at left; at right, Navneet hurries past a plain round clock. For the animation, point an arrow back toward the bus, then forward toward Navneet."
+  },
+  {
+   "id": "p2",
+   "scene": "One person, two things: Navneet settles into a wide armchair at home beside a large window, with thick, slanting rain streaks visible outside."
+  },
+  {
+   "id": "p3",
+   "scene": "One person, two things: Navneet lowers herself onto a kitchen stool, eyes half closed and shoulders drooping, as she sets a big grocery bag on the floor."
+  },
+  {
+   "id": "p4",
+   "scene": "One person, two things: outdoors beside a big snowbank, Navneet hunches against the cold as she pulls a thick winter coat over her shoulders."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people, one thing: Navneet rushes up with an apologetic hand raised as Amrita taps her bare wrist. Behind Navneet, a stalled bus sits with its engine hatch wide open."
+  }
+ ]
+}

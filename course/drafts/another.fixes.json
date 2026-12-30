@@ -1,0 +1,44 @@
+[
+ {
+  "path": "why.0.text",
+  "old": "ਰੋਟੀ ਸੜ ਗਈ ਤਾਂ ਤੁਸੀਂ ਆਖਦੇ ਹੋ, ‘ਇੱਕ ਹੋਰ ਦਿਓ ਜੀ’—ਮਤਲਬ ਇਹ ਰੋਟੀ ਨਹੀਂ, ਕੋਈ ਹੋਰ।",
+  "better": "ਰੋਟੀ ਸੜ ਗਈ ਤਾਂ ਤੁਸੀਂ ਆਖਦੇ ਓ, ‘ਹੋਰ ਰੋਟੀ ਦਿਓ ਜੀ’—ਇਹ ਨਹੀਂ, ਕੋਈ ਹੋਰ।",
+  "reason": "A burnt roti calls for a replacement, not an extra roti. The request should make that distinction clear."
+ },
+ {
+  "path": "why.0.text_en",
+  "old": "If the roti is burnt, you say, ‘One more, please’—not this roti, a different one.",
+  "better": "If the roti is burnt, you say, ‘Another roti, please’—a different one.",
+  "reason": "‘One more’ suggests an extra roti. ‘Another’ can mean a replacement."
+ },
+ {
+  "path": "why.1.text",
+  "old": "an ਮਤਲਬ ਇੱਕ, ਤੇ other ਮਤਲਬ ਹੋਰ। ਦੋਵੇਂ ਜੁੜ ਕੇ ਬਣੇ another: ਇੱਕ ਹੋਰ।",
+  "better": "ਇੱਥੇ an ਮਤਲਬ ਇੱਕ, other ਮਤਲਬ ਹੋਰ। ਰਲ ਕੇ another: ਇੱਕ ਹੋਰ।",
+  "reason": "ਇੱਥੇ keeps the useful comparison without teaching that an always means one."
+ },
+ {
+  "path": "why.1.text_en",
+  "old": "an means one, and other means more or different. Put them together and you get another: one more or a different one.",
+  "better": "Here, think of an as one and other as more or different. Together they make another: one more or a different one.",
+  "reason": "Present this as a way to remember another, not a general rule about an."
+ },
+ {
+  "path": "sentences.2.punjabi",
+  "old": "ਮੈਨੂੰ ਕਿਸੇ ਹੋਰ ਰੰਗ ਦਾ ਦਿਓ ਜੀ।",
+  "better": "ਮੈਨੂੰ ਕੋਈ ਹੋਰ ਰੰਗ ਚਾਹੀਦਾ ਜੀ।",
+  "reason": "The English asks for a different colour. The original ਦਾ also assumes a masculine item, which does not fit the ਜੁੱਤੀ in the shop conversation."
+ },
+ {
+  "path": "read.text",
+  "old": "ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਸ਼ਬਦਾਂ ’ਚ th ਬੋਲਣ ਵੇਲੇ ਜੀਭ ਦੀ ਨੋਕ ਦੰਦਾਂ ਵਿਚਕਾਰ ਹੌਲੀ ਜਿਹੀ ਰੱਖੋ ਤੇ ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢੋ।",
+  "better": "ਤਿੰਨਾਂ ’ਚ th ਬੋਲਣ ਵੇਲੇ ਜੀਭ ਦੀ ਨੋਕ ਦੰਦਾਂ ਵਿਚਾਲੇ ਰੱਖੋ। ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢੋ ਪਰ ਹਵਾ ਨਾ ਰੋਕੋ।",
+  "reason": "The airflow must continue. Otherwise she may simply pronounce Punjabi ਦ."
+ },
+ {
+  "path": "read.text_en",
+  "old": "For th in these three words, put the tip of your tongue lightly between your teeth and make a sound a little like d.",
+  "better": "For th in all three words, put your tongue tip between your teeth. Make a sound like ਦ but keep the air flowing.",
+  "reason": "Punjabi ਦ is a closer starting point than English d. The airflow is the important difference."
+ }
+]

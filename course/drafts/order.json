@@ -1,0 +1,114 @@
+{
+ "id": "order",
+ "step": 2,
+ "title": "ਆਪਣੇ ਦਿਨ ਦੀ ਗੱਲ ਕਰੋ",
+ "title_en": "Talk about your day",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕੀ ਪੀਂਦੇ ਹੋ, ਕੀ ਖਾਂਦੇ ਹੋ ਤੇ ਆਪਣੇ ਬੈਗ ’ਚ ਕੀ ਪਾਉਂਦੇ ਹੋ।",
+ "goal_en": "You’ll be able to say in English what you drink, what you eat, and what you put in your bag.",
+ "why": [
+  {
+   "picture": "p2",
+   "text": "ਤੁਸੀਂ ਕਹਿੰਦੇ ਹੋ, ‘ਮੈਂ ਚਾਹ ਪੀਂਦੀ ਹਾਂ।’ ਪੰਜਾਬੀ ’ਚ ‘ਪੀਂਦੀ ਹਾਂ’ ਅਖ਼ੀਰ ’ਚ ਆਉਂਦਾ ਹੈ।",
+   "text_en": "You say, ‘ਮੈਂ ਚਾਹ ਪੀਂਦੀ ਹਾਂ.’ In Punjabi, ‘ਪੀਂਦੀ ਹਾਂ’ comes at the end.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ I ਦੇ ਨਾਲ ਹੀ drink ਲਾਓ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਝੱਟ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ।",
+   "text_en": "In English, put ‘drink’ right after ‘I’. The listener knows right away what you do.",
+   "show": "I drink"
+  },
+  {
+   "picture": "p1",
+   "text": "ਰੇਲ ਵਾਂਗ ਜੋੜੋ: ਪਹਿਲਾਂ ਕੌਣ, ਫੇਰ ਕੀ ਕਰਦਾ ਏ, ਫੇਰ ਕਿਹੜੀ ਚੀਜ਼।",
+   "text_en": "Link them like a train: first who, then what they do, then the thing.",
+   "show": "I drink tea."
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I drink tea.",
+   "punjabi": "ਮੈਂ ਚਾਹ ਪੀਂਦੀ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I eat green beans.",
+   "punjabi": "ਮੈਂ ਹਰੀਆਂ ਫਲੀਆਂ ਖਾਂਦੀ ਹਾਂ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I wash my cup.",
+   "punjabi": "ਮੈਂ ਆਪਣਾ ਕੱਪ ਧੋਂਦੀ ਹਾਂ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I put my lunch in my bag.",
+   "punjabi": "ਮੈਂ ਦੁਪਹਿਰ ਦੀ ਰੋਟੀ ਆਪਣੇ ਬੈਗ ’ਚ ਪਾਉਂਦੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ea",
+  "sound": "ਈ",
+  "words": [
+   "tea",
+   "eat",
+   "beans"
+  ],
+  "text": "tea, eat ਤੇ beans ’ਚ ea ਨੂੰ ਈ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In ‘tea’, ‘eat’, and ‘beans’, say ‘ea’ like ‘ee’."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਸਵੇਰੇ ਕੀ ਪੀਂਦੇ ਹੋ?",
+   "ask_en": "What do you drink in the morning?",
+   "start": "I drink",
+   "needs": "Starts with ‘I drink’ and names a drink right after ‘drink’.",
+   "example": "I drink tea."
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਦੁਪਹਿਰ ਦੀ ਰੋਟੀ ਵੇਲੇ ਕੀ ਖਾਂਦੇ ਹੋ?",
+   "ask_en": "What do you eat for lunch?",
+   "start": "I eat",
+   "needs": "Starts with ‘I eat’ and names a food right after ‘eat’.",
+   "example": "I eat green beans."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I tea drink.",
+   "right": "I drink tea.",
+   "why": "I ਤੋਂ ਬਾਅਦ drink ਆਉਂਦਾ ਏ, ਫੇਰ tea।",
+   "why_en": "‘Drink’ comes right after ‘I’, then ‘tea’."
+  },
+  {
+   "wrong": "I my lunch in my bag put.",
+   "right": "I put my lunch in my bag.",
+   "why": "put ਨੂੰ ਅਖ਼ੀਰ ’ਚ ਨਾ ਰੱਖੋ। ਇਹ I ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਏ।",
+   "why_en": "‘Put’ doesn’t wait until the end; it comes right after ‘I’."
+  }
+ ],
+ "talk": "Amrita, imagine you’re with Navneet in her kitchen as she gets ready for work. Ask what she drinks with breakfast, what she washes afterward, and what she puts in her bag, one question at a time so she can say each answer aloud.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "No people: a train engine on the left facing left, with two cars coupled behind it to the right. Give each of the three a different solid colour."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet, a cup, and the tea inside it. She tips the cup to her lips, with the milky brown tea visible as one broad shape at the rim."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet, a plate of green beans, and a fork. She brings a forkful to her mouth; make the beans long, curved green shapes that are easy to recognize."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet, a cup, and a kitchen sink with a tap. She rubs the inside of the cup with her fingers under a broad ribbon of running water."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet, a lunch container, and an open bag. She lowers the container into the bag, with a folded roti visible through the lid while it is still above the opening."
+  }
+ ]
+}

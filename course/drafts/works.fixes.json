@@ -1,0 +1,14 @@
+[
+ {
+  "path": "why.2.text",
+  "old": "ਗੱਲ ਕਿਸੇ ਇੱਕ ਹੋਰ ਜਣੇ ਦੀ ਹੋਵੇ ਤਾਂ ਕੰਮ ਦੱਸਣ ਵਾਲੇ ਲਫ਼ਜ਼ ਦੇ ਅਖੀਰ ’ਤੇ ਨਿੱਕਾ s: work ਤੋਂ works, go ਤੋਂ goes, have ਤੋਂ has।",
+  "better": "ਗੱਲ ਕਿਸੇ ਇੱਕ ਹੋਰ ਜਣੇ ਦੀ ਹੋਵੇ ਤਾਂ ਅਖੀਰ ’ਤੇ ਨਿੱਕਾ s ਵੇਖੋ: work ਤੋਂ works, go ਤੋਂ goes, have ਤੋਂ has।",
+  "reason": "Keeps the spoken line under 25 words and draws attention to the written s."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "When it’s one other person, listen for the little s at the end: work becomes works, go becomes goes, and have becomes has.",
+  "better": "When it’s one other person, look for the little s at the end: work becomes works, go becomes goes, and have becomes has.",
+  "reason": "The s sounds like z in goes and has. Looking for it avoids teaching the wrong sound."
+ }
+]

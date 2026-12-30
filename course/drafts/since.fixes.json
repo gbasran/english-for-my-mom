@@ -1,0 +1,38 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਜਿਹੜਾ ਕੰਮ ਤੁਸੀਂ ਅਜੇ ਵੀ ਕਰਦੇ ਹੋ, ਉਹ ਕਦੋਂ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ ਜਾਂ ਉਹਨੂੰ ਕਰਦਿਆਂ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ ਏ।",
+  "better": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਜਿਹੜਾ ਕੰਮ ਤੁਸੀਂ ਅਜੇ ਵੀ ਕਰਦੇ ਓ, ਉਹ ਕਦੋਂ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ ਜਾਂ ਉਹਨੂੰ ਕਰਦਿਆਂ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ ਏ।",
+  "reason": "Keep the spoken Punjabi consistent with ਏ."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਅੰਗਰੇਜ਼ੀ ’ਚ have ਉਦੋਂ ਨੂੰ ਹੁਣ ਨਾਲ ਜੋੜਦਾ ਏ, ਜਿਵੇਂ ਧਾਗਾ ਕੱਪੜੇ ਦੇ ਦੋ ਸਿਰਿਆਂ ਨੂੰ ਜੋੜਦਾ ਏ।",
+  "better": "ਜਿਵੇਂ ਧਾਗਾ ਕੱਪੜੇ ਦੇ ਦੋ ਸਿਰੇ ਜੋੜਦਾ ਏ, ਉਵੇਂ have ਉਦੋਂ ਦੀ ਗੱਲ ਨੂੰ ਅੱਜ ਨਾਲ ਜੋੜਦਾ ਏ।",
+  "reason": "ਉਦੋਂ ਨੂੰ ਹੁਣ ਨਾਲ sounds translated. The comparison is easier to follow this way."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਉਦੋਂ ਤੋਂ ਹੁਣ ਤੱਕ ਦੀ ਗੱਲ ’ਚ have ਲਾਓ: ਕਿੰਨਾ ਚਿਰ ਦੱਸਣ ਲਈ for, ਤੇ ਕਦੋਂ ਤੋਂ ਦੱਸਣ ਲਈ since।",
+  "better": "ਆਪਣੀ ਗੱਲ ਕਰਦਿਆਂ I have ਆਖੋ। ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ, ਉਹਦੇ ਲਈ for, ਤੇ ਕਦੋਂ ਤੋਂ, ਉਹਦੇ ਲਈ since।",
+  "reason": "Teach I have together so she doesn't take have as the word to use for everyone."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "Use have to link then to now: for tells how long, and since tells when it began.",
+  "better": "Use I have for yourself. For tells how long, and since tells when it began.",
+  "reason": "Match the revised Punjabi explanation."
+ },
+ {
+  "path": "sentences.3.punjabi",
+  "old": "ਮੈਂ ਨਿੱਕੀ ਹੁੰਦੀ ਤੋਂ ਇੱਥੇ ਹੀ ਰਹਿੰਦੀ ਹਾਂ।",
+  "better": "ਮੈਂ ਨਿੱਕੀ ਹੁੰਦੀ ਦੀ ਇੱਥੇ ਹੀ ਰਹਿੰਦੀ ਹਾਂ।",
+  "reason": "ਨਿੱਕੀ ਹੁੰਦੀ ਦੀ is the natural Punjabi expression for a woman speaking about herself."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਤਿੰਨ ਹਫ਼ਤਿਆਂ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਕਿੰਨਾ ਚਿਰ ਹੋਇਆ, ਇਸ ਕਰਕੇ ਇੱਥੇ for ਲਾਓ।",
+  "better": "ਤਿੰਨ ਹਫ਼ਤੇ ਦੱਸਦੇ ਨੇ ਕਿ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ, ਇਸ ਕਰਕੇ ਇੱਥੇ for ਲਾਓ।",
+  "reason": "Keep ਤਿੰਨ ਹਫ਼ਤੇ on its own so ਤੋਂ doesn't confuse the very distinction being taught."
+ }
+]

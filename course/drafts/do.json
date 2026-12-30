@@ -1,0 +1,114 @@
+{
+ "id": "do",
+ "step": 3,
+ "title": "ਕੰਮ ਬਾਰੇ ਪੁੱਛੋ",
+ "title_en": "Ask About Work",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਪੁੱਛ ਸਕੋਗੇ, ‘ਤੁਸੀਂ ਇੱਥੇ ਕੰਮ ਕਰਦੇ ਹੋ?’ ਤੇ ‘ਉਹ ਇੱਥੇ ਕੰਮ ਕਰਦੀ ਹੈ?’",
+ "goal_en": "You’ll be able to ask in English, “Do you work here?” and “Does she work here?”",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਪੰਜਾਬੀ ’ਚ ਤੁਸੀਂ ਅੱਗੇ ‘ਕੀ’ ਲਾ ਕੇ ਜਾਂ ਬੱਸ ਆਵਾਜ਼ ਬਦਲ ਕੇ ਪੁੱਛ ਸਕਦੇ ਹੋ।",
+   "text_en": "In Punjabi, you can put ‘ਕੀ’ first or just change your voice to ask.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਇਹ ਗੱਲਾਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਪੁੱਛਣ ਲਈ ਅੱਗੇ do ਜਾਂ does ਲਾਓ। ਇਹ ਨਿੱਕਾ ਜਿਹਾ ਝੰਡਾ ਦੱਸਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕੁਝ ਪੁੱਛ ਰਹੇ ਹੋ।",
+   "text_en": "For these questions, put do or does first. That little flag tells the listener you’re asking something.",
+   "show": "Do you …? / Does she …?"
+  },
+  {
+   "picture": "p4",
+   "text": "you ਨਾਲ Do, she ਨਾਲ Does। Does ’ਚ s ਪਹਿਲਾਂ ਹੀ ਹੈ, ਇਸ ਲਈ work ਕਹੋ, works ਨਹੀਂ।",
+   "text_en": "Use ‘Do’ with ‘you’ and ‘Does’ with ‘she’. ‘Does’ has the s, so say ‘work’, not ‘works’.",
+   "show": "Does she work here?"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "Do you work here?",
+   "punjabi": "ਤੁਸੀਂ ਇੱਥੇ ਕੰਮ ਕਰਦੇ ਹੋ?",
+   "picture": "p2"
+  },
+  {
+   "english": "Do you live here?",
+   "punjabi": "ਤੁਸੀਂ ਇੱਥੇ ਰਹਿੰਦੇ ਹੋ?",
+   "picture": "p3"
+  },
+  {
+   "english": "Does she work here?",
+   "punjabi": "ਉਹ ਇੱਥੇ ਕੰਮ ਕਰਦੀ ਹੈ?",
+   "picture": "p4"
+  },
+  {
+   "english": "Does she work in the morning?",
+   "punjabi": "ਉਹ ਸਵੇਰੇ ਕੰਮ ਕਰਦੀ ਹੈ?",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "sh",
+  "sound": "ਸ਼",
+  "words": [
+   "she",
+   "shop",
+   "wash"
+  ],
+  "text": "she (ਉਹ), shop (ਦੁਕਾਨ) ਤੇ wash (ਧੋਣਾ) ’ਚ sh ਇਕੱਠੇ ਵੇਖੋ ਤਾਂ ਸ਼ ਬੋਲੋ।",
+  "text_en": "When you see sh together in she, shop, and wash, say the ‘sh’ sound."
+ },
+ "yours": [
+  {
+   "ask": "ਆਪਣੇ ਆਂਢ-ਗੁਆਂਢ ’ਚ ਕਿਸੇ ਨੂੰ ਪਹਿਲੀ ਵਾਰੀ ਮਿਲੋ ਤਾਂ ਉਹਨਾਂ ਨੂੰ ਕਿਵੇਂ ਪੁੱਛੋਗੇ, ‘ਤੁਸੀਂ ਇੱਥੇ ਰਹਿੰਦੇ ਹੋ?’",
+   "ask_en": "You meet someone in your neighbourhood for the first time. How would you ask them, “Do you live here?”",
+   "start": "Do you",
+   "needs": "A question addressed to the person, beginning with “Do you,” with “live” and a place that means here or in this neighbourhood.",
+   "example": "Do you live here?"
+  },
+  {
+   "ask": "ਆਪਣੀ ਸਹੇਲੀ ਜਾਂ ਭੈਣ ਬਾਰੇ ਸੋਚੋ। ਕੋਈ ਦਿਨ ਜਾਂ ਟਾਈਮ ਚੁਣੋ। ਕਿਸੇ ਹੋਰ ਨੂੰ ਕਿਵੇਂ ਪੁੱਛੋਗੇ ਕਿ ਉਹ ਉਦੋਂ ਕੰਮ ਕਰਦੀ ਹੈ ਕਿ ਨਹੀਂ?",
+   "ask_en": "Think of a friend or sister. How would you ask someone else if she works on a day or at a time you choose?",
+   "start": "Does she",
+   "needs": "A yes-or-no question starting with “Does she work,” not “Does she works,” and including a day or time.",
+   "example": "Does she work on Monday?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Do she work here?",
+   "right": "Does she work here?",
+   "why": "she ਨਾਲ ਅੱਗੇ Does ਲਾਓ, Do ਨਹੀਂ।",
+   "why_en": "With she, put Does first, not Do."
+  },
+  {
+   "wrong": "Does she works in the morning?",
+   "right": "Does she work in the morning?",
+   "why": "Does ’ਚ s ਪਹਿਲਾਂ ਹੀ ਹੈ, ਇਸ ਲਈ work ਦੇ ਪਿੱਛੇ s ਨਾ ਲਾਓ।",
+   "why_en": "Does already has the s, so don’t add an s to work."
+  }
+ ],
+ "talk": "Amrita, play the person at the counter of a neighbourhood shop where Navneet is looking for a woman she knows. Have Navneet ask if you work there, then ask if the other woman works there and if she works in the morning.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet holds up a plain cloth flag between herself and Amrita just as she opens her mouth to speak. Amrita turns to listen, with the flag prominent against the plain background."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet faces an apron-wearing woman behind a flower stall. Navneet gestures toward the stall as the woman looks up. Render the stall and its flowers as one bold embroidered shape."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Navneet stands outside a house, facing a woman in the open doorway. The woman rests her hand on the inside of the doorframe as Navneet gestures toward the house."
+  },
+  {
+   "id": "p4",
+   "scene": "Three people and one broom: in a hallway, Navneet faces Amrita and gestures toward a woman sweeping farther down the same hall. Stitch the broom into the worker’s silhouette so the scene reads as three large figures."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet looks toward the viewer and gestures toward a woman bent over a wide field row, working the soil with both hands. One large sun is just rising over the field."
+  }
+ ]
+}

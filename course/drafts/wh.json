@@ -1,0 +1,114 @@
+{
+ "id": "wh",
+ "step": 3,
+ "title": "ਪੁੱਛੋ: ਕੀ, ਕਿੱਥੇ, ਕਦੋਂ, ਕਿੰਨੇ ਦਾ?",
+ "title_en": "Ask: What, where, when, how much?",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਪੁੱਛ ਸਕੋਗੀਆਂ ਕਿ ਕਿਸੇ ਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ, ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਏ, ਕੰਮ ਕਦੋਂ ਸ਼ੁਰੂ ਕਰਦਾ ਏ ਤੇ ਕੋਈ ਚੀਜ਼ ਕਿੰਨੇ ਦੀ ਏ।",
+ "goal_en": "You’ll be able to ask what someone needs, where they live, when they start work, and how much something costs.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਦੁਕਾਨ ’ਤੇ ਭਾਅ ਨਾ ਪਤਾ ਹੋਵੇ ਤਾਂ ਤੁਸੀਂ ਕੀ ਆਖਦੇ ਓ? ‘ਕਿੰਨੇ ਦਾ?’",
+   "text_en": "At the store, if you don’t know the price, what do you ask? ‘How much?’",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਵੀ How much ਪਹਿਲਾਂ ਆਖੋ, ਤਾਂ ਸਾਹਮਣੇ ਵਾਲੇ ਨੂੰ ਝੱਟ ਪਤਾ ਲੱਗੇ ਕਿ ਤੁਸੀਂ ਭਾਅ ਪੁੱਛ ਰਹੇ ਓ।",
+   "text_en": "In English, say How much first, too, so the other person knows right away you’re asking the price.",
+   "show": "How much"
+  },
+  {
+   "picture": "p4",
+   "text": "ਪਹਿਲਾਂ What, Where ਜਾਂ When, ਫੇਰ do you, ਫੇਰ ਬਾਕੀ ਗੱਲ। ਭਾਅ ਪੁੱਛਣ ਲਈ How much, ਫੇਰ is ਤੇ this।",
+   "text_en": "Start with What, Where or When, then do you, then the rest. For a price: How much, then is and this.",
+   "show": "Where do you live? / How much is this?"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "How much is this?",
+   "punjabi": "ਇਹ ਕਿੰਨੇ ਦਾ ਏ?",
+   "picture": "p2"
+  },
+  {
+   "english": "What do you need?",
+   "punjabi": "ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ?",
+   "picture": "p3"
+  },
+  {
+   "english": "Where do you live?",
+   "punjabi": "ਤੁਸੀਂ ਕਿੱਥੇ ਰਹਿੰਦੇ ਓ?",
+   "picture": "p4"
+  },
+  {
+   "english": "When do you start work?",
+   "punjabi": "ਤੁਸੀਂ ਕੰਮ ਕਦੋਂ ਸ਼ੁਰੂ ਕਰਦੇ ਓ?",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "wh",
+  "sound": "ਵ",
+  "words": [
+   "what",
+   "where",
+   "when"
+  ],
+  "text": "what, where ਤੇ when ਦੇ ਸ਼ੁਰੂ ’ਚ wh ਨੂੰ ਬੁੱਲ੍ਹ ਗੋਲ ਕਰ ਕੇ ‘ਵ’ ਵਾਂਗ ਬੋਲੋ।",
+  "text_en": "At the start of what, where, and when, round your lips and say wh like ‘w.’"
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਦੁਕਾਨ ’ਚ ਪਸੰਦ ਦੀ ਕੋਈ ਚੀਜ਼ ਚੁੱਕੀ ਏ। ਉਹਦਾ ਭਾਅ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਿਵੇਂ ਪੁੱਛੋਗੀਆਂ?",
+   "ask_en": "You’ve picked up something you like at the store. How would you ask the price in English?",
+   "start": "How much",
+   "needs": "Start with How much, then say is, then this or this mug.",
+   "example": "How much is this?"
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਕਿਸੇ ਜਾਣੂ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਿਵੇਂ ਪੁੱਛੋਗੀਆਂ ਕਿ ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਏ?",
+   "ask_en": "How would you ask someone you know where they live in English?",
+   "start": "Where do you",
+   "needs": "Say Where first, then do you, then live.",
+   "example": "Where do you live?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Where you live?",
+   "right": "Where do you live?",
+   "why": "Where ਨਾਲ ਥਾਂ ਪੁੱਛਦੇ ਓ, ਤੇ you live ਤੋਂ ਪਹਿਲਾਂ do ਲਾਉਂਦੇ ਓ।",
+   "why_en": "Where asks for the place, and do goes before you live."
+  },
+  {
+   "wrong": "How much this is?",
+   "right": "How much is this?",
+   "why": "ਭਾਅ ਪੁੱਛਣ ਵੇਲੇ How much ਤੋਂ ਪਿੱਛੋਂ ਪਹਿਲਾਂ is ਆਉਂਦਾ ਏ, ਫੇਰ this।",
+   "why_en": "When you ask the price, is comes right after How much, before this."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are helping at a neighbourhood sale tomorrow. Have her ask what you need, when you start work, and how much something she points to costs.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: At an outdoor market, Navneet holds a big orange squash between herself and Amrita, who plays the seller. Navneet tilts her head and turns her free palm up toward Amrita."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: In a shop, Navneet holds a large blue mug by its handle and points straight at it with her other hand. She looks up at the shopkeeper, waiting for a price."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: A family member wearing a kitchen apron cradles a big empty mixing bowl. Navneet stands beside them with both hands open, ready to fetch whatever they need."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet meets a man outside beside a large house. She gestures toward the house and looks at him; he points farther along the street, showing that he lives down that way."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: A coworker is tying her apron to start her shift. Navneet points up at a large plain round clock with hands but no markings and looks at the coworker."
+  }
+ ]
+}

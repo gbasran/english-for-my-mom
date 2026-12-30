@@ -1,0 +1,38 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ‘Could you help me, please?’ ਕਹਿ ਕੇ ਨਰਮੀ ਨਾਲ ਮਦਦ ਮੰਗ ਸਕੋਗੇ।",
+  "better": "ਤੁਸੀਂ ‘Could you help me, please?’ ਕਹਿ ਕੇ ਨਰਮੀ ਨਾਲ ਮਦਦ ਮੰਗ ਸਕੋਗੇ।",
+  "reason": "ਸਕੋਗੇ is acceptable in respectful everyday Punjabi for a woman."
+ },
+ {
+  "path": "why.1.text",
+  "old": "Can you ਨਾਲ ਤੁਸੀਂ ਪੁੱਛਦੇ ਓ, ‘ਇਹ ਹੋ ਸਕਦਾ ਏ?’ Could you ਨਾਲ ਉਹੀ ਗੱਲ ਨਰਮ ਲੱਗਦੀ ਏ, ਜਿਵੇਂ ‘ਜੀ’ ਲਾਇਆ ਹੋਵੇ।",
+  "better": "Can you ਨਾਲ ਪੁੱਛਦੇ ਓ, ‘ਤੁਸੀਂ ਇਹ ਕਰ ਸਕਦੇ ਓ?’ Could you ਨਾਲ ਉਹੀ ਗੱਲ ਨਰਮ ਲੱਗਦੀ ਏ, ਜਿਵੇਂ ‘ਜੀ’ ਲਾਇਆ ਹੋਵੇ।",
+  "reason": "Can you asks whether the person can do something, not simply whether something is possible."
+ },
+ {
+  "path": "read.sound",
+  "old": "ਉਡ",
+  "better": "ਉੱਡ",
+  "reason": "ਉਡ can suggest a short, unfinished sound. ਉੱਡ is the familiar Punjabi sound closest to the ending in could, would and should."
+ },
+ {
+  "path": "read.text",
+  "old": "could, would ਤੇ should ਤਿੰਨਾਂ ਦੇ ਅਖੀਰ ’ਚ ‘ਉਡ’ ਬੋਲੋ: l ਲਿਖਿਆ ਹੁੰਦਾ ਏ, ਪਰ ਬੋਲਦੇ ਨਹੀਂ।",
+  "better": "could, would ਤੇ should ਤਿੰਨਾਂ ਦੇ ਅਖੀਰ ’ਚ ‘ਉੱਡ’ ਬੋਲੋ। l ਲਿਖਿਆ ਹੁੰਦਾ ਏ, ਪਰ ਬੋਲਦੇ ਨਹੀਂ।",
+  "reason": "Keep the pronunciation cue consistent with read.sound."
+ },
+ {
+  "path": "read.text_en",
+  "old": "Say ‘ਉਡ’ at the end of all three words: the l is written, but you don’t say it.",
+  "better": "Say ‘ਉੱਡ’ at the end of all three words: the l is written, but you don’t say it.",
+  "reason": "Keep the pronunciation cue consistent in both languages."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਜਿਸ ਨੂੰ ਮਦਦ ਲਈ ਆਖਦੇ ਓ, ਉਹਦੇ ਲਈ Could ਤੋਂ ਪਿੱਛੇ you ਕਹੋ।",
+  "better": "ਜੀਹਨੂੰ ਮਦਦ ਲਈ ਆਖਦੇ ਓ, ਉਹਨੂੰ you ਕਹਿੰਦੇ ਓ। Could ਮਗਰੋਂ you ਕਹੋ।",
+  "reason": "ਉਹਦੇ ਲਈ is awkward here. The replacement makes it clear whom you means."
+ }
+]

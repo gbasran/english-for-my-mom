@@ -1,0 +1,26 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਕੋਲ ਦੇ ਜਾਣੇ-ਪਛਾਣੇ ਸ਼ਬਦਾਂ ਤੋਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਔਖੇ ਸ਼ਬਦ ਦਾ ਕੀ ਮਤਲਬ ਹੋ ਸਕਦਾ ਹੈ।",
+  "better": "ਤੁਸੀਂ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਜਾਣੇ-ਪਛਾਣੇ ਸ਼ਬਦਾਂ ਤੋਂ ਔਖੇ ਸ਼ਬਦ ਦੇ ਮਤਲਬ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾ ਸਕੋਗੇ।",
+  "reason": "‘ਕੋਲ ਦੇ’ sounds unnatural for words in a sentence. ‘ਅੰਦਾਜ਼ਾ’ makes it clear she need only guess."
+ },
+ {
+  "path": "why.1.text",
+  "old": "My flight was delayed, so I waited three hours. ਜਹਾਜ਼ ਦੀ ਗੱਲ ਹੈ, ਤੇ waited three hours ਦੱਸਦਾ ਹੈ ਕਿ delayed ਦਾ ਮਤਲਬ ਲੇਟ ਹੈ।",
+  "better": "My flight was delayed, so I waited three hours. ਜਹਾਜ਼ ਦੀ ਗੱਲ ਹੈ। waited three hours ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਏ, delayed ਮਤਲਬ ਲੇਟ।",
+  "reason": "More natural spoken Punjabi and under 25 words."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਕੌਣ ਬੋਲ ਰਿਹਾ ਹੈ, ਗੱਲ ਕਾਹਦੀ ਹੈ ਤੇ ਕੋਲ ਕਿਹੜੇ ਜਾਣੇ-ਪਛਾਣੇ ਸ਼ਬਦ ਨੇ—ਇਨ੍ਹਾਂ ਤੋਂ ਮਤਲਬ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਓ।",
+  "better": "ਕੌਣ ਬੋਲ ਰਿਹਾ ਏ, ਗੱਲ ਕਾਹਦੀ ਏ ਤੇ ਆਲੇ-ਦੁਆਲੇ ਕਿਹੜੇ ਸ਼ਬਦ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ? ਇਨ੍ਹਾਂ ਤੋਂ ਮਤਲਬ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਓ।",
+  "reason": "‘ਕੋਲ’ is awkward here. The question sounds more natural spoken aloud."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਤੁਸੀਂ ਪਿਛਲੀ ਵਾਰੀ ਮੀਂਹ ’ਚ ਕਦੋਂ ਪੂਰੇ ਭਿੱਜ ਗਏ ਸੀ?",
+  "better": "ਤੁਸੀਂ ਪਿਛਲੀ ਵਾਰ ਮੀਂਹ ’ਚ ਕਦੋਂ ਪੂਰੀ ਭਿੱਜ ਗਏ ਸੀ?",
+  "reason": "‘ਪੂਰੀ’ refers to the woman. ‘ਗਏ ਸੀ’ stays respectful with ਤੁਸੀਂ."
+ }
+]

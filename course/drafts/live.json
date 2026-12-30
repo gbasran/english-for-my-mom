@@ -1,0 +1,114 @@
+{
+ "id": "live",
+ "step": 0,
+ "title": "ਘਰ ਕਿੱਥੇ, ਕੰਮ ਕਿੱਥੇ?",
+ "title_en": "Where I Live and Work",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕਿੱਥੇ ਰਹਿੰਦੇ ਓ ਤੇ ਕਿੱਥੇ ਕੰਮ ਕਰਦੇ ਓ।",
+ "goal_en": "You’ll be able to say in English where you live and where you work.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਪੰਜਾਬੀ ’ਚ ਤੁਸੀਂ ਆਖਦੇ ਓ, ‘ਮੈਂ ਬੇਕਰੀ ’ਚ ਕੰਮ ਕਰਦੀ ਆਂ।’ ਬੇਕਰੀ ਦਾ ਨਾਂ ਕੰਮ ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਏ।",
+   "text_en": "In Punjabi, when you say ‘I work at a bakery,’ the bakery comes before the work.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਪਹਿਲਾਂ I work ਆਖੋ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਹਿਲਾਂ ਪਤਾ ਲੱਗਦਾ ਏ ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਓ, ਫੇਰ ਕਿੱਥੇ।",
+   "text_en": "In English, say ‘I work’ first. The person listening hears what you do, then where you do it.",
+   "show": "I work at a bakery"
+  },
+  {
+   "picture": "p1",
+   "text": "ਸ਼ਹਿਰ ਜਾਂ ਮੁਲਕ ਦੇ ਨਾਂ ਤੋਂ ਪਹਿਲਾਂ in ਆਖੋ। ਘਰੇ ਕੰਮ ਕਰਦੇ ਓ ਤਾਂ at home, ਬੇਕਰੀ ’ਚ ਤਾਂ at a bakery।",
+   "text_en": "Use ‘in’ before a city or country name. Say ‘at home’ or ‘at a bakery’ for these workplaces.",
+   "show": "I live in / I work at"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I live in Canada.",
+   "punjabi": "ਮੈਂ ਕੈਨੇਡਾ ’ਚ ਰਹਿੰਦੀ ਆਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I work at home.",
+   "punjabi": "ਮੈਂ ਘਰੇ ਕੰਮ ਕਰਦੀ ਆਂ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I live in Toronto.",
+   "punjabi": "ਮੈਂ ਟੋਰਾਂਟੋ ’ਚ ਰਹਿੰਦੀ ਆਂ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I work at a bakery.",
+   "punjabi": "ਮੈਂ ਬੇਕਰੀ ’ਚ ਕੰਮ ਕਰਦੀ ਆਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "at",
+  "sound": "ਐਟ",
+  "words": [
+   "at",
+   "cat",
+   "mat"
+  ],
+  "text": "ਬਿੱਲੀ ਨੂੰ cat ਤੇ ਚਟਾਈ ਨੂੰ mat ਆਖਦੇ ਨੇ, ਤੇ ਦੋਹਾਂ ਦੇ ਅਖੀਰ ’ਚ at ਵਾਲੀ ‘ਐਟ’ ਦੀ ਆਵਾਜ਼ ਆਉਂਦੀ ਏ।",
+  "text_en": "A cat is ਬਿੱਲੀ and a mat is ਚਟਾਈ; both end with the sound you hear when you say ‘at’ by itself."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਜਾਂ ਮੁਲਕ ’ਚ ਰਹਿੰਦੇ ਓ?",
+   "ask_en": "What city or country do you live in?",
+   "start": "I live in",
+   "needs": "Say ‘I live in’ followed by the name of the learner’s city or country.",
+   "example": "I live in Canada."
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਕਿੱਥੇ ਕੰਮ ਕਰਦੇ ਓ?",
+   "ask_en": "Where do you work?",
+   "start": "I work at",
+   "needs": "Say ‘I work at’ followed by ‘home’ or a naturally phrased workplace, such as ‘a bakery’ or ‘a store.’",
+   "example": "I work at home."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I at home work.",
+   "right": "I work at home.",
+   "why": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਪਹਿਲਾਂ I work ਆਉਂਦਾ ਏ, ਫੇਰ at home।",
+   "why_en": "In English, ‘I work’ comes first, and ‘at home’ comes after."
+  },
+  {
+   "wrong": "I live at Toronto.",
+   "right": "I live in Toronto.",
+   "why": "ਜਦੋਂ ਤੁਸੀਂ ਦੱਸਦੇ ਓ ਕਿ ਕਿਹੜੇ ਸ਼ਹਿਰ ’ਚ ਰਹਿੰਦੇ ਓ, ਤਾਂ ਸ਼ਹਿਰ ਦੇ ਨਾਂ ਤੋਂ ਪਹਿਲਾਂ in ਆਉਂਦਾ ਏ।",
+   "why_en": "When you say which city you live in, put ‘in’ before the city’s name."
+  }
+ ],
+ "talk": "Amrita, pretend you’re a new neighbour meeting Navneet at the community centre. Ask her where she lives, first the country and then the city, and ask where she works. Switch roles so Navneet can hear you answer the same questions.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet leans forward to work at a bakery counter, with a broad city skyline curving around her. In flat embroidered folk art, make the counter a bold spot inside the wide skyline."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet opens the front window of her home in the morning. A large Canadian maple-leaf flag hangs beside the home, with both shapes clear in flat embroidered folk art."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet works at a sewing machine inside the bold cutaway shape of her home. Frame her and the machine under the big peaked roof in flat embroidered folk art."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet steps out of her front doorway in slippers, with the unmistakable CN Tower rising just beyond it. Render the home doorway and tower as two large, contrasting embroidered shapes."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet stands behind a bakery counter in a baker’s apron, setting down a big round loaf. In flat embroidered folk art, make the loaf and counter the two bold shapes beside her."
+  }
+ ]
+}

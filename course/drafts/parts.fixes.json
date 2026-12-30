@@ -1,0 +1,56 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕਦੋਂ ਵੇਲਾ ਏ, ਕੀਹਦੇ ’ਤੇ ਭਰੋਸਾ ਏ, ਕੌਣ ਖੁਸ਼ ਨਹੀਂ ਤੇ ਤੁਸੀਂ ਪੈਸੇ ਕਿਵੇਂ ਮੋੜ ਸਕਦੇ ਹੋ।",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕਦੋਂ ਵੇਲਾ ਏ, ਕੀਹਦੇ ’ਤੇ ਭਰੋਸਾ ਏ, ਕੌਣ ਖੁਸ਼ ਨਹੀਂ ਤੇ ਪੈਸੇ ਕਿਵੇਂ ਮੋੜ ਸਕਦੇ ਹੋ।",
+  "reason": "ਦੂਜੀ ਵਾਰ ‘ਤੁਸੀਂ’ ਕਹਿਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+ },
+ {
+  "path": "why.1.text",
+  "old": "English ’ਚ ਵੀ ਨਿੱਕਾ ਟੁਕੜਾ ਗੱਲ ਬਦਲ ਦਿੰਦਾ ਏ: un- ਮਤਲਬ ‘ਨਹੀਂ’, re- ਮਤਲਬ ‘ਫੇਰ’, -able ਮਤਲਬ ‘ਹੋ ਸਕਦਾ ਏ’।",
+  "better": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਵੀ ਨਿੱਕਾ ਟੋਟਾ ਮਤਲਬ ਬਦਲ ਦਿੰਦਾ ਏ। un- ‘ਨਹੀਂ’, re- ‘ਫੇਰ’ ਜਾਂ ‘ਵਾਪਸ’, -able ‘ਕੀਤਾ ਜਾ ਸਕਦਾ ਏ’।",
+  "reason": "repay ’ਚ re- ਦਾ ਮਤਲਬ ਪੈਸੇ ਵਾਪਸ ਦੇਣਾ ਏ, ਫੇਰ ਪੈਸੇ ਦੇਣਾ ਨਹੀਂ।"
+ },
+ {
+  "path": "why.1.text_en",
+  "old": "In English, too, a little piece changes the meaning: un- means ‘not,’ re- means ‘again,’ and -able means ‘can be done.’",
+  "better": "Little pieces change meanings: un- can mean ‘not,’ re- ‘again’ or ‘back,’ and -able ‘can be done.’",
+  "reason": "In repay, re- means ‘back,’ not ‘again.’ These meanings do not apply to every word."
+ },
+ {
+  "path": "sentences.1.punjabi",
+  "old": "ਇਸ ਬੱਸ ’ਤੇ ਭਰੋਸਾ ਏ।",
+  "better": "ਇਹ ਬੱਸ ਭਰੋਸੇਯੋਗ ਏ।",
+  "reason": "The English describes the bus itself, not just the speaker’s trust in it."
+ },
+ {
+  "path": "sentences.2.punjabi",
+  "old": "ਮੈਨੂੰ ਇਹ ਚੰਗਾ ਨਹੀਂ ਲੱਗਿਆ।",
+  "better": "ਮੈਂ ਇਸ ਤੋਂ ਖੁਸ਼ ਨਹੀਂ ਹਾਂ।",
+  "reason": "The English says how she feels now, not that she disliked something earlier."
+ },
+ {
+  "path": "read.text",
+  "old": "ਇਨ੍ਹਾਂ ਲਫ਼ਜ਼ਾਂ ਦੇ ਅਖੀਰ ’ਚ able ਨੂੰ ਹੌਲੀ ਜਿਹੀ ‘ਅਬਲ’ ਪੜ੍ਹੋ; washable ਮਤਲਬ ਜਿਸ ਨੂੰ ਧੋ ਸਕਦੇ ਹੋ।",
+  "better": "ਇਨ੍ਹਾਂ ਲਫ਼ਜ਼ਾਂ ਦੇ ਅਖੀਰ ’ਚ able ਨੂੰ ਹੌਲੀ ਜਿਹਾ ‘ਅਬਲ’ ਪੜ੍ਹੋ। washable ਮਤਲਬ ਜਿਹਨੂੰ ਧੋ ਸਕਦੇ ਹੋ।",
+  "reason": "‘ਹੌਲੀ ਜਿਹਾ ਪੜ੍ਹੋ’ ਤੇ ‘ਜਿਹਨੂੰ’ ਬੋਲਚਾਲ ’ਚ ਵਧੇਰੇ ਸੁਭਾਵਿਕ ਨੇ।"
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਤੁਸੀਂ ਜਿਹੜੀ ਬੱਸ ਜਾਂ ਗੱਡੀ ਲੈਂਦੇ ਹੋ, ਕੀ ਉਹਦੇ ’ਤੇ ਭਰੋਸਾ ਏ?",
+  "better": "ਤੁਸੀਂ ਜਿਹੜੀ ਬੱਸ ਜਾਂ ਗੱਡੀ ’ਚ ਜਾਂਦੇ ਹੋ, ਉਹਦਾ ਭਰੋਸਾ ਏ?",
+  "reason": "ਆਪਣੀ ਗੱਡੀ ਵਰਤਣ ਲਈ ‘ਗੱਡੀ ਲੈਂਦੇ ਹੋ’ ਨਹੀਂ ਕਹਿੰਦੇ।"
+ },
+ {
+  "path": "pictures.0.scene",
+  "old": "One person and two things: Navneet touches a big spoonful of ghee to a round roti. In flat, bold stitches, show the little golden patch spreading while the roti keeps its round shape.",
+  "better": "One person and two things: Navneet spreads a little ghee on a round roti. In flat, bold stitches, show the golden patch spreading while the roti keeps its round shape.",
+  "reason": "The spoken line says a little ghee, not a big spoonful."
+ },
+ {
+  "path": "pictures.1.scene",
+  "old": "Two people and one thing: Amrita approaches Navneet, whose hands are empty. Navneet turns toward Amrita with a relaxed smile and draws out an empty chair for her to sit and talk.",
+  "better": "Two people and one thing: Amrita approaches Navneet. Navneet turns toward her with a relaxed smile and pulls out an empty chair, inviting her to sit and talk.",
+  "reason": "‘Pulls out a chair’ is the natural expression here."
+ }
+]

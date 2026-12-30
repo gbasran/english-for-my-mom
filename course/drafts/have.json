@@ -1,0 +1,114 @@
+{
+ "id": "have",
+ "step": 0,
+ "title": "ਦੱਸੋ, ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ",
+ "title_en": "Say what you have",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ।",
+ "goal_en": "You’ll be able to say what you have in English.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਗੱਡੀ ਬਾਹਰ ਖੜ੍ਹੀ ਹੈ, ਚਾਬੀ ਤੁਹਾਡੇ ਹੱਥ ’ਚ ਹੈ। ਪੰਜਾਬੀ ’ਚ ਤੁਸੀਂ ਕਹਿੰਦੇ ਹੋ, ‘ਮੇਰੇ ਕੋਲ ਗੱਡੀ ਹੈ।’",
+   "text_en": "The car is parked outside, and the key is in your hand. In Punjabi, you say, ‘I have a car.’",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਪਹਿਲਾਂ ਦੱਸੋ ਗੱਡੀ ਕਿਹਦੇ ਕੋਲ ਹੈ। ਚਾਬੀ ਤੁਹਾਡੇ ਹੱਥ ’ਚ ਹੈ, ਸੋ ਪਹਿਲਾਂ I ਬੋਲੋ: I have a car.",
+   "text_en": "In English, first say who has the car. The key is in your hand, so say I first: I have a car.",
+   "show": "I have a car"
+  },
+  {
+   "picture": "p2",
+   "text": "ਤੁਹਾਡੇ ਕੋਲ ਗੱਡੀ ਹੋਵੇ ਜਾਂ ਤੁਹਾਡਾ ਸਿਰ ਦੁਖੇ, ਦੋਹਾਂ ਲਈ I have ਨਾਲ ਗੱਲ ਸ਼ੁਰੂ ਕਰੋ।",
+   "text_en": "Whether you have a car or your head hurts, start with I have.",
+   "show": "I have"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I have a headache.",
+   "punjabi": "ਮੇਰਾ ਸਿਰ ਦੁਖਦਾ ਹੈ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I have two children.",
+   "punjabi": "ਮੇਰੇ ਦੋ ਬੱਚੇ ਨੇ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I have time for tea.",
+   "punjabi": "ਮੇਰੇ ਕੋਲ ਚਾਹ ਪੀਣ ਦਾ ਵੇਲਾ ਹੈ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I have a job at a store.",
+   "punjabi": "ਮੈਂ ਇੱਕ ਦੁਕਾਨ ’ਤੇ ਕੰਮ ਕਰਦੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ea",
+  "sound": "ਈ",
+  "words": [
+   "tea",
+   "eat",
+   "seat"
+  ],
+  "text": "tea (ਚਾਹ), eat (ਖਾਣਾ) ਤੇ seat (ਬੈਠਣ ਦੀ ਥਾਂ) ਵਿੱਚ ea ਨੂੰ ‘ਈ’ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In tea, eat, and seat, read ea as ‘ee.’"
+ },
+ "yours": [
+  {
+   "ask": "ਹੁਣ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ, ਫ਼ੋਨ, ਚਾਬੀ ਜਾਂ ਕੁਝ ਹੋਰ?",
+   "ask_en": "What do you have with you now, a phone, a key, or something else?",
+   "start": "I have",
+   "needs": "Starts with I have and names something the learner has with her.",
+   "example": "I have a phone."
+  },
+  {
+   "ask": "ਅੱਜ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਕਰਨ ਦਾ ਵੇਲਾ ਹੈ?",
+   "ask_en": "What do you have time to do today?",
+   "start": "I have time",
+   "needs": "Starts with I have time and says what the learner has time for.",
+   "example": "I have time for tea."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I am have a car.",
+   "right": "I have a car.",
+   "why": "ਜਦੋਂ ਦੱਸਣਾ ਹੋਵੇ ਕਿ ਗੱਡੀ ਤੁਹਾਡੇ ਕੋਲ ਹੈ, ਤਾਂ I ਤੋਂ ਫ਼ੌਰਨ ਮਗਰੋਂ have ਬੋਲੋ।",
+   "why_en": "When you’re saying you have a car, put have right after I."
+  },
+  {
+   "wrong": "I have headache.",
+   "right": "I have a headache.",
+   "why": "ਜਿਵੇਂ ਗੱਡੀ ਲਈ a car ਇਕੱਠਾ ਬੋਲਦੇ ਹੋ, ਉਸੇ ਤਰ੍ਹਾਂ ਸਿਰ ਦੀ ਪੀੜ ਲਈ a headache ਇਕੱਠਾ ਬੋਲੋ।",
+   "why_en": "Say a headache together, just as you say a car together."
+  }
+ ],
+ "talk": "Amrita, play a neighbour who runs into Navneet after work and invites her for tea. Ask where she works, who’s in her family, and whether she has time for tea; then notice her rubbing her head and ask what’s wrong.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet stands beside her parked car, closing her hand around an oversized car key with its tip still visible. Use broad embroidered shapes and frame her hand where it overlaps the car."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and one thing: Navneet sits in a broad chair, pressing both hands to her temples with her eyes squeezed shut. Tilt her head forward and use bold, flat embroidered shapes."
+  },
+  {
+   "id": "p3",
+   "scene": "Three people and no objects: Navneet stands between her two children, with one arm around each. Both children lean against her, forming one close family group in three broad, flat embroidered shapes."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet smiles with relaxed shoulders, cradling a large cup of steaming tea in both hands. A plain round clock hangs beside her, with hands but no markings. Use broad, flat embroidered shapes."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet wears a plain work apron and stands on the cashier’s side of a wide grocery checkout counter, welcoming a customer on the other side. Use large, flat embroidered shapes."
+  }
+ ]
+}

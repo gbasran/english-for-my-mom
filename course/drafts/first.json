@@ -1,0 +1,114 @@
+{
+ "id": "first",
+ "step": 9,
+ "title": "ਪਹਿਲਾਂ ਕੀ ਹੋਇਆ, ਫੇਰ ਕੀ?",
+ "title_en": "What happened first? What came next?",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਪਹਿਲਾਂ ਕੀ ਕੀਤਾ, ਫੇਰ ਕੀ ਤੇ ਉਹਦੇ ਪਿੱਛੋਂ ਕੀ ਕੀਤਾ।",
+ "goal_en": "You’ll be able to say what you did first, what you did next, and what you did after that.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਬੱਸ ਪਹਿਲਾਂ ਲਾਲ ਘਰ ਕੋਲੋਂ ਲੰਘਦੀ ਏ, ਫੇਰ ਵੱਡੇ ਰੁੱਖ ਕੋਲੋਂ।",
+   "text_en": "The bus goes past the red house first, then past the big tree.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "First ਤੇ Then ਰਾਹ ’ਚ ਲੱਗੇ ਬੋਰਡਾਂ ਵਰਗੇ ਨੇ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਪਹਿਲਾਂ ਕੀ ਹੋਇਆ ਤੇ ਫੇਰ ਕੀ।",
+   "text_en": "In English, First and Then are like little signs along the road: they help the listener know what happened first and what came next.",
+   "show": "First · Then"
+  },
+  {
+   "picture": "p1",
+   "text": "ਪਹਿਲਾਂ First ਕਹੋ, ਫੇਰ Then ਜਾਂ After that।",
+   "text_en": "Start with First, and use Then or After that for what came next.",
+   "show": "First · Then · After that"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "First I went to work.",
+   "punjabi": "ਪਹਿਲਾਂ ਮੈਂ ਕੰਮ ’ਤੇ ਗਈ।",
+   "picture": "p2"
+  },
+  {
+   "english": "Then I picked up my son.",
+   "punjabi": "ਫੇਰ ਮੈਂ ਆਪਣੇ ਮੁੰਡੇ ਨੂੰ ਲੈਣ ਗਈ।",
+   "picture": "p3"
+  },
+  {
+   "english": "After that I cooked at home.",
+   "punjabi": "ਉਹਦੇ ਪਿੱਛੋਂ ਮੈਂ ਘਰੇ ਰੋਟੀ ਬਣਾਈ।",
+   "picture": "p4"
+  },
+  {
+   "english": "Then I talked to my son at home.",
+   "punjabi": "ਫੇਰ ਮੈਂ ਘਰੇ ਆਪਣੇ ਮੁੰਡੇ ਨਾਲ ਗੱਲ ਕੀਤੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "th",
+  "sound": "ਦ ਵਰਗੀ ਆਵਾਜ਼",
+  "words": [
+   "then",
+   "that",
+   "the"
+  ],
+  "text": "then, that ਤੇ the ਵਿੱਚ th ਬੋਲਣ ਵੇਲੇ ਜੀਭ ਦੰਦਾਂ ਵਿਚਕਾਰ ਹੌਲੀ ਜਿਹੀ ਰੱਖੋ ਤੇ ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢੋ।",
+  "text_en": "For th in then, that, and the, put your tongue lightly between your teeth and make a sound close to Punjabi ਦ."
+ },
+ "yours": [
+  {
+   "ask": "ਅੱਜ ਸਵੇਰੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਕੀ ਕੀਤਾ ਤੇ ਫੇਰ ਕੀ ਕੀਤਾ?",
+   "ask_en": "What did you do first this morning, and what did you do next?",
+   "start": "First I",
+   "needs": "Say two things you did this morning in the order they happened. Start the first with “First” and the next with “Then.”",
+   "example": "First I cooked. Then I went to work."
+  },
+  {
+   "ask": "ਉਹਦੇ ਪਿੱਛੋਂ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+   "ask_en": "What did you do after that?",
+   "start": "After that I",
+   "needs": "Start with “After that” and say one thing you did after the two things you just told me.",
+   "example": "After that I talked to my son."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "The first I went to work.",
+   "right": "First I went to work.",
+   "why": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਕੀਤਾ, ਇਹ ਦੱਸਣ ਲਈ ਇਕੱਲਾ First ਹੀ ਕਾਫ਼ੀ ਏ।",
+   "why_en": "First on its own tells the listener what you did first."
+  },
+  {
+   "wrong": "After I cooked.",
+   "right": "After that I cooked.",
+   "why": "ਇੱਥੇ After that ਕਹੋ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗੂ ਕਿ ਤੁਸੀਂ ਪਹਿਲਾ ਕੰਮ ਮੁਕਾ ਕੇ ਰੋਟੀ ਬਣਾਈ।",
+   "why_en": "Say that with After so the listener knows the cooking came after the thing you just told them about."
+  }
+ ],
+ "talk": "Amrita, play a friend who calls Navneet after dinner and asks what she did after work. Ask what she did first, what she did next, and what she did after that, one question at a time. Then ask her to tell you the whole story so you can follow it without stopping her.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "No people and three things: a bus, a red house, and a broad green tree. The bus has just passed the house and is heading toward the tree, all in big flat stitched shapes."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet, a grocery store doorway, and a wide checkout counter. In her work apron, Navneet steps through the doorway toward the counter, shown in bold, flat embroidered shapes."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Navneet, her son, and a parked car. Navneet holds the back door open as her son, still wearing his school backpack, climbs inside. Use broad stitched shapes."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet, her stove at home, and a big cooking pot. Navneet holds the pot by both handles as steam rises from it, drawn as one broad embroidered curl."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet, her son, and a sofa. Sitting face to face on the sofa, Navneet speaks with one hand raised while her son leans in to listen. Use simple stitched shapes."
+  }
+ ]
+}

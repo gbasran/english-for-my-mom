@@ -1,0 +1,114 @@
+{
+ "id": "ed",
+ "step": 5,
+ "title": "ਦੱਸੋ, ਕੱਲ੍ਹ ਕੀ ਕੀਤਾ",
+ "title_en": "Say what you did yesterday",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕੱਲ੍ਹ ਕੀ ਕੀਤਾ—ਕੰਮ ਕੀਤਾ, ਖਾਣਾ ਬਣਾਇਆ ਜਾਂ ਕਿਸੇ ਨਾਲ ਗੱਲ ਕੀਤੀ।",
+ "goal_en": "You’ll be able to say what you did yesterday: you worked, cooked, or talked to someone.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਜਦੋਂ ਤੁਸੀਂ ਆਖਦੇ ਹੋ, ‘ਕੱਲ੍ਹ ਖਾਣਾ ਬਣਾ ਲਿਆ ਸੀ,’ ਤਾਂ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਖਾਣਾ ਬਣ ਗਿਆ ਸੀ।",
+   "text_en": "When you say, ‘I finished cooking yesterday,’ the person listening knows the cooking was done.",
+   "show": "yesterday"
+  },
+  {
+   "picture": "p1",
+   "text": "ਜਿਵੇਂ ‘ਬਣਾ ਲਿਆ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕੰਮ ਹੋ ਗਿਆ, ਉਵੇਂ English ’ਚ cook ਦੇ ਪਿੱਛੇ ed ਲਾ ਕੇ cooked ਆਖਦੇ ਹਾਂ।",
+   "text_en": "Just as ‘ਬਣਾ ਲਿਆ’ tells us the cooking is done, in English we put ed at the end of cook and say cooked.",
+   "show": "cook + ed = cooked"
+  },
+  {
+   "picture": "p1",
+   "text": "worked, cooked, talked, ਪਿੱਛੇ ਨਿੱਕੀ ਜਿਹੀ ‘ਟ’ ਦੱਸਦੀ ਹੈ ਕਿ ਗੱਲ ਪਹਿਲਾਂ ਦੀ ਹੈ।",
+   "text_en": "Worked, cooked, talked: that quick t tells you it happened earlier.",
+   "show": "worked · cooked · talked"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I worked yesterday.",
+   "punjabi": "ਮੈਂ ਕੱਲ੍ਹ ਕੰਮ ਕੀਤਾ ਸੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I cooked at six.",
+   "punjabi": "ਮੈਂ ਛੇ ਵਜੇ ਖਾਣਾ ਬਣਾਇਆ ਸੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I talked to Amrita.",
+   "punjabi": "ਮੈਂ ਅੰਮ੍ਰਿਤਾ ਨਾਲ ਗੱਲ ਕੀਤੀ ਸੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I worked in the morning.",
+   "punjabi": "ਮੈਂ ਸਵੇਰੇ ਕੰਮ ਕੀਤਾ ਸੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ed",
+  "sound": "ਟ",
+  "words": [
+   "worked",
+   "cooked",
+   "talked"
+  ],
+  "text": "ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਸ਼ਬਦਾਂ ਦੇ ਅਖ਼ੀਰ ’ਚ ed ਨੂੰ ਨਿੱਕੀ ਜਿਹੀ ‘ਟ’ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In these three words, read ed at the end as a quick t sound."
+ },
+ "yours": [
+  {
+   "ask": "ਪਿਛਲੀ ਵਾਰੀ ਤੁਸੀਂ ਕਦੋਂ ਖਾਣਾ ਬਣਾਇਆ ਸੀ?",
+   "ask_en": "When did you last cook?",
+   "start": "I cooked",
+   "needs": "Say I cooked with the quick final t sound and tell when.",
+   "example": "I cooked yesterday."
+  },
+  {
+   "ask": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕਿਸ ਨਾਲ ਗੱਲ ਕੀਤੀ ਸੀ?",
+   "ask_en": "Who did you talk to yesterday?",
+   "start": "I talked to",
+   "needs": "Say I talked to with the quick final t sound in talked, and say who you talked to.",
+   "example": "I talked to Amrita."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I work yesterday.",
+   "right": "I worked yesterday.",
+   "why": "ਕੱਲ੍ਹ ਦੇ ਕੰਮ ਲਈ I worked ਆਖੋ। I work ਸੁਣ ਕੇ ਰੋਜ਼ ਦੇ ਕੰਮ ਦਾ ਭੁਲੇਖਾ ਪੈ ਸਕਦਾ ਹੈ।",
+   "why_en": "Say I worked for yesterday. I work can sound like something you do every day."
+  },
+  {
+   "wrong": "I cook-id at six.",
+   "right": "I cooked at six.",
+   "why": "cooked ਦੇ ਅਖ਼ੀਰ ’ਚ ਬੱਸ ਨਿੱਕੀ ਜਿਹੀ ‘ਟ’ ਹੈ, ਵੱਖਰਾ ‘ਇਡ’ ਨਹੀਂ।",
+   "why_en": "Cooked ends with a quick t sound, not a separate ‘id’ sound."
+  }
+ ],
+ "talk": "Amrita, imagine you and Navneet are chatting on the bus about yesterday. Share one thing you did, then ask Navneet when she worked or cooked and who she talked to. Let her finish each answer before you say it back with the short ending.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet sets her broad cooking spoon beside a pot of cooked dal. Use flat embroidery with one large folded-back fabric corner, the picture cue for yesterday."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet, in a work apron, sets a chunky tape dispenser beside a carton she has just sealed. Repeat the folded-back fabric corner from p1 to show yesterday."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet stirs dal as it cooks in a pot. Above her, a plain round clock has its long hand straight up and its short hand straight down."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet faces Amrita across a broad table. As Navneet finishes speaking, her open hand comes to rest on the tabletop and Amrita nods back."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet stands beside a full harvest basket, brushing soil from her hands after picking vegetables. A large sun is just rising over the field into a pale morning sky."
+  }
+ ]
+}

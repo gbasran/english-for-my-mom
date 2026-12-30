@@ -1,0 +1,44 @@
+[
+ {
+  "path": "title",
+  "old": "ਦੱਸੋ, ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਕਰਦੇ",
+  "better": "ਦੱਸੋ, ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਕਰਦੀਆਂ",
+  "reason": "Use the respectful form for a woman."
+ },
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਕਰਦੇ ਤੇ ਉਹ ਕੀ ਨਹੀਂ ਕਰਦੀ।",
+  "better": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਕਰਦੀਆਂ ਤੇ ਉਹ ਕੀ ਨਹੀਂ ਕਰਦੀ।",
+  "reason": "Use the respectful form for a woman."
+ },
+ {
+  "path": "why.1.text",
+  "old": "Do you ਵਾਲੇ do ਨਾਲ not ਲਾਓ। ਛੇਤੀ ਬੋਲੋ ਤਾਂ don’t, ਤੇ ਕੰਮ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ‘ਨਹੀਂ’ ਆ ਜਾਂਦਾ ਹੈ।",
+  "better": "Do you ਵਾਲੇ do ਨਾਲ not ਲਾਓ। ਛੋਟਾ ਕਰਕੇ ਬੋਲੋ ਤਾਂ don’t। ਕੰਮ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ‘ਨਹੀਂ’ ਆ ਜਾਂਦਾ ਏ।",
+  "reason": "Don’t is a shorter way of saying do not, not simply a matter of speaking fast."
+ },
+ {
+  "path": "why.1.text_en",
+  "old": "Put not with the same do from Do you? Say it fast: don’t. Now the ‘no’ comes before you say what you do.",
+  "better": "Add not to the do in ‘Do you?’ Say it the short way: don’t. The ‘no’ comes before what you do.",
+  "reason": "Speaking quickly alone does not turn do not into don’t."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਖਾਂਦੇ ਜਾਂ ਪੀਂਦੇ?",
+  "better": "ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਖਾਂਦੀਆਂ ਜਾਂ ਪੀਂਦੀਆਂ?",
+  "reason": "Address the woman respectfully in the feminine."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "I ਨਾਲ not ਨੂੰ do ਦਾ ਸਾਥ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ eat ਤੋਂ ਪਹਿਲਾਂ don’t ਕਹੋ।",
+  "better": "ਇੱਥੇ ਇਕੱਲਾ not ਨਹੀਂ ਚੱਲਦਾ। eat ਤੋਂ ਪਹਿਲਾਂ don’t ਕਹੋ।",
+  "reason": "More natural spoken Punjabi. It also avoids suggesting that I always needs do with not."
+ },
+ {
+  "path": "slips.0.why_en",
+  "old": "With I, not needs do, so say don’t before eat.",
+  "better": "Not alone won’t do here. Say don’t before eat.",
+  "reason": "The original rule is too broad: ‘I am not’ and ‘I cannot’ do not need do."
+ }
+]

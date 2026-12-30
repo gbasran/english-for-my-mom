@@ -1,0 +1,38 @@
+[
+ {
+  "path": "why.0.text",
+  "old": "ਫਲਾਂ ਵਾਲੇ ਕੋਲ ਤੁਸੀਂ ਆਖਦੇ ਹੋ, “ਮੈਨੂੰ ਇੱਕ ਸੇਬ ਚਾਹੀਦਾ ਸੀ ਜੀ।”",
+  "better": "ਫਲਾਂ ਵਾਲੇ ਕੋਲ ਤੁਸੀਂ ਆਖਦੇ ਹੋ, “ਮੈਨੂੰ ਇੱਕ ਸੇਬ ਚਾਹੀਦਾ ਸੀ ਜੀ।”",
+  "reason": "Respectful ਤੁਸੀਂ ਆਖਦੇ ਹੋ is natural for a woman as well."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਕੁਝ ਮੰਗਣਾ ਹੋਵੇ ਤਾਂ I would like ਆਖੋ; ਛੇਤੀ ਬੋਲੋ ਤਾਂ I’d like।",
+  "better": "ਕੁਝ ਮੰਗਣਾ ਹੋਵੇ ਤਾਂ I would like ਜਾਂ ਛੋਟਾ ਕਰਕੇ I’d like ਆਖੋ।",
+  "reason": "I’d like is a shorter way of saying I would like, even when speaking slowly."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "When you ask for something, say I would like; in quick speech, it’s I’d like.",
+  "better": "When asking for something, say I would like or, for short, I’d like.",
+  "reason": "The shorter wording is not limited to quick speech."
+ },
+ {
+  "path": "sentences.3.punjabi",
+  "old": "ਮੈਨੂੰ ਬਾਰੀ ਕੋਲ ਬੈਠਣ ਲਈ ਥਾਂ ਚਾਹੀਦੀ ਸੀ ਜੀ।",
+  "better": "ਮੈਨੂੰ ਬਾਰੀ ਕੋਲ ਵਾਲੀ ਸੀਟ ਚਾਹੀਦੀ ਸੀ ਜੀ।",
+  "reason": "ਸੀਟ is everyday Punjabi and means a seat rather than just room to sit."
+ },
+ {
+  "path": "read.text",
+  "old": "like, bike (ਸਾਈਕਲ) ਤੇ hike (ਪੈਦਲ ਲੰਮੀ ਸੈਰ) ਦੇ ਅਖੀਰ ’ਚ ike ਨੂੰ ‘ਆਇਕ’ ਪੜ੍ਹੋ।",
+  "better": "like, bike (ਸਾਈਕਲ) ਤੇ hike (ਲੰਮੀ ਸੈਰ) ਦੇ ਅਖੀਰ ’ਚ ike ਨੂੰ ‘ਆਇਕ’ ਪੜ੍ਹੋ।",
+  "reason": "ਲੰਮੀ ਸੈਰ is more natural in spoken Punjabi than ਪੈਦਲ ਲੰਮੀ ਸੈਰ."
+ },
+ {
+  "path": "pictures.1.scene",
+  "old": "Two people and one thing: Navneet, a server, and a tall clear glass of water. The server holds the glass at chest height while Navneet points to the blue water inside.",
+  "better": "Two people and one thing: Navneet, a server, and a tall glass of clear water. The server holds the glass while Navneet gestures toward it with an open palm.",
+  "reason": "Blue water could look like a flavoured drink. Clear water and an open palm show the intended request."
+ }
+]

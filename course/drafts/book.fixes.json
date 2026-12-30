@@ -1,0 +1,50 @@
+[
+ {
+  "path": "goal",
+  "old": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਮਿਲਣ ਦਾ ਟਾਈਮ ਮੰਗ ਸਕੋਗੇ, ਦੱਸ ਸਕੋਗੇ ਕਿ ਕਦੋਂ ਆ ਸਕਦੇ ਹੋ, ਤੇ ਪੱਕਾ ਹੋਇਆ ਦਿਨ ਤੇ ਟਾਈਮ ਮੁੜ ਬੋਲ ਸਕੋਗੇ।",
+  "better": "ਫ਼ੋਨ ’ਤੇ ਤੁਸੀਂ ਮਿਲਣ ਦਾ ਟਾਈਮ ਮੰਗ ਸਕੋਗੇ, ਦੱਸ ਸਕੋਗੇ ਕਿ ਕਦੋਂ ਆ ਸਕਦੀਆਂ ਹੋ ਤੇ ਪੱਕਾ ਹੋਇਆ ਦਿਨ ਤੇ ਟਾਈਮ ਦੁਹਰਾ ਸਕੋਗੇ।",
+  "reason": "Use ਆ ਸਕਦੀਆਂ ਹੋ when addressing a woman. ਦੁਹਰਾ ਸਕੋਗੇ sounds more natural here."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਜਦੋਂ ਕਿਸੇ ਨੂੰ ਘਰੇ ਰੋਟੀ ਖਾਣ ਲਈ ਸੱਦਦੇ ਹੋ, ਪਹਿਲਾਂ ਰੋਟੀ ਦੀ ਗੱਲ ਕਰਦੇ ਹੋ, ਫੇਰ ਪੁੱਛਦੇ ਹੋ ਕਦੋਂ ਆ ਸਕਦੇ ਨੇ।",
+  "better": "ਜਦੋਂ ਕਿਸੇ ਨੂੰ ਘਰੇ ਰੋਟੀ ’ਤੇ ਸੱਦਦੀਆਂ ਹੋ, ਪਹਿਲਾਂ ਰੋਟੀ ਦੀ ਗੱਲ ਕਰਦੀਆਂ ਹੋ, ਫੇਰ ਪੁੱਛਦੀਆਂ ਹੋ ਕਦੋਂ ਆ ਸਕਦੇ ਨੇ।",
+  "reason": "Address the woman consistently. ਰੋਟੀ ’ਤੇ ਸੱਦਣਾ is everyday Punjabi."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਮਿਲਣ ਦਾ ਟਾਈਮ ਲੈਣ ਲਈ appointment ਮੰਗੋ। ਆਪਣਾ ਟਾਈਮ ਦੱਸੋ ਤੇ ਪੱਕਾ ਹੋਇਆ ਟਾਈਮ ਮੁੜ ਬੋਲੋ, ਤਾਂ ਦੋਵਾਂ ਨੂੰ ਉਹੀ ਟਾਈਮ ਪਤਾ ਹੋਵੇ।",
+  "better": "ਪਹਿਲਾਂ appointment ਮੰਗੋ। ਫੇਰ ਦੱਸੋ ਕਦੋਂ ਆ ਸਕਦੀਆਂ ਹੋ। ਪੱਕਾ ਹੋਇਆ ਟਾਈਮ ਦੁਹਰਾਓ ਤਾਂ ਜੋ ਦੋਵਾਂ ਨੂੰ ਇੱਕੋ ਟਾਈਮ ਯਾਦ ਰਹੇ।",
+  "reason": "ਆਪਣਾ ਟਾਈਮ ਦੱਸੋ is vague, and ਦੋਵਾਂ ਨੂੰ ਉਹੀ ਟਾਈਮ ਪਤਾ ਹੋਵੇ sounds translated. The replacement makes the three steps clear."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਪਹਿਲਾਂ ਕੀ ਚਾਹੀਦਾ, ਫੇਰ ਕਦੋਂ ਆ ਸਕਦੇ ਹੋ, ਅਖ਼ੀਰ ’ਚ ਪੱਕਾ ਹੋਇਆ ਦਿਨ ਤੇ ਟਾਈਮ ਮੁੜ ਬੋਲੋ।",
+  "better": "ਪਹਿਲਾਂ ਦੱਸੋ ਕੀ ਚਾਹੀਦਾ, ਫੇਰ ਕਦੋਂ ਆ ਸਕਦੀਆਂ ਹੋ। ਅਖ਼ੀਰ ’ਚ ਪੱਕਾ ਦਿਨ ਤੇ ਟਾਈਮ ਦੁਹਰਾਓ।",
+  "reason": "The opening needs ਦੱਸੋ, and ਆ ਸਕਦੀਆਂ ਹੋ addresses the woman correctly."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਜੇ ਤੁਸੀਂ ਦੰਦਾਂ ਦੇ ਡਾਕਟਰ ਕੋਲ ਜਾਣਾ ਹੋਵੇ, ਫ਼ੋਨ ’ਤੇ ਟਾਈਮ ਕਿਵੇਂ ਮੰਗੋਗੇ ਤੇ ਕਿਹੜਾ ਦਿਨ ਤੇ ਟਾਈਮ ਦੱਸੋਗੇ?",
+  "better": "ਜੇ ਤੁਹਾਨੂੰ ਦੰਦਾਂ ਦੇ ਡਾਕਟਰ ਕੋਲ ਜਾਣਾ ਹੋਵੇ, ਫ਼ੋਨ ’ਤੇ ਟਾਈਮ ਕਿਵੇਂ ਮੰਗੋਗੇ ਤੇ ਕਿਹੜਾ ਦਿਨ ਤੇ ਟਾਈਮ ਦੱਸੋਗੇ?",
+  "reason": "ਤੁਹਾਨੂੰ ਜਾਣਾ ਹੋਵੇ is the natural way to say you need to go."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਜੇ ਉਹ ਤੁਹਾਡੇ ਦੱਸੇ ਦਿਨ ਤੇ ਟਾਈਮ ਲਈ ਹਾਂ ਕਹਿਣ, ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਕੀ ਮੁੜ ਬੋਲੋਗੇ?",
+  "better": "ਜੇ ਉਹ ਤੁਹਾਡੇ ਦੱਸੇ ਦਿਨ ਤੇ ਟਾਈਮ ਲਈ ਹਾਂ ਕਰ ਦੇਣ, ਤੁਸੀਂ ਕੀ ਕਹਿ ਕੇ ਪੱਕਾ ਕਰੋਗੇ?",
+  "reason": "ਕੀ ਮੁੜ ਬੋਲੋਗੇ sounds translated. ਕੀ ਕਹਿ ਕੇ ਪੱਕਾ ਕਰੋਗੇ naturally asks how she will confirm the booking."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਮਿਲਣ ਦਾ ਟਾਈਮ ਮੰਗਦੇ ਹੋ ਤਾਂ an appointment ਇਕੱਠੇ ਬੋਲੋ।",
+  "better": "ਟਾਈਮ ਮੰਗਣ ਵੇਲੇ an appointment ਇਕੱਠੇ ਬੋਲੋ।",
+  "reason": "This avoids addressing the woman as ਮੰਗਦੇ ਹੋ and keeps the reminder short."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਦਿਨ ਤੇ ਟਾਈਮ ਮੁੜ ਬੋਲਦੇ ਹੋ ਤਾਂ ਦਸ ਵਜੇ ਲਈ at ten ਕਹੋ।",
+  "better": "ਦਿਨ ਤੇ ਟਾਈਮ ਦੁਹਰਾਉਣ ਵੇਲੇ ਦਸ ਵਜੇ ਲਈ at ten ਕਹੋ।",
+  "reason": "This avoids addressing the woman as ਬੋਲਦੇ ਹੋ and sounds more natural."
+ }
+]

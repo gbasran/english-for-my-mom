@@ -1,0 +1,114 @@
+{
+ "id": "guess",
+ "step": 11,
+ "title": "ਔਖੇ ਸ਼ਬਦ ਦਾ ਮਤਲਬ ਲੱਭੋ",
+ "title_en": "Figure out a tricky word",
+ "goal": "ਤੁਸੀਂ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਜਾਣੇ-ਪਛਾਣੇ ਸ਼ਬਦਾਂ ਤੋਂ ਔਖੇ ਸ਼ਬਦ ਦੇ ਮਤਲਬ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾ ਸਕੋਗੇ।",
+ "goal_en": "You’ll be able to use the words you know nearby to say what a tricky word might mean.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਹਵਾਈ ਅੱਡੇ ’ਤੇ ਪੂਰੀ ਗੱਲ ਨਾ ਵੀ ਸੁਣੋ, ‘ਤਿੰਨ ਘੰਟੇ ਉਡੀਕ ਕੀਤੀ’ ਸੁਣ ਕੇ ਤੁਸੀਂ ਸੋਚੋਗੇ, ਜਹਾਜ਼ ਲੇਟ ਸੀ।",
+   "text_en": "At the airport, even if you don’t hear the whole story, hearing ‘waited three hours’ might make you think the plane was late.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "My flight was delayed, so I waited three hours. ਜਹਾਜ਼ ਦੀ ਗੱਲ ਹੈ। waited three hours ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਏ, delayed ਮਤਲਬ ਲੇਟ।",
+   "text_en": "My flight was delayed, so I waited three hours. She’s talking about her flight, and ‘waited three hours’ tells you that ‘delayed’ means late.",
+   "show": "delayed · waited three hours"
+  },
+  {
+   "picture": "p1",
+   "text": "ਕੌਣ ਬੋਲ ਰਿਹਾ ਏ, ਗੱਲ ਕਾਹਦੀ ਏ ਤੇ ਆਲੇ-ਦੁਆਲੇ ਕਿਹੜੇ ਸ਼ਬਦ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ? ਇਨ੍ਹਾਂ ਤੋਂ ਮਤਲਬ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਓ।",
+   "text_en": "Use who’s talking, what they’re talking about, and the words you know nearby to guess the meaning.",
+   "show": ""
+  }
+ ],
+ "sentences": [
+  {
+   "english": "The door is shut, not open.",
+   "punjabi": "ਬੂਹਾ ਬੰਦ ਹੈ, ਖੁੱਲ੍ਹਾ ਨਹੀਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I am soaked from the rain.",
+   "punjabi": "ਮੀਂਹ ’ਚ ਮੈਂ ਸਾਰੀ ਭਿੱਜ ਗਈ ਹਾਂ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I was freezing, so I put on my coat.",
+   "punjabi": "ਮੈਨੂੰ ਬੜੀ ਠੰਢ ਲੱਗ ਰਹੀ ਸੀ, ਤਾਂ ਮੈਂ ਆਪਣਾ ਕੋਟ ਪਾ ਲਿਆ।",
+   "picture": "p4"
+  },
+  {
+   "english": "My train was delayed, so I waited.",
+   "punjabi": "ਮੇਰੀ ਰੇਲ ਗੱਡੀ ਲੇਟ ਸੀ, ਤਾਂ ਮੈਂ ਉਡੀਕ ਕੀਤੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ai",
+  "sound": "ਏ",
+  "words": [
+   "rain",
+   "train",
+   "wait"
+  ],
+  "text": "rain, train ਤੇ wait ਵਿੱਚ ai ਨੂੰ ਏ ਵਾਂਗ ਬੋਲੋ।",
+  "text_en": "In rain, train, and wait, say ai like the A in day."
+ },
+ "yours": [
+  {
+   "ask": "ਜਦੋਂ ਤੁਹਾਡੀ ਬੱਸ ਲੇਟ ਹੋਈ ਸੀ, ਤੁਸੀਂ ਕੀ ਕੀਤਾ ਸੀ?",
+   "ask_en": "What did you do when your bus was late?",
+   "start": "My bus was",
+   "needs": "Say that your bus was delayed, and add what you did in a way that helps someone guess what delayed means.",
+   "example": "My bus was delayed, so I waited."
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਪਿਛਲੀ ਵਾਰ ਮੀਂਹ ’ਚ ਕਦੋਂ ਪੂਰੀ ਭਿੱਜ ਗਏ ਸੀ?",
+   "ask_en": "When was the last time you got really wet in the rain?",
+   "start": "I was soaked",
+   "needs": "Use soaked, mention the rain as a clue, and say when it happened.",
+   "example": "I was soaked from the rain on Monday."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "The door is off, not open.",
+   "right": "The door is shut, not open.",
+   "why": "not open ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਬੂਹਾ ਬੰਦ ਹੈ, ਤੇ ਬੂਹੇ ਲਈ ਇੱਥੇ shut ਕਹਿੰਦੇ ਹਾਂ।",
+   "why_en": "‘Not open’ tells you the door is closed, so ‘shut’ is the word that fits here."
+  },
+  {
+   "wrong": "My train was cancelled and came an hour late.",
+   "right": "My train was delayed and came an hour late.",
+   "why": "ਰੇਲ ਗੱਡੀ ਇੱਕ ਘੰਟਾ ਲੇਟ ਆਈ ਸੀ, ਆਈ ਤਾਂ ਸੀ, ਇਸ ਕਰਕੇ ਇੱਥੇ delayed ਠੀਕ ਹੈ।",
+   "why_en": "The train came an hour late, but it did come, so ‘delayed’ fits here."
+  }
+ ],
+ "talk": "Amrita, play Navneet’s friend calling from the station: your train was delayed, so you waited; you were soaked from the rain; and you were freezing, so you put on your coat. Give her one bit at a time and ask what she thinks the tricky word means and which nearby words helped her guess.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things in flat embroidered folk art: Navneet at the airport, a parked airplane, and a plain round clock. Navneet turns from the airplane to look up at the clock."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and one thing in flat embroidered folk art: Navneet and a broad shut door. She stands in front of it with her hand on the handle; show no gap around the door."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things in flat embroidered folk art: Navneet, a broad curtain of rain, and a large puddle. Navneet stands in the downpour with water running from her sleeves into the puddle."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things in flat embroidered folk art: Navneet, a thick winter coat, and a snowbank. With her shoulders hunched against the cold, Navneet pulls the coat around herself."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things in flat embroidered folk art: Navneet, an empty stretch of railway track, and a plain round station clock. Navneet waits beside the track, her head tilted toward the clock."
+  }
+ ]
+}

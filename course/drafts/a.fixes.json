@@ -1,0 +1,50 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ a car ਜਾਂ an apple ਵਾਂਗ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ ਜਾਂ ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
+  "better": "ਤੁਸੀਂ a car ਜਾਂ an apple ਕਹਿ ਕੇ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ ਜਾਂ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
+  "reason": "‘ਵਾਂਗ ਦੱਸ ਸਕੋਗੇ’ sounds translated. ‘ਕਹਿ ਕੇ’ makes the meaning clear."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਗੱਡੀਆਂ ਤਾਂ ਬਹੁਤ ਨੇ, ਪਰ ਗੱਲ ਇੱਕ ਦੀ ਹੈ। English ਵਿੱਚ a car ਕਹਿ ਕੇ ਇਹ ਦੱਸ ਦਿੰਦੇ ਹਾਂ।",
+  "better": "ਗੱਡੀਆਂ ਤਾਂ ਬਹੁਤ ਨੇ, ਪਰ ਗੱਲ ਇੱਕ ਦੀ ਹੈ। ਅੰਗਰੇਜ਼ੀ ’ਚ ਆਪਾਂ a car ਕਹਿੰਦੇ ਹਾਂ।",
+  "reason": "ਅੰਗਰੇਜ਼ੀ is familiar to a Punjabi reader who can barely read English. The ending is more natural in speech."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਇੱਕ ਚੀਜ਼ ਲਈ a ਬੋਲੋ, ਪਰ apple ਦੇ ਸ਼ੁਰੂ ਵਰਗੀ ਖੁੱਲ੍ਹੀ ਆਵਾਜ਼ ਤੋਂ ਪਹਿਲਾਂ an ਬੋਲਣਾ ਸੌਖਾ ਹੈ।",
+  "better": "ਗੱਡੀ ਲਈ a car ਕਹੋ। apple ਬੋਲਣ ਲੱਗਿਆਂ ਮੂੰਹ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਸੋ an apple ਕਹਿਣਾ ਸੌਖਾ ਹੈ।",
+  "reason": "The original suggests that every single thing takes a. The familiar examples make the contrast easier to hear without that blanket rule."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "For one thing, say a. But before an open-mouth sound like the one at the start of apple, an is easier to say.",
+  "better": "Say a car. Apple starts with an open-mouth sound, so it’s easier to say an apple.",
+  "reason": "Matches the revised Punjabi and avoids saying that every single thing takes a."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਅੱਜ ਤੁਹਾਡੇ ਕੋਲ ਖਾਣ ਨੂੰ ਕੀ ਹੈ? ਇੱਕ ਚੀਜ਼ ਦੱਸੋ।",
+  "better": "ਅੱਜ ਤੁਹਾਡੇ ਕੋਲ ਕਿਹੜਾ ਫਲ ਹੈ? ਇੱਕ ਦੱਸੋ।",
+  "reason": "The original invites answers like rice or bread, which do not normally take a or an. Asking for one fruit fits the exercise better."
+ },
+ {
+  "path": "yours.0.ask_en",
+  "old": "What do you have to eat today? Name one thing.",
+  "better": "What fruit do you have today? Name one.",
+  "reason": "Matches the revised Punjabi prompt."
+ },
+ {
+  "path": "yours.0.needs",
+  "old": "Names one food item she has, with a or an before it to match its first sound.",
+  "better": "Names one fruit she has, with a or an to match its first sound.",
+  "reason": "Keeps the expected answer aligned with the revised question."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "apple ਦੀ ਪਹਿਲੀ ਆਵਾਜ਼ ਖੁੱਲ੍ਹੀ ਹੈ, ਇਸ ਲਈ an apple ਕਹਿਣਾ ਸੌਖਾ ਹੈ।",
+  "better": "apple ਬੋਲਣ ਲੱਗਿਆਂ ਮੂੰਹ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਸੋ an apple ਕਹਿਣਾ ਸੌਖਾ ਹੈ।",
+  "reason": "‘ਆਵਾਜ਼ ਖੁੱਲ੍ਹੀ ਹੈ’ is an unfamiliar way to describe the sound. The learner can feel what her mouth does instead."
+ }
+]

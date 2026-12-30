@@ -1,0 +1,114 @@
+{
+ "id": "if",
+ "step": 10,
+ "title": "ਜੇ ਬਰਫ਼ ਪਈ ਤਾਂ ਕੀ ਕਰੋਗੇ?",
+ "title_en": "If it snows, what will you do?",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਜੇ ਕੁਝ ਹੋਇਆ ਤਾਂ ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ।",
+ "goal_en": "You’ll be able to say what you’ll do if something happens.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਬਰਫ਼ ਅਜੇ ਨਹੀਂ ਪਈ। ਪਰ ਜੇ ਪਈ ਤਾਂ ਕੀ ਕਰਨਾ, ਇਹ ਤੁਸੀਂ ਹੁਣੇ ਸੋਚ ਸਕਦੇ ਹੋ।",
+   "text_en": "It hasn’t snowed yet. But you can decide now what to do if it snows.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਪਹਿਲਾਂ if ਲਾ ਕੇ ਬਰਫ਼ ਪੈਣ ਦੀ ਗੱਲ ਕਰੋ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗੂ ਕਿ ਤੁਸੀਂ ਬੱਸ ਕਦੋਂ ਫੜੋਗੇ।",
+   "text_en": "Use if to talk about the snow first, so the person listening knows when you’ll take the bus.",
+   "show": "If it snows"
+  },
+  {
+   "picture": "p1",
+   "text": "ਪਹਿਲਾਂ if ਦਾ ਦਰਵਾਜ਼ਾ ਖੋਲ੍ਹੋ। ਫੇਰ will ਲਾ ਕੇ ਦੱਸੋ ਕੀ ਕਰੋਗੇ।",
+   "text_en": "First open the if door. Then use will to say what you’ll do.",
+   "show": "If it snows, I will take the bus."
+  }
+ ],
+ "sentences": [
+  {
+   "english": "If you come, I will make tea.",
+   "punjabi": "ਜੇ ਤੁਸੀਂ ਆਏ ਤਾਂ ਮੈਂ ਚਾਹ ਬਣਾ ਦਿਆਂਗੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "If I am tired, I will sit down.",
+   "punjabi": "ਜੇ ਮੈਂ ਥੱਕ ਗਈ ਤਾਂ ਮੈਂ ਬੈਠ ਜਾਵਾਂਗੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "If it snows, I will take the bus.",
+   "punjabi": "ਜੇ ਬਰਫ਼ ਪਈ ਤਾਂ ਮੈਂ ਬੱਸ ਫੜ ਲਵਾਂਗੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "If it is hot, I will open the window.",
+   "punjabi": "ਜੇ ਗਰਮੀ ਹੋਈ ਤਾਂ ਮੈਂ ਬਾਰੀ ਖੋਲ੍ਹ ਦਿਆਂਗੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ow",
+  "sound": "ਓ",
+  "words": [
+   "snow",
+   "show",
+   "slow"
+  ],
+  "text": "snow, show ਤੇ slow ਵਿੱਚ ow ਨੂੰ ‘ਓ’ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "In snow, show, and slow, read ow like the O in go."
+ },
+ "yours": [
+  {
+   "ask": "ਜੇ ਕੱਲ੍ਹ ਬਰਫ਼ ਪਈ ਤਾਂ ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ?",
+   "ask_en": "If it snows tomorrow, what will you do?",
+   "start": "If it snows",
+   "needs": "Start with ‘If it snows,’ with no ‘will’ before the pause. Then use ‘I will’ or ‘I’ll’ to say what you’ll do.",
+   "example": "If it snows, I will take the bus."
+  },
+  {
+   "ask": "ਜੇ ਮੈਂ ਤੁਹਾਡੇ ਘਰ ਆਈ ਤਾਂ ਤੁਸੀਂ ਮੇਰੇ ਲਈ ਕੀ ਬਣਾਓਗੇ?",
+   "ask_en": "If I come to your home, what will you make for me?",
+   "start": "If you come",
+   "needs": "Start with ‘If you come,’ with no ‘will’ before the pause. Then use ‘I will’ or ‘I’ll’ to say what you’ll make.",
+   "example": "If you come, I will make tea."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "If it will snow, I will take the bus.",
+   "right": "If it snows, I will take the bus.",
+   "why": "ਬਰਫ਼ ਪੈਣ ਦੀ ਗੱਲ if ਵਾਲੇ ਪਾਸੇ ਹੈ, ਤੇ will ਦੂਜੇ ਪਾਸੇ ਆਉਂਦਾ ਹੈ।",
+   "why_en": "The snow goes on the if side, and will goes on the other side."
+  },
+  {
+   "wrong": "If it snow, I will take the bus.",
+   "right": "If it snows, I will take the bus.",
+   "why": "ਅੱਗੇ if ਲਾ ਕੇ ਵੀ snows ਦੇ ਅਖ਼ੀਰ ’ਚ s ਲਾਉਣਾ ਹੈ।",
+   "why_en": "Even after if, keep the s at the end of snows."
+  }
+ ],
+ "talk": "Amrita, plan a visit to Navneet’s place for tomorrow, when it might snow. Ask Navneet what she’ll make if you come, how she’ll get to the store if it snows, and what she’ll do if she’s tired after the trip.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet, a door, and an unmarked bus. Navneet holds the door halfway open; only inside the opening, a broad stitched sweep of snow frames the waiting bus."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet, Amrita, and a kettle. Amrita is about to step from a band of outdoor green into the warm indoor colour. Navneet welcomes her with one hand and reaches for the kettle with the other."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and one thing: Navneet and a wide chair. Navneet’s head droops and her shoulders sag as she lowers herself toward the seat, resting one hand on the broad arm of the chair."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet, a broad swirl of falling snow, and an unmarked bus. Navneet leans forward into the snow and lifts one foot onto the step of the open bus."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet, a window, and a large golden sun. Navneet fans her face with one hand and pushes the window open with the other, toward the sunlit outdoors."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "path": "why.1.text",
+  "old": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਅੱਗੇ I think ਕਹੋ। ਇੰਝ ਤੁਸੀਂ ਦੱਸਦੇ ਹੋ ਕਿ ਤੁਹਾਨੂੰ ਇੰਝ ਲੱਗਦਾ ਏ, ਦੂਜੇ ਨੂੰ ਵੀ ਇੰਝ ਲੱਗੇ, ਇਹ ਜ਼ਰੂਰੀ ਨਹੀਂ।",
+  "better": "ਅੱਗੇ I think ਕਹਿਣ ਨਾਲ ਗੱਲ ਨਰਮ ਹੋ ਜਾਂਦੀ ਏ। ਤੁਸੀਂ ਬੱਸ ਦੱਸ ਰਹੇ ਹੋ ਕਿ ਤੁਹਾਨੂੰ ਕੀ ਲੱਗਦਾ ਏ।",
+  "reason": "This brings out the point of the lesson without repeating ਇੰਝ three times."
+ },
+ {
+  "path": "why.1.text_en",
+  "old": "Put I think first in English. That tells the other person how you see it without expecting them to feel the same.",
+  "better": "Starting with I think can soften what you say. You’re just saying how you see it.",
+  "reason": "I think can soften an opinion but does not automatically make every remark polite."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਆਪਣੀ ਸੋਚ ਦੱਸਣੀ ਹੋਵੇ ਤਾਂ I think; ਦੂਜੇ ਦੀ ਗੱਲ ਠੀਕ ਲੱਗੇ ਤਾਂ I agree, ਬਿਨਾਂ am।",
+  "better": "ਤੁਹਾਨੂੰ ਕੀ ਲੱਗਦਾ ਏ, ਇਹ ਦੱਸਣ ਲਈ I think ਕਹੋ। ਗੱਲ ਠੀਕ ਲੱਗੇ ਤਾਂ I agree ਕਹੋ।",
+  "reason": "ਆਪਣੀ ਸੋਚ ਦੱਸਣੀ sounds less natural here than ਤੁਹਾਨੂੰ ਕੀ ਲੱਗਦਾ ਏ. The separate slip already teaches her to leave out am."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "To say what you think, use I think; if you feel the same as the other person, say I agree, with no am.",
+  "better": "Say I think to tell someone what you think. Say I agree if you feel the same.",
+  "reason": "Matches the revised Punjabi."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "agree ਨਾਲ ਹੀ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਤੁਹਾਨੂੰ ਵੀ ਦੂਜੇ ਦੀ ਗੱਲ ਠੀਕ ਲੱਗਦੀ ਏ, ਇਸ ਲਈ am ਨਹੀਂ ਲਾਉਣਾ।",
+  "better": "ਜਿਵੇਂ I think ਕਹਿੰਦੇ ਹੋ, ਉਵੇਂ ਹੀ I agree ਕਹੋ। ਦੋਹਾਂ ’ਚ am ਨਹੀਂ ਲਾਉਣਾ।",
+  "reason": "Knowing what agree means does not explain why am is wrong. The familiar I think gives her a reliable comparison."
+ },
+ {
+  "path": "slips.0.why_en",
+  "old": "Agree already says you feel the same as the other person, so you don’t need am.",
+  "better": "Say I agree just like you say I think. Neither needs am.",
+  "reason": "Gives her the same useful comparison as the Punjabi."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "I think ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਇਹ ਤੁਹਾਡੀ ਸੋਚ ਏ, ਤੇ it ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਏ ਕਿ ਤੁਸੀਂ ਉਸ ਚੀਜ਼ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਹੋ।",
+  "better": "ਪਹਿਲਾਂ ਕਹੋ It is too expensive. ਹੁਣ ਅੱਗੇ I think ਲਾਓ। it ਵੀ ਨਾਲ ਹੀ ਰਹੇਗਾ।",
+  "reason": "Shows her exactly how to build the sentence without dropping it, using everyday Punjabi."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "I think tells the other person it’s your opinion, and it points to the thing you’re talking about.",
+  "better": "First say It is too expensive. Now put I think in front. Keep the it.",
+  "reason": "Matches the revised Punjabi and makes the missing word easy to notice."
+ },
+ {
+  "path": "pictures.2.scene",
+  "old": "One person and two things: Navneet holds a wide-open, empty wallet in front of a winter coat on display. She looks at the coat and shakes her head.",
+  "better": "One person and two things: Navneet looks at a winter coat’s $900 price tag, raises her eyebrows in disbelief, and shakes her head.",
+  "reason": "An empty wallet suggests she has no money. Her reaction to a high price shows she thinks the coat costs too much."
+ }
+]

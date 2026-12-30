@@ -1,0 +1,114 @@
+{
+ "id": "spell",
+ "step": 8,
+ "title": "ਫ਼ੋਨ ’ਤੇ ਨਾਂ ਤੇ ਨੰਬਰ ਦੱਸੋ",
+ "title_en": "Give your name and number on the phone",
+ "goal": "ਤੁਸੀਂ ਫ਼ੋਨ ’ਤੇ ਆਪਣੇ ਨਾਂ ਦੇ ਹਰ ਅੱਖਰ ਨਾਲ ਇੱਕ ਸ਼ਬਦ ਬੋਲ ਸਕੋਗੇ ਤੇ ਨੰਬਰ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਦੱਸ ਸਕੋਗੇ, ਤਿੰਨ-ਤਿੰਨ ਪਿੱਛੋਂ ਥੋੜ੍ਹਾ ਰੁਕ ਕੇ।",
+ "goal_en": "You’ll be able to give each letter of your name with a word and say numbers one digit at a time, with a short pause after every three.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਫ਼ੋਨ ’ਤੇ ਆਵਾਜ਼ ਸਾਫ਼ ਨਾ ਆਵੇ ਤਾਂ ਬੀ ਤੇ ਪੀ ਇੱਕੋ ਜਿਹੇ ਲੱਗ ਸਕਦੇ ਨੇ।",
+   "text_en": "When the sound isn’t clear on the phone, B and P can sound alike.",
+   "show": ""
+  },
+  {
+   "picture": "p2",
+   "text": "B as in ball ਆਖੋ। ball ਦਾ ਪਹਿਲਾ ਅੱਖਰ B ਏ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਤੁਸੀਂ B ਆਖਿਆ।",
+   "text_en": "Say B as in ball. Ball starts with B, so the listener knows you said B.",
+   "show": "B as in ball"
+  },
+  {
+   "picture": "p5",
+   "text": "ਹਰ ਅੱਖਰ ਨਾਲ ਸ਼ਬਦ ਲਾਓ। ਨੰਬਰ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਬੋਲੋ ਤੇ ਤਿੰਨ-ਤਿੰਨ ਪਿੱਛੋਂ ਥੋੜ੍ਹਾ ਰੁਕੋ ਤਾਂ ਕੋਈ ਨੰਬਰ ਨਾ ਛੁੱਟੇ।",
+   "text_en": "Give each letter a word; say digits one at a time and pause after every three so none get missed.",
+   "show": "one, two, three — four, five, six"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "It is B as in ball.",
+   "punjabi": "B ਹੈ, ball ਵਾਲਾ B।",
+   "picture": "p2"
+  },
+  {
+   "english": "It is P as in pen.",
+   "punjabi": "P ਹੈ, pen ਵਾਲਾ P।",
+   "picture": "p3"
+  },
+  {
+   "english": "It is one, two, three.",
+   "punjabi": "ਨੰਬਰ ਹੈ: ਇੱਕ, ਦੋ, ਤਿੰਨ।",
+   "picture": "p4"
+  },
+  {
+   "english": "It is one, two, three — four, five, six.",
+   "punjabi": "ਨੰਬਰ ਹੈ: ਇੱਕ, ਦੋ, ਤਿੰਨ — ਚਾਰ, ਪੰਜ, ਛੇ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "en",
+  "sound": "ਐਨ",
+  "words": [
+   "pen",
+   "ten",
+   "hen"
+  ],
+  "text": "pen, ten ਤੇ hen ਵਿੱਚ en ਨੂੰ ਐਨ ਵਾਂਗ ਪੜ੍ਹੋ।",
+  "text_en": "Read en the same way in pen, ten, and hen."
+ },
+ "yours": [
+  {
+   "ask": "ਆਪਣੇ ਨਾਂ ਦਾ ਕੋਈ ਇੱਕ ਅੱਖਰ ਚੁਣੋ: ਫ਼ੋਨ ’ਤੇ ਉਹਦੇ ਨਾਲ ਕਿਹੜਾ ਸ਼ਬਦ ਲਾਓਗੇ?",
+   "ask_en": "Pick a letter in your name: what word would you use with it on the phone?",
+   "start": "It is",
+   "needs": "Say a letter from your name, then “as in” and a word that starts with that letter.",
+   "example": "It is P as in pen."
+  },
+  {
+   "ask": "ਆਪਣੇ ਫ਼ੋਨ ਨੰਬਰ ਦੇ ਅਖ਼ੀਰਲੇ ਛੇ ਅੰਕ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਕਿਵੇਂ ਦੱਸੋਗੇ?",
+   "ask_en": "How would you say the last six digits of your phone number one at a time?",
+   "start": "It is",
+   "needs": "Say six digits one at a time, with a short pause after the first three.",
+   "example": "It is two, one, three — six, five, four."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "It is B.",
+   "right": "It is B as in ball.",
+   "why": "B ਨਾਲ ball ਲਾਓ ਤਾਂ ਫ਼ੋਨ ’ਤੇ B ਤੇ P ਦਾ ਭੁਲੇਖਾ ਨਹੀਂ ਪੈਂਦਾ।",
+   "why_en": "Add ball so the person on the phone doesn’t mistake B for P."
+  },
+  {
+   "wrong": "It is one, two, three — four hundred and fifty-six.",
+   "right": "It is one, two, three — four, five, six.",
+   "why": "ਫ਼ੋਨ ’ਤੇ ਨੰਬਰ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਬੋਲੋ ਤਾਂ ਸੁਣਨ ਵਾਲਾ ਵੀ ਉਹਨਾਂ ਨੂੰ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਲਿਖ ਸਕਦਾ ਹੈ।",
+   "why_en": "Say the digits one at a time so the person on the phone can write them down one at a time."
+  }
+ ],
+ "talk": "Play the repair-shop worker taking Navneet’s call about a pickup. Ask her to spell her name and check two letters one at a time so she can give a word for each. Ask for a pretend six-digit pickup number, then read it back with the same short pause after three.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and one thing: Navneet and a phone. Navneet presses the phone to one ear and covers her other ear, her brows drawn together as she tries to make out a sound. Use broad embroidered shapes."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet, a phone, and a ball. Navneet speaks into the phone while holding a big round red ball up beside her shoulder, against a plain cream background."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet, a phone, and a pen. In a close side view, Navneet speaks into the phone and holds up a long blue pen, its pointed tip clear against a plain yellow background."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and one thing: Navneet and a speakerphone. Facing the phone, Navneet touches the third of three raised fingers with her other hand as she finishes saying a short number. Make her hands large and clear."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet, Amrita, and a speakerphone. At the pause, Navneet holds up three fingers on each hand, with a wide gap between her hands. Amrita leans toward the phone as she listens."
+  }
+ ]
+}

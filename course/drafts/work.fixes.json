@@ -1,0 +1,68 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ overtime ਕੀਤਾ, ਪੁੱਛ ਸਕੋਗੇ ਕਿ deductible ਕਿੰਨਾ ਹੈ, ਤੇ ਕਿਸੇ ਨੂੰ ਆਪਣਾ reference ਬਣਨ ਲਈ ਆਖ ਸਕੋਗੇ।",
+  "better": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ overtime ਕੀਤਾ, ਪੁੱਛ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡਾ deductible ਕਿੰਨਾ ਹੈ ਤੇ ਕਿਸੇ ਨੂੰ ਆਪਣਾ reference ਬਣਨ ਲਈ ਕਹਿ ਸਕੋਗੇ।",
+  "reason": "The question is about her own deductible."
+ },
+ {
+  "path": "why.1.text",
+  "old": "English ਵੀ ਇਉਂ ਕਰਦੀ ਹੈ: ਕੰਮ ਦੇ ਵਾਧੂ ਘੰਟੇ overtime, ਬੀਮੇ ’ਚ ਪਹਿਲਾਂ ਤੁਸੀਂ ਜੋ ਦਿਓ deductible, ਤੁਹਾਡੇ ਕੰਮ ਦੀ ਸਿਫ਼ਤ ਕਰਨ ਵਾਲਾ reference।",
+  "better": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਵੀ ਇਉਂ ਹੀ ਹੈ। ਵਾਧੂ ਘੰਟੇ overtime, ਬੀਮੇ ’ਚ ਪਹਿਲਾਂ ਤੁਹਾਡੀ ਜੇਬੋਂ ਜਾਣ ਵਾਲੇ ਪੈਸੇ deductible, ਤੁਹਾਡੇ ਕੰਮ ਦੀ ਸਿਫ਼ਤ ਕਰਨ ਵਾਲਾ reference।",
+  "reason": "English ਵੀ ਇਉਂ ਕਰਦੀ ਹੈ sounds translated. The new wording makes the out-of-pocket cost clearer."
+ },
+ {
+  "path": "sentences.0.punjabi",
+  "old": "ਮੈਂ ਆਪਣੇ ਕੰਮ ਦੇ ਵੇਲੇ ਤੋਂ ਵੱਧ ਕੰਮ ਕੀਤਾ।",
+  "better": "ਮੈਂ ਕੰਮ ’ਤੇ ਵਾਧੂ ਘੰਟੇ ਲਾਏ।",
+  "reason": "This is the natural everyday way to say she worked extra hours."
+ },
+ {
+  "path": "sentences.1.punjabi",
+  "old": "ਇਹ ਮੇਰੇ ਕੰਮ ਬਾਰੇ ਚੰਗਾ ਦੱਸਣਗੇ।",
+  "better": "ਇਹ ਮੇਰੇ ਕੰਮ ਦੀ ਸਿਫ਼ਤ ਕਰਨਗੇ।",
+  "reason": "ਸਿਫ਼ਤ ਕਰਨਗੇ is more natural than ਚੰਗਾ ਦੱਸਣਗੇ and keeps the respectful form."
+ },
+ {
+  "path": "sentences.3.punjabi",
+  "old": "ਕੀ ਤੁਸੀਂ ਨਵੀਂ ਨੌਕਰੀ ਵਾਸਤੇ ਮੇਰੇ ਕੰਮ ਬਾਰੇ ਚੰਗਾ ਦੱਸ ਸਕਦੇ ਹੋ?",
+  "better": "ਕੀ ਤੁਸੀਂ ਨਵੀਂ ਨੌਕਰੀ ਲਈ ਮੇਰੇ ਕੰਮ ਦੀ ਸਿਫ਼ਤ ਕਰ ਸਕਦੇ ਹੋ?",
+  "reason": "ਮੇਰੇ ਕੰਮ ਦੀ ਸਿਫ਼ਤ is the natural Punjabi expression for speaking well of her work."
+ },
+ {
+  "path": "read.sound",
+  "old": "ਆਇ",
+  "better": "ਆਈ",
+  "reason": "ਆਈ is the familiar Punjabi rendering of the English sound in eye."
+ },
+ {
+  "path": "read.text",
+  "old": "overtime ਵਾਲੇ time ਵਿੱਚ, line ਤੇ five ਵਾਂਗ, i ਤੋਂ ਇੱਕ ਅੱਖਰ ਛੱਡ ਕੇ e ਆਉਂਦਾ ਹੈ ਤੇ i ਨੂੰ «ਆਇ» ਪੜ੍ਹਦੇ ਹਾਂ।",
+  "better": "overtime ਵਾਲੇ time, line ਤੇ five ’ਚ i ਤੇ e ਦੇ ਵਿਚਕਾਰ ਇੱਕ ਅੱਖਰ ਹੈ। ਇੱਥੇ i ਨੂੰ «ਆਈ» ਪੜ੍ਹਦੇ ਹਾਂ।",
+  "reason": "The shorter wording is easier to follow and keeps the sound consistent with the reading cue."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਨਵੀਂ ਨੌਕਰੀ ਵਾਸਤੇ ਤੁਹਾਡੇ ਕੰਮ ਬਾਰੇ ਕੌਣ ਚੰਗਾ ਦੱਸ ਸਕਦਾ ਹੈ?",
+  "better": "ਨਵੀਂ ਨੌਕਰੀ ਵਾਸਤੇ ਤੁਹਾਡੇ ਕੰਮ ਦੀ ਸਿਫ਼ਤ ਕੌਣ ਕਰ ਸਕਦਾ ਹੈ?",
+  "reason": "Uses the same natural everyday expression as the lesson examples."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "overtime ਕੰਮ ਦਾ ਵਾਧੂ ਵੇਲਾ ਹੈ, ਕੋਈ ਇੱਕ ਚੀਜ਼ ਨਹੀਂ, ਇਸ ਕਰਕੇ an ਨਾ ਲਾਓ।",
+  "better": "overtime ਮਤਲਬ ਕੰਮ ਦੇ ਵਾਧੂ ਘੰਟੇ। ਅੱਗੇ an ਨਾ ਲਾਓ।",
+  "reason": "The original explanation about a single thing is vague. The direct reminder is easier to use."
+ },
+ {
+  "path": "slips.0.why_en",
+  "old": "Overtime is extra time at work, not a single thing, so leave out “an.”",
+  "better": "Overtime means extra hours at work. Leave out “an.”",
+  "reason": "Matches the simpler Punjabi explanation."
+ },
+ {
+  "path": "pictures.2.scene",
+  "old": "Three people and no separate things: Navneet, her former supervisor, and a hiring manager. Navneet introduces her supervisor with an open hand; the supervisor smiles at the manager and rests a hand on Navneet’s shoulder.",
+  "better": "Three people and no separate things: Navneet, her former female supervisor, and a hiring manager. Navneet introduces her supervisor, who gestures toward Navneet and speaks approvingly to the manager.",
+  "reason": "The reference must be a woman, and the picture should show her speaking well of Navneet rather than simply being introduced."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ English ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਪੀਂਦੇ ਹੋ, ਕੀ ਖਾਂਦੇ ਹੋ ਤੇ ਆਪਣੇ ਬੈਗ ’ਚ ਕੀ ਪਾਉਂਦੇ ਹੋ।",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕੀ ਪੀਂਦੇ ਹੋ, ਕੀ ਖਾਂਦੇ ਹੋ ਤੇ ਆਪਣੇ ਬੈਗ ’ਚ ਕੀ ਪਾਉਂਦੇ ਹੋ।",
+  "reason": "Use the familiar Punjabi word ਅੰਗਰੇਜ਼ੀ so she need not read an unfamiliar English word."
+ },
+ {
+  "path": "why.1.text",
+  "old": "English ’ਚ I ਤੋਂ ਝੱਟ ਪਿੱਛੇ drink ਲਾਓ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਉਸੇ ਵੇਲੇ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ।",
+  "better": "ਅੰਗਰੇਜ਼ੀ ’ਚ I ਦੇ ਨਾਲ ਹੀ drink ਲਾਓ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਝੱਟ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ।",
+  "reason": "ਝੱਟ means right away in time. ਦੇ ਨਾਲ ਹੀ sounds more natural when placing words next to each other."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਰੇਲ ਵਾਂਗ ਜੋੜੋ: ਪਹਿਲਾਂ ਕੌਣ, ਉਹਦੇ ਝੱਟ ਪਿੱਛੇ ਕੀ ਕਰਦਾ ਹੈ, ਫੇਰ ਕਿਹੜੀ ਚੀਜ਼।",
+  "better": "ਰੇਲ ਵਾਂਗ ਜੋੜੋ: ਪਹਿਲਾਂ ਕੌਣ, ਫੇਰ ਕੀ ਕਰਦਾ ਏ, ਫੇਰ ਕਿਹੜੀ ਚੀਜ਼।",
+  "reason": "The repeated ਫੇਰ gives the three parts a clear spoken rhythm. ਉਹਦੇ ਝੱਟ ਪਿੱਛੇ is awkward here."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "Link them like a train: who first, what they do right behind, then the thing.",
+  "better": "Link them like a train: first who, then what they do, then the thing.",
+  "reason": "The original English sounds unnatural and makes the order harder to follow."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "I ਤੋਂ ਝੱਟ ਪਿੱਛੇ drink ਆਉਂਦਾ ਹੈ, ਫੇਰ tea।",
+  "better": "I ਤੋਂ ਬਾਅਦ drink ਆਉਂਦਾ ਏ, ਫੇਰ tea।",
+  "reason": "ਤੋਂ ਬਾਅਦ is the natural way to give the order here."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "put ਨੂੰ ਅਖ਼ੀਰ ’ਚ ਨਾ ਰੱਖੋ, ਇਹ I ਤੋਂ ਝੱਟ ਪਿੱਛੇ ਆਉਂਦਾ ਹੈ।",
+  "better": "put ਨੂੰ ਅਖ਼ੀਰ ’ਚ ਨਾ ਰੱਖੋ। ਇਹ I ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਏ।",
+  "reason": "ਤੋਂ ਬਾਅਦ gives the order naturally without the awkward ਝੱਟ ਪਿੱਛੇ."
+ },
+ {
+  "path": "pictures.0.scene",
+  "old": "No people and three things: a train engine and two cars. The engine leads to the right, with the two cars joined close behind it; give each of the three a different solid colour.",
+  "better": "No people: a train engine on the left facing left, with two cars coupled behind it to the right. Give each of the three a different solid colour.",
+  "reason": "The engine must be on the left so the three parts line up with I drink tea in reading order."
+ }
+]

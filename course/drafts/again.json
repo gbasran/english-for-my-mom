@@ -1,0 +1,114 @@
+{
+ "id": "again",
+ "step": 1,
+ "title": "ਫੇਰ ਦੱਸਿਓ ਜੀ",
+ "title_en": "Say that again, please",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਹਿ ਸਕੋਗੇ, ‘ਫੇਰ ਦੱਸਿਓ ਜੀ, ਜ਼ਰਾ ਹੌਲੀ।’",
+ "goal_en": "You’ll be able to ask someone in English to say the same thing again, a little more slowly.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਪੰਜਾਬੀ ’ਚ ਵੀ ਕਦੇ ਕੋਈ ਲਫ਼ਜ਼ ਸੁਣਾਈ ਨਹੀਂ ਦਿੰਦਾ। ਉਦੋਂ ਤੁਸੀਂ ਆਖਦੇ ਓ, ‘ਫੇਰ ਦੱਸਿਓ ਜੀ।’",
+   "text_en": "Even in Punjabi, we sometimes miss a word. Then you say, ‘Say that again, please.’",
+   "show": ""
+  },
+  {
+   "picture": "p4",
+   "text": "ਇੱਥੇ Sorry ਮਾਫ਼ੀ ਮੰਗਣ ਲਈ ਨਹੀਂ। ਜਿਵੇਂ ਕਿਸੇ ਦਾ ਧਿਆਨ ਆਪਣੇ ਵੱਲ ਕਰਨ ਲਈ ਬੂਹਾ ਹੌਲੀ ਜਿਹਾ ਖੜਕਾਈਦਾ ਏ।",
+   "text_en": "Here, Sorry isn’t an apology. It’s a little knock on the door to get the other person’s attention.",
+   "show": "Sorry"
+  },
+  {
+   "picture": "p1",
+   "text": "ਗੱਲ ਸੁਣਾਈ ਨਾ ਦਿੱਤੀ ਤਾਂ ਹਾਂ ਹਾਂ ਨਾ ਕਰੋ। ਫੇਰ ਪੁੱਛੋ, ਗੱਲ ਚੱਲਦੀ ਰਹੇਗੀ।",
+   "text_en": "If you didn’t catch it, don’t just say yes. Ask again and keep the conversation going.",
+   "show": "Sorry, can you say that again?"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "More slowly, please.",
+   "punjabi": "ਜ਼ਰਾ ਹੋਰ ਹੌਲੀ ਬੋਲਿਓ ਜੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "Say that again, please.",
+   "punjabi": "ਫੇਰ ਦੱਸਿਓ ਜੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "Sorry, can you say that again?",
+   "punjabi": "ਜੀ, ਉਹੀ ਗੱਲ ਫੇਰ ਦੱਸੋਗੇ?",
+   "picture": "p4"
+  },
+  {
+   "english": "Can you say that again more slowly, please?",
+   "punjabi": "ਉਹੀ ਗੱਲ ਫੇਰ ਜ਼ਰਾ ਹੌਲੀ ਦੱਸੋਗੇ ਜੀ?",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ay",
+  "sound": "ਏ",
+  "words": [
+   "say",
+   "day",
+   "pay"
+  ],
+  "text": "say (ਕਹਿਣਾ), day (ਦਿਨ) ਤੇ pay (ਪੈਸੇ ਦੇਣੇ) ’ਚ ਅਖੀਰਲੇ ay ਦੀ ਆਵਾਜ਼ ‘ਏ’ ਏ।",
+  "text_en": "In say (to speak), day, and pay (to give money), the final ay sounds like ‘ਏ’."
+ },
+ "yours": [
+  {
+   "ask": "ਜੇ ਕੰਮ ’ਤੇ ਕਿਸੇ ਦੀ ਪੂਰੀ ਗੱਲ ਤੁਹਾਨੂੰ ਸੁਣਾਈ ਨਾ ਦੇਵੇ, ਤਾਂ ਤੁਸੀਂ ਉਹੀ ਗੱਲ ਫੇਰ ਸੁਣਨ ਲਈ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "If you miss part of what someone says at work, what would you say to hear it again?",
+   "start": "Sorry, can you",
+   "needs": "A polite spoken request to say the same thing again. Accept a request with Sorry or please.",
+   "example": "Sorry, can you say that again?"
+  },
+  {
+   "ask": "ਬੱਸ ’ਚ ਜੇ ਕੋਈ ਐਨਾ ਤੇਜ਼ ਬੋਲੇ ਕਿ ਸਮਝ ਨਾ ਆਵੇ, ਤਾਂ ਉਹੀ ਗੱਲ ਫੇਰ ਹੌਲੀ ਸੁਣਨ ਲਈ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "If someone on the bus speaks too fast for you to understand, what would you say to hear it again, more slowly?",
+   "start": "Can you say",
+   "needs": "A spoken request to repeat the same words and speak more slowly.",
+   "example": "Can you say that again more slowly, please?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Sorry, can you say again?",
+   "right": "Sorry, can you say that again?",
+   "why": "that ਮਤਲਬ ਉਹ ਗੱਲ ਜੋ ਅਗਲੇ ਨੇ ਹੁਣੇ ਆਖੀ ਏ।",
+   "why_en": "That points to the words the other person just said."
+  },
+  {
+   "wrong": "Sorry, you can say that again?",
+   "right": "Sorry, can you say that again?",
+   "why": "ਫੇਰ ਦੱਸਣ ਲਈ ਆਖਣਾ ਹੋਵੇ ਤਾਂ Sorry ਮਗਰੋਂ can you ਆਖੋ।",
+   "why_en": "To ask for a repeat, say can you after Sorry."
+  }
+ ],
+ "talk": "Amrita, play another rider chatting with Navneet at a bus stop, using short lines she already knows, such as “I live in …” and “I work at …”. Say one line a little too fast and let one word in another line be hard to hear, pausing each time for Navneet to ask. Repeat the same words clearly when she asks, and slow down when she asks for that too.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet and her sister beside a large cooking pot. Her sister turns back from the pot to repeat herself as Navneet leans in, ear tilted toward her."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet and a driver beside a large bus. The driver is speaking; Navneet catches the driver’s eye and lowers a flat palm to ask for slower speech."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Navneet and a coworker beside a large work crate. Navneet keeps her eyes on the coworker and makes a small looping gesture toward her ear, asking to hear the words again."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and one thing: Navneet and a neighbour at an open front door. Navneet raises a hand gently, like a little knock in the air, and leans in to hear the neighbour repeat the words."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet and Amrita across a round table. Navneet cups one ear and lowers her other palm, asking to hear the same words more slowly, as Amrita starts to repeat them."
+  }
+ ]
+}

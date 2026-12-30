@@ -1,0 +1,114 @@
+{
+ "id": "a",
+ "step": 7,
+ "title": "ਇੱਕ ਚੀਜ਼ ਕਿਵੇਂ ਮੰਗੀਏ?",
+ "title_en": "How do you ask for one thing?",
+ "goal": "ਤੁਸੀਂ a car ਜਾਂ an apple ਕਹਿ ਕੇ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ ਜਾਂ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
+ "goal_en": "You’ll be able to say what you have or what you’d like, using words like a car and an apple.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਆਪਾਂ ‘ਗੱਡੀ ਹੈ’ ਕਹਿ ਦਿੰਦੇ ਹਾਂ। ‘ਇੱਕ’ ਨਾ ਵੀ ਬੋਲੀਏ, ਗੱਲ ਸਮਝ ਆ ਜਾਂਦੀ ਹੈ।",
+   "text_en": "In Punjabi, we can say ਗੱਡੀ ਹੈ. Even without saying ‘one,’ people get it.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਗੱਡੀਆਂ ਤਾਂ ਬਹੁਤ ਨੇ, ਪਰ ਗੱਲ ਇੱਕ ਦੀ ਹੈ। ਅੰਗਰੇਜ਼ੀ ’ਚ ਆਪਾਂ a car ਕਹਿੰਦੇ ਹਾਂ।",
+   "text_en": "There are lots of cars, but we’re talking about just one. In English, a car tells us that.",
+   "show": "a car"
+  },
+  {
+   "picture": "p3",
+   "text": "ਗੱਡੀ ਲਈ a car ਕਹੋ। apple ਬੋਲਣ ਲੱਗਿਆਂ ਮੂੰਹ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਸੋ an apple ਕਹਿਣਾ ਸੌਖਾ ਹੈ।",
+   "text_en": "Say a car. Apple starts with an open-mouth sound, so it’s easier to say an apple.",
+   "show": "an apple"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I have a car.",
+   "punjabi": "ਮੇਰੇ ਕੋਲ ਗੱਡੀ ਹੈ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I have an apple.",
+   "punjabi": "ਮੇਰੇ ਕੋਲ ਸੇਬ ਹੈ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I am cooking an egg.",
+   "punjabi": "ਮੈਂ ਆਂਡਾ ਬਣਾ ਰਹੀ ਹਾਂ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I would like a bag, please.",
+   "punjabi": "ਮੈਨੂੰ ਇੱਕ ਥੈਲਾ ਦੇ ਦਿਓ ਜੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "a",
+  "sound": "ਐ",
+  "words": [
+   "apple",
+   "bag",
+   "at"
+  ],
+  "text": "apple, bag ਤੇ at ਵਿੱਚ a ਦੀ ਆਵਾਜ਼ ‘ਐ’ ਵਰਗੀ ਹੈ।",
+  "text_en": "In apple, bag, and at, the letter a sounds like ਐ."
+ },
+ "yours": [
+  {
+   "ask": "ਅੱਜ ਤੁਹਾਡੇ ਕੋਲ ਕਿਹੜਾ ਫਲ ਹੈ? ਇੱਕ ਦੱਸੋ।",
+   "ask_en": "What fruit do you have today? Name one.",
+   "start": "I have",
+   "needs": "Names one fruit she has, with a or an to match its first sound.",
+   "example": "I have an apple."
+  },
+  {
+   "ask": "ਦੁਕਾਨ ’ਤੇ ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ? ਇੱਕ ਚੀਜ਼ ਦੱਸੋ।",
+   "ask_en": "What would you like at the store? Name one thing.",
+   "start": "I would like",
+   "needs": "Names one thing she would like, with a or an before it to match its first sound.",
+   "example": "I would like a bag."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I have car.",
+   "right": "I have a car.",
+   "why": "ਗੱਲ ਇੱਕ ਗੱਡੀ ਦੀ ਹੈ, ਇਸ ਲਈ car ਤੋਂ ਪਹਿਲਾਂ a ਬੋਲੋ।",
+   "why_en": "You’re talking about one car, so say a before car."
+  },
+  {
+   "wrong": "I have a apple.",
+   "right": "I have an apple.",
+   "why": "apple ਬੋਲਣ ਲੱਗਿਆਂ ਮੂੰਹ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਸੋ an apple ਕਹਿਣਾ ਸੌਖਾ ਹੈ।",
+   "why_en": "Apple starts with an open-mouth sound, so an apple is easier to say."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are packing lunch at home with an apple, an egg, and a bag. Hand her each food item in turn and ask what she has, then let her tell you what she would like to eat and ask for a bag.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "No people and three things: one bright blue parked car fills the foreground, with two larger-than-life but softly coloured cars farther back. Keep all three car shapes simple and leave the background plain."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet holds up her car key beside her parked car, with her other hand on its door. Use bold, flat embroidered shapes."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and one thing: Navneet holds a single red apple in her open palm at chest height. Make the apple large and clear against a plain background."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet holds a frying pan at waist height, angled just enough to show one egg cooking inside. A broad curl of steam rises from the pan."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet smiles and points to a large reusable shopping bag. An apron-wearing cashier holds it up by the handles so Navneet can see it."
+  }
+ ]
+}

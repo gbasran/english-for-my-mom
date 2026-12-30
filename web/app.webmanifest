@@ -1,0 +1,19 @@
+{
+ "name": "ਗੱਲ ਬਾਤ",
+ "short_name": "ਗੱਲ ਬਾਤ",
+ "lang": "pa",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#7c0f43",
+ "theme_color": "#7c0f43",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਪੁੱਛ ਸਕੋਗੇ ਕਿ ਕਿਸੇ ਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ, ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਏ, ਉਹ ਕੰਮ ਕਦੋਂ ਸ਼ੁਰੂ ਕਰਦਾ ਏ ਤੇ ਕੋਈ ਚੀਜ਼ ਕਿੰਨੇ ਦੀ ਏ।",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਪੁੱਛ ਸਕੋਗੀਆਂ ਕਿ ਕਿਸੇ ਨੂੰ ਕੀ ਚਾਹੀਦਾ ਏ, ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਏ, ਕੰਮ ਕਦੋਂ ਸ਼ੁਰੂ ਕਰਦਾ ਏ ਤੇ ਕੋਈ ਚੀਜ਼ ਕਿੰਨੇ ਦੀ ਏ।",
+  "reason": "Use ਸਕੋਗੀਆਂ when addressing a woman respectfully."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਜੋ ਜਾਣਨਾ ਏ, ਉਹ ਪਹਿਲਾਂ; ਫੇਰ do, ਕੌਣ, ਤੇ ਉਹ ਕੀ ਕਰਦਾ ਏ। ਭਾਅ ਲਈ How much, ਫੇਰ is ਤੇ ਚੀਜ਼।",
+  "better": "ਪਹਿਲਾਂ What, Where ਜਾਂ When, ਫੇਰ do you, ਫੇਰ ਬਾਕੀ ਗੱਲ। ਭਾਅ ਪੁੱਛਣ ਲਈ How much, ਫੇਰ is ਤੇ this।",
+  "reason": "Teach the actual words in these questions. The original could lead her to say do with he or she."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "Start with what you want to know, then do, who, and what they do. For a price: How much, then is and the thing.",
+  "better": "Start with What, Where or When, then do you, then the rest. For a price: How much, then is and this.",
+  "reason": "Keep the explanation specific to the questions taught here."
+ },
+ {
+  "path": "sentences.3.punjabi",
+  "old": "ਤੁਹਾਡਾ ਕੰਮ ਕਿੰਨੇ ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਏ?",
+  "better": "ਤੁਸੀਂ ਕੰਮ ਕਦੋਂ ਸ਼ੁਰੂ ਕਰਦੇ ਓ?",
+  "reason": "ਕਦੋਂ matches When, and the English asks when the person starts work, not when the work starts."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਤੁਸੀਂ ਦੁਕਾਨ ’ਚ ਆਪਣੀ ਪਸੰਦ ਦੀ ਕੋਈ ਚੀਜ਼ ਚੁੱਕੀ ਏ। ਉਹਦਾ ਭਾਅ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਿਵੇਂ ਪੁੱਛੋਗੇ?",
+  "better": "ਤੁਸੀਂ ਦੁਕਾਨ ’ਚ ਪਸੰਦ ਦੀ ਕੋਈ ਚੀਜ਼ ਚੁੱਕੀ ਏ। ਉਹਦਾ ਭਾਅ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਿਵੇਂ ਪੁੱਛੋਗੀਆਂ?",
+  "reason": "Use ਪੁੱਛੋਗੀਆਂ when addressing the learner."
+ },
+ {
+  "path": "yours.0.needs",
+  "old": "Start with How much, then say is, then this or the name of the item.",
+  "better": "Start with How much, then say is, then this or this mug.",
+  "reason": "A bare item name could lead her to say ‘How much is mug?’"
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਤੁਸੀਂ ਆਪਣੇ ਕਿਸੇ ਜਾਣੂ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਿਵੇਂ ਪੁੱਛੋਗੇ ਕਿ ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਏ?",
+  "better": "ਤੁਸੀਂ ਕਿਸੇ ਜਾਣੂ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਿਵੇਂ ਪੁੱਛੋਗੀਆਂ ਕਿ ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਏ?",
+  "reason": "Use ਪੁੱਛੋਗੀਆਂ when addressing the learner."
+ },
+ {
+  "path": "talk",
+  "old": "Amrita, pretend you and Navneet are helping at a neighbourhood sale tomorrow. Have her ask what you need, when you start work, and how much to charge for something she points to.",
+  "better": "Amrita, pretend you and Navneet are helping at a neighbourhood sale tomorrow. Have her ask what you need, when you start work, and how much something she points to costs.",
+  "reason": "Asking how much to charge calls for a different question from ‘How much is this?’"
+ }
+]

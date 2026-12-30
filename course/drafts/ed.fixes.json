@@ -1,0 +1,32 @@
+[
+ {
+  "path": "why.2.text",
+  "old": "worked, cooked, talked—ਪਿੱਛੇ ਨਿੱਕੀ ਜਿਹੀ ‘ਟ’ ਸੁਣੀ ਤੇ ਪਤਾ ਲੱਗ ਗਿਆ ਕਿ ਕੰਮ ਹੋ ਗਿਆ।",
+  "better": "worked, cooked, talked—ਪਿੱਛੇ ਨਿੱਕੀ ਜਿਹੀ ‘ਟ’ ਦੱਸਦੀ ਹੈ ਕਿ ਗੱਲ ਪਹਿਲਾਂ ਦੀ ਹੈ।",
+  "reason": "Worked and talked tell us something happened earlier, not necessarily that the work or conversation was finished."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "Worked, cooked, talked: that quick t at the end tells you it’s already done.",
+  "better": "Worked, cooked, talked: that quick t tells you it happened earlier.",
+  "reason": "The ending tells us when it happened, not necessarily that it was finished."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਕੱਲ੍ਹ ਦੇ ਕੰਮ ਲਈ worked ਆਖੋ, ਕਿਉਂਕਿ work ਸੁਣ ਕੇ ਲੱਗਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਰੋਜ਼ ਦੀ ਗੱਲ ਕਰ ਰਹੇ ਹੋ।",
+  "better": "ਕੱਲ੍ਹ ਦੇ ਕੰਮ ਲਈ I worked ਆਖੋ। I work ਸੁਣ ਕੇ ਰੋਜ਼ ਦੇ ਕੰਮ ਦਾ ਭੁਲੇਖਾ ਪੈ ਸਕਦਾ ਹੈ।",
+  "reason": "The everyday reading comes from I work, not work alone, and is only a possible misunderstanding."
+ },
+ {
+  "path": "slips.0.why_en",
+  "old": "Say worked for yesterday, because work makes it sound like something you do every day.",
+  "better": "Say I worked for yesterday. I work can sound like something you do every day.",
+  "reason": "Makes the contrast clear without suggesting that work always means every day."
+ },
+ {
+  "path": "pictures.2.scene",
+  "old": "One person and two things: Navneet holds a pot of steaming dal ready to serve. Above her, a plain round clock has its long hand straight up and its short hand straight down.",
+  "better": "One person and two things: Navneet stirs dal as it cooks in a pot. Above her, a plain round clock has its long hand straight up and its short hand straight down.",
+  "reason": "Show her cooking at six, not serving food that may have been cooked earlier."
+ }
+]

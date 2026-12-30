@@ -1,0 +1,114 @@
+{
+ "id": "would",
+ "step": 6,
+ "title": "ਨਰਮੀ ਨਾਲ ਮੰਗੋ",
+ "title_en": "Ask politely",
+ "goal": "ਤੁਸੀਂ I would like ਜਾਂ I’d like ਆਖ ਕੇ ਜੋ ਚਾਹੀਦਾ ਹੈ, ਉਹ ਨਰਮੀ ਨਾਲ ਮੰਗ ਸਕੋਗੇ।",
+ "goal_en": "You’ll be able to ask politely for what you want by saying I would like or I’d like.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਫਲਾਂ ਵਾਲੇ ਕੋਲ ਤੁਸੀਂ ਆਖਦੇ ਹੋ, “ਮੈਨੂੰ ਇੱਕ ਸੇਬ ਚਾਹੀਦਾ ਸੀ ਜੀ।”",
+   "text_en": "At the fruit stand, you might say, “I’d like an apple, please.”",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "I want ਹੁਕਮ ਵਰਗਾ ਲੱਗ ਸਕਦਾ ਹੈ। I would like ਆਖਣਾ ਇਉਂ ਹੈ ਜਿਵੇਂ ਤੁਸੀਂ ਨਾਲ ‘ਜੀ’ ਲਾ ਦਿੱਤਾ ਹੋਵੇ।",
+   "text_en": "I want can sound like an order. Saying I would like is like adding ਜੀ in Punjabi.",
+   "show": "I want / I would like"
+  },
+  {
+   "picture": "p1",
+   "text": "ਕੁਝ ਮੰਗਣਾ ਹੋਵੇ ਤਾਂ I would like ਜਾਂ ਛੋਟਾ ਕਰਕੇ I’d like ਆਖੋ।",
+   "text_en": "When asking for something, say I would like or, for short, I’d like.",
+   "show": "I + would = I’d"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I would like some water.",
+   "punjabi": "ਮੈਨੂੰ ਥੋੜ੍ਹਾ ਪਾਣੀ ਚਾਹੀਦਾ ਸੀ ਜੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I’d like a paper bag.",
+   "punjabi": "ਮੈਨੂੰ ਕਾਗਜ਼ ਦਾ ਲਿਫ਼ਾਫ਼ਾ ਚਾਹੀਦਾ ਸੀ ਜੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I would like a bigger coat.",
+   "punjabi": "ਮੈਨੂੰ ਇਸ ਤੋਂ ਵੱਡਾ ਕੋਟ ਚਾਹੀਦਾ ਸੀ ਜੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I’d like a seat by the window.",
+   "punjabi": "ਮੈਨੂੰ ਬਾਰੀ ਕੋਲ ਵਾਲੀ ਸੀਟ ਚਾਹੀਦੀ ਸੀ ਜੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ike",
+  "sound": "ਆਇਕ",
+  "words": [
+   "like",
+   "bike",
+   "hike"
+  ],
+  "text": "like, bike (ਸਾਈਕਲ) ਤੇ hike (ਲੰਮੀ ਸੈਰ) ਦੇ ਅਖੀਰ ’ਚ ike ਨੂੰ ‘ਆਇਕ’ ਪੜ੍ਹੋ।",
+  "text_en": "At the end of like, bike (bicycle), and hike (a long walk), read ike as “eye” followed by a k sound."
+ },
+ "yours": [
+  {
+   "ask": "ਜੇ ਤੁਸੀਂ ਬਾਹਰ ਖਾਣ ਜਾਓ, ਤਾਂ ਪੀਣ ਲਈ ਕੀ ਮੰਗੋਗੇ?",
+   "ask_en": "If you go out to eat, what would you ask for to drink?",
+   "start": "I would like",
+   "needs": "A request that uses I would like or I’d like and names something to drink.",
+   "example": "I would like some water."
+  },
+  {
+   "ask": "ਜੇ ਤੁਸੀਂ ਆਪਣੇ ਲਈ ਕੱਪੜੇ ਲੈਣ ਜਾਓ, ਤਾਂ ਕੀ ਮੰਗੋਗੇ?",
+   "ask_en": "If you go shopping for clothes for yourself, what would you ask for?",
+   "start": "I’d like",
+   "needs": "A request that uses I would like or I’d like and names something to wear.",
+   "example": "I’d like a bigger coat."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I want a paper bag.",
+   "right": "I’d like a paper bag.",
+   "why": "I want ਹੁਕਮ ਵਰਗਾ ਲੱਗ ਸਕਦਾ ਹੈ, ਤੇ I’d like ਨਾਲ ਗੱਲ ਨਰਮ ਲੱਗਦੀ ਹੈ।",
+   "why_en": "I want can sound like an order, and I’d like makes the request sound softer."
+  },
+  {
+   "wrong": "I like this coat.",
+   "right": "I would like this coat.",
+   "why": "I like this coat ਨਾਲ ਤੁਸੀਂ ਦੱਸਦੇ ਹੋ ਕਿ ਇਹ ਕੋਟ ਪਸੰਦ ਹੈ, ਪਰ ਕੋਟ ਲੈਣਾ ਹੋਵੇ ਤਾਂ I would like this coat ਆਖੋ।",
+   "why_en": "I like this coat tells someone you like it, but if you’re asking to get it, say I would like this coat."
+  }
+ ],
+ "talk": "Amrita, play a café server and point out a seat by the window so Navneet can ask for it. Once she’s seated, have her ask for water, then ask for a paper bag to take her food home. Give her time to start each request with I would like or I’d like.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet, a fruit seller, and a large red apple. Navneet looks at the seller and gestures toward the apple with an open palm as the seller starts to hand it over."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Navneet, a server, and a tall glass of clear water. The server holds the glass while Navneet gestures toward it with an open palm."
+  },
+  {
+   "id": "p3",
+   "scene": "Two people and one thing: Navneet, a cashier, and a large brown paper bag. The cashier holds up the open bag by its folded rim, and Navneet nods and holds out both hands for it."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet and two winter coats of the same colour. Navneet holds the smaller coat against her body and points to the much bigger coat hanging beside her."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and two things: Navneet, an empty café chair, and a wide window. Navneet stands beside the chair and gestures toward its seat with an open palm; the window is directly beside it."
+  }
+ ]
+}

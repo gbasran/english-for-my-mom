@@ -1,0 +1,17 @@
+/*
+  Cache-Control: no-cache
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex
+  Permissions-Policy: microphone=(self), camera=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+/pics/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+/say/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+/fonts/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800

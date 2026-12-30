@@ -1,0 +1,7 @@
+data/
+node_modules/
+.env
+.dev.vars
+.wrangler/
+# The full-size pictures. web/pics has the ones the app uses.
+course/pics/

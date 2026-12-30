@@ -1,0 +1,38 @@
+[
+ {
+  "path": "why.0.text",
+  "old": "ਬਰਫ਼ ਅਜੇ ਨਹੀਂ ਪਈ। ਪਰ ਬਰਫ਼ ਪਈ ਤਾਂ ਕੀ ਕਰਨਾ ਹੈ, ਇਹ ਤੁਸੀਂ ਹੁਣੇ ਸੋਚ ਸਕਦੇ ਹੋ।",
+  "better": "ਬਰਫ਼ ਅਜੇ ਨਹੀਂ ਪਈ। ਪਰ ਜੇ ਪਈ ਤਾਂ ਕੀ ਕਰਨਾ, ਇਹ ਤੁਸੀਂ ਹੁਣੇ ਸੋਚ ਸਕਦੇ ਹੋ।",
+  "reason": "Makes ਜੇ explicit in the opening example and sounds more conversational."
+ },
+ {
+  "path": "why.1.text",
+  "old": "if ਨਾਲ ਪਹਿਲਾਂ ਬਰਫ਼ ਪੈਣ ਦੀ ਗੱਲ ਦੱਸੋ, ਤਾਂ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗੇ ਕਿ ਤੁਸੀਂ ਬੱਸ ਕਦੋਂ ਫੜੋਗੇ।",
+  "better": "ਪਹਿਲਾਂ if ਲਾ ਕੇ ਬਰਫ਼ ਪੈਣ ਦੀ ਗੱਲ ਕਰੋ। ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਲੱਗੂ ਕਿ ਤੁਸੀਂ ਬੱਸ ਕਦੋਂ ਫੜੋਗੇ।",
+  "reason": "ਗੱਲ ਕਰੋ and if ਲਾ ਕੇ are more natural in spoken Punjabi than ਗੱਲ ਦੱਸੋ and if ਨਾਲ."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਪਹਿਲਾਂ if ਦਾ ਦਰਵਾਜ਼ਾ, ਫੇਰ ਉਹਦੇ ਪਿੱਛੇ ਤੁਸੀਂ ਕੀ ਕਰੋਗੇ—will ਸਿਰਫ਼ ਦੂਜੇ ਪਾਸੇ।",
+  "better": "ਪਹਿਲਾਂ if ਦਾ ਦਰਵਾਜ਼ਾ ਖੋਲ੍ਹੋ। ਫੇਰ will ਲਾ ਕੇ ਦੱਸੋ ਕੀ ਕਰੋਗੇ।",
+  "reason": "The original sounds as though she will physically do something behind the door. This keeps the comparison and gives her a clear instruction."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "First the if door, then what you’ll do behind it—will only goes on the other side.",
+  "better": "First open the if door. Then use will to say what you’ll do.",
+  "reason": "Matches the revised Punjabi and makes the door comparison natural in English."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਅੱਗੇ if ਲਾ ਦਿਓ ਤਾਂ ਵੀ it snows ਦਾ ਛੋਟਾ s ਨਾਲ ਰਹਿੰਦਾ ਹੈ।",
+  "better": "ਅੱਗੇ if ਲਾ ਕੇ ਵੀ snows ਦੇ ਅਖ਼ੀਰ ’ਚ s ਲਾਉਣਾ ਹੈ।",
+  "reason": "Clearly tells her where the s goes. ਛੋਟਾ s ਨਾਲ ਰਹਿੰਦਾ ਹੈ sounds translated and may suggest that the size of the letter matters."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "Even when you put if first, it snows keeps its little s.",
+  "better": "Even after if, keep the s at the end of snows.",
+  "reason": "Matches the Punjabi and identifies the exact letter and its place."
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "path": "why.1.text",
+  "old": "I cook ਰੋਜ਼ ਦੀ ਗੱਲ ਹੈ। I am cooking ’ਚ am ਤੇ ing ਮਿਲ ਕੇ ‘ਰਹੀ ਹਾਂ’ ਵਾਲੀ ਗੱਲ ਦੱਸਦੇ ਨੇ।",
+  "better": "I cook ਆਮ ਤੌਰ ’ਤੇ ਕੀ ਕਰਦੀ ਹਾਂ। I am cooking ’ਚ am ਤੇ ing ਮਿਲ ਕੇ ‘ਰਹੀ ਹਾਂ’ ਬਣਦੇ ਨੇ।",
+  "reason": "I cook ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਮੈਂ ਹਰ ਰੋਜ਼ ਖਾਣਾ ਬਣਾਉਂਦੀ ਹਾਂ।"
+ },
+ {
+  "path": "sentences.2.punjabi",
+  "old": "ਤੁਸੀਂ ਤੌਲੀਆ ਤਹਿ ਕਰ ਰਹੇ ਹੋ।",
+  "better": "ਤੁਸੀਂ ਤੌਲੀਆ ਤਹਿ ਕਰ ਰਹੇ ਓ।",
+  "reason": "ਬੋਲਚਾਲ ’ਚ ‘ਰਹੇ ਓ’ ਵਧੇਰੇ ਸੁਭਾਵਿਕ ਹੈ।"
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਤੁਸੀਂ ਹੁਣੇ ਕੀ ਕਰ ਰਹੇ ਹੋ—ਸੁਣ ਰਹੇ ਹੋ (listening) ਜਾਂ ਕੁਝ ਹੋਰ?",
+  "better": "ਤੁਸੀਂ ਹੁਣ ਕੀ ਕਰ ਰਹੇ ਹੋ—ਸੁਣ ਰਹੇ ਹੋ (listening) ਜਾਂ ਕੁਝ ਹੋਰ?",
+  "reason": "ਇੱਥੇ ‘ਹੁਣ’ ਵਧੇਰੇ ਸਾਫ਼ ਹੈ। ‘ਹੁਣੇ’ ਦਾ ਮਤਲਬ ਥੋੜ੍ਹਾ ਚਿਰ ਪਹਿਲਾਂ ਵੀ ਹੋ ਸਕਦਾ ਹੈ।"
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਹੁਣ ਚੱਲਦਾ ਕੰਮ ਦੱਸਣ ਲਈ I ਤੋਂ ਬਾਅਦ am ਵੀ ਚਾਹੀਦਾ ਹੈ।",
+  "better": "‘ਬਣਾ ਰਹੀ ਹਾਂ’ ਕਹਿਣ ਲਈ I ਤੋਂ ਬਾਅਦ am ਵੀ ਲਾਓ।",
+  "reason": "‘ਹੁਣ ਚੱਲਦਾ ਕੰਮ’ ਬੋਲਚਾਲ ਦੀ ਪੰਜਾਬੀ ਨਹੀਂ ਲੱਗਦੀ। ਸਿੱਧੀ ਮਿਸਾਲ ਵਧੇਰੇ ਸੌਖੀ ਹੈ।"
+ },
+ {
+  "path": "pictures.0.scene",
+  "old": "Two people and one thing: Navneet presses both palms into a broad lump of dough while Amrita watches her hands. Show the dough at the lower edge in flat embroidered folk art, with a plain background.",
+  "better": "Two people and two things: Navneet stirs a steaming pot with a wide spoon while Amrita watches. Show the pot at the lower edge in flat embroidered folk art, with a plain background.",
+  "reason": "ਗੁੰਨ੍ਹਿਆ ਆਟਾ ਵੇਖ ਕੇ ਆਟਾ ਗੁੰਨ੍ਹਣ ਦਾ ਖ਼ਿਆਲ ਆਉਂਦਾ ਹੈ। ਚੁੱਲ੍ਹੇ ’ਤੇ ਰਿੱਝਦਾ ਖਾਣਾ ‘I am cooking’ ਨੂੰ ਵਧੇਰੇ ਸਾਫ਼ ਦਿਖਾਉਂਦਾ ਹੈ।"
+ }
+]

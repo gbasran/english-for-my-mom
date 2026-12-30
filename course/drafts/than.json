@@ -1,0 +1,114 @@
+{
+ "id": "than",
+ "step": 10,
+ "title": "ਕਿਹੜੀ ਵਧੀਆ, ਕਿਹੜੀ ਸਸਤੀ?",
+ "title_en": "Which is better, which is cheaper?",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਇੱਕ ਚੀਜ਼ ਦੂਜੀ ਨਾਲੋਂ ਵਧੀਆ ਏ ਜਾਂ ਸਸਤੀ ਏ।",
+ "goal_en": "You’ll be able to say that one thing is better or cheaper than another.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਤੱਕੜੀ ਦੇ ਦੋਹਾਂ ਪੱਲਿਆਂ ’ਚ ਇੱਕ-ਇੱਕ ਰੋਟੀ ਸੋਚੋ। ਵਧੀਆ ਰੋਟੀ ਵਾਲਾ ਪੱਲਾ ਥੱਲੇ।",
+   "text_en": "Picture a scale with a roti on each side. The side with the better roti goes down.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਥੱਲੇ ਵਾਲਾ ਪੱਲਾ ‘ਵੱਧ’ ਦੱਸਦਾ ਏ। cheap ਨਾਲ -er, ਲੰਮੇ ਲਫ਼ਜ਼ਾਂ ਅੱਗੇ ਅਕਸਰ more ਲਾਓ। good ਦੀ ਥਾਂ better ਆਖੋ।",
+   "text_en": "The lower side shows ‘more’: add -er to cheap, usually put more before long words, and say better instead of good.",
+   "show": "cheap + er = cheaper · good → better"
+  },
+  {
+   "picture": "p1",
+   "text": "ਪਹਿਲੀ ਚੀਜ਼ ਨਾਲ cheaper ਜਾਂ better ਆਖੋ, ਵਿਚਕਾਰ than ਲਾਓ, ਤੇ ਫੇਰ ਦੂਜੀ ਚੀਜ਼ ਦੱਸੋ।",
+   "text_en": "Say cheaper or better with the first thing, put than in the middle, then say the other thing.",
+   "show": "better than · cheaper than"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "This is better than that.",
+   "punjabi": "ਇਹ ਉਹਦੇ ਨਾਲੋਂ ਵਧੀਆ ਏ।",
+   "picture": "p2"
+  },
+  {
+   "english": "This one is cheaper than that one.",
+   "punjabi": "ਇਹ ਵਾਲਾ ਉਹ ਵਾਲੇ ਨਾਲੋਂ ਸਸਤਾ ਏ।",
+   "picture": "p3"
+  },
+  {
+   "english": "This bag is better than the other one.",
+   "punjabi": "ਇਹ ਝੋਲਾ ਦੂਜੇ ਨਾਲੋਂ ਵਧੀਆ ਏ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I think the bus is cheaper than a taxi.",
+   "punjabi": "ਮੈਨੂੰ ਲੱਗਦਾ ਏ ਬੱਸ ਟੈਕਸੀ ਨਾਲੋਂ ਸਸਤੀ ਪੈਂਦੀ ਏ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ea",
+  "sound": "ਈ",
+  "words": [
+   "cheap",
+   "tea",
+   "eat"
+  ],
+  "text": "cheap, tea ਤੇ eat ਵਿੱਚ ea ਨੂੰ ਈ ਬੋਲੋ।",
+  "text_en": "Say ea like ‘ee’ in cheap, tea, and eat."
+ },
+ "yours": [
+  {
+   "ask": "ਜਦੋਂ ਤੁਸੀਂ ਸੌਦਾ ਲੈਣ ਜਾਂਦੇ ਓ, ਬੱਸ ਸਸਤੀ ਪੈਂਦੀ ਏ ਜਾਂ ਟੈਕਸੀ?",
+   "ask_en": "When you go grocery shopping, which costs less: the bus or a taxi?",
+   "start": "I think",
+   "needs": "Use cheaper than and say which ride costs less than the other.",
+   "example": "I think the bus is cheaper than a taxi."
+  },
+  {
+   "ask": "ਘਰ ਦੇ ਦੋ ਝੋਲੇ ਚੇਤੇ ਕਰੋ। ਸੌਦਾ ਲਿਆਉਣ ਲਈ ਕਿਹੜਾ ਵਧੀਆ ਏ?",
+   "ask_en": "Think of two bags you have at home: which one is better for carrying groceries?",
+   "start": "This bag is",
+   "needs": "Use better than to say which bag you would choose over the other.",
+   "example": "This bag is better than the other one."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "This one is more cheaper than that one.",
+   "right": "This one is cheaper than that one.",
+   "why": "cheaper ਵਿੱਚ -er ਪਹਿਲਾਂ ਹੀ ‘ਵੱਧ’ ਦੱਸਦਾ ਏ, ਇਸ ਕਰਕੇ ਨਾਲ more ਨਹੀਂ ਲਾਉਣਾ।",
+   "why_en": "The -er in cheaper already does the work of more, so you don’t need both."
+  },
+  {
+   "wrong": "This bag is better from that one.",
+   "right": "This bag is better than that one.",
+   "why": "ਦੂਜੀ ਚੀਜ਼ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਇੱਥੇ than ਆਉਂਦਾ ਏ, from ਨਹੀਂ।",
+   "why_en": "Put than, not from, before the thing you’re comparing it with."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are going grocery shopping: choose between the bus and a taxi, then look at two bags at the store. Ask Navneet which ride is cheaper, which bag is cheaper, and which bag is better for carrying the groceries home.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "No people, three things: a wide balance scale and two rotis. One pan hangs low with a golden roti on it; the higher pan holds a roti with one big black burnt patch."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet and two chairs. Navneet pulls a sturdy chair toward her to sit down; farther away, the other chair tilts sharply on a broken leg."
+  },
+  {
+   "id": "p3",
+   "scene": "No people, three things: two winter coats and a wide display mat. The nearer green coat sits above one large blank coin shape stitched into the mat; the farther red coat sits above a tall stitched stack of coins."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet and two grocery bags. Navneet lifts the roomy bag by its broad handles and leaves the other bag, with a big split down its side, on the floor."
+  },
+  {
+   "id": "p5",
+   "scene": "No people, three things: a city bus, a yellow taxi with a plain roof light, and one broad road. Stitch one large blank coin shape into the road beneath the bus and a tall stack beneath the taxi."
+  }
+ ]
+}

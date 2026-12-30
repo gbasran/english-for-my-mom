@@ -1,0 +1,114 @@
+{
+ "id": "parts",
+ "step": 11,
+ "title": "ਲੰਮੇ ਲਫ਼ਜ਼ ਤੋੜ ਕੇ ਪੜ੍ਹੋ",
+ "title_en": "Read Long Words in Pieces",
+ "goal": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਹਾਡੇ ਕੋਲ ਕਦੋਂ ਵੇਲਾ ਏ, ਕੀਹਦੇ ’ਤੇ ਭਰੋਸਾ ਏ, ਕੌਣ ਖੁਸ਼ ਨਹੀਂ ਤੇ ਪੈਸੇ ਕਿਵੇਂ ਮੋੜ ਸਕਦੇ ਹੋ।",
+ "goal_en": "You’ll be able to say when you’re free, what you can count on, who isn’t happy, and how you can pay someone back.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਰੋਟੀ ਉੱਤੇ ਥੋੜ੍ਹਾ ਜਿਹਾ ਘਿਉ ਲਾਓ। ਰੋਟੀ ਉਹੀ ਏ, ਪਰ ਸੁਆਦ ਬਦਲ ਜਾਂਦਾ ਏ।",
+   "text_en": "Put a little ghee on a roti. It’s the same roti, but the taste changes.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਵੀ ਨਿੱਕਾ ਟੋਟਾ ਮਤਲਬ ਬਦਲ ਦਿੰਦਾ ਏ। un- ‘ਨਹੀਂ’, re- ‘ਫੇਰ’ ਜਾਂ ‘ਵਾਪਸ’, -able ‘ਕੀਤਾ ਜਾ ਸਕਦਾ ਏ’।",
+   "text_en": "Little pieces change meanings: un- can mean ‘not,’ re- ‘again’ or ‘back,’ and -able ‘can be done.’",
+   "show": "un + happy = unhappy; re + pay = repay"
+  },
+  {
+   "picture": "p1",
+   "text": "ਲੰਮਾ ਲਫ਼ਜ਼ ਦਿੱਸੇ ਤਾਂ ਜੋੜ ਲੱਭੋ ਤੇ ਟੁਕੜੇ ਵੱਖ ਕਰ ਕੇ ਪੜ੍ਹੋ।",
+   "text_en": "When you see a long word, find where the pieces join and read them one at a time.",
+   "show": "avail + able = available; reli + able = reliable"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I am available.",
+   "punjabi": "ਮੇਰੇ ਕੋਲ ਵੇਲਾ ਏ।",
+   "picture": "p2"
+  },
+  {
+   "english": "This bus is reliable.",
+   "punjabi": "ਇਹ ਬੱਸ ਭਰੋਸੇਯੋਗ ਏ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I am unhappy with this.",
+   "punjabi": "ਮੈਂ ਇਸ ਤੋਂ ਖੁਸ਼ ਨਹੀਂ ਹਾਂ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I can repay you in cash.",
+   "punjabi": "ਮੈਂ ਤੁਹਾਡੇ ਪੈਸੇ ਕੈਸ਼ ’ਚ ਮੋੜ ਸਕਦੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "able",
+  "sound": "ਅਬਲ",
+  "words": [
+   "available",
+   "reliable",
+   "washable"
+  ],
+  "text": "ਇਨ੍ਹਾਂ ਲਫ਼ਜ਼ਾਂ ਦੇ ਅਖੀਰ ’ਚ able ਨੂੰ ਹੌਲੀ ਜਿਹਾ ‘ਅਬਲ’ ਪੜ੍ਹੋ। washable ਮਤਲਬ ਜਿਹਨੂੰ ਧੋ ਸਕਦੇ ਹੋ।",
+  "text_en": "At the end of these words, say able lightly, like ‘uh-buhl’; washable means you can wash it."
+ },
+ "yours": [
+  {
+   "ask": "ਅੱਜ ਗੱਲ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਕਦੋਂ ਵੇਲਾ ਏ?",
+   "ask_en": "When are you free to talk today?",
+   "start": "I am available",
+   "needs": "Uses available and says when the learner is free, such as now or at six.",
+   "example": "I am available at six."
+  },
+  {
+   "ask": "ਤੁਸੀਂ ਜਿਹੜੀ ਬੱਸ ਜਾਂ ਗੱਡੀ ’ਚ ਜਾਂਦੇ ਹੋ, ਉਹਦਾ ਭਰੋਸਾ ਏ?",
+   "ask_en": "Can you count on the bus or car you use?",
+   "start": "I think my",
+   "needs": "Names the bus or car the learner uses and uses reliable to say whether she can count on it.",
+   "example": "I think my bus is reliable."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I am no happy.",
+   "right": "I am unhappy.",
+   "why": "happy ਦੇ ਅੱਗੇ un- ਲਾਓ ਤਾਂ unhappy ਦਾ ਮਤਲਬ ਏ ‘ਖੁਸ਼ ਨਹੀਂ’।",
+   "why_en": "Put un- in front of happy and unhappy means ‘not happy.’"
+  },
+  {
+   "wrong": "I can repay you back in cash.",
+   "right": "I can repay you in cash.",
+   "why": "repay ਦਾ ਮਤਲਬ ਹੀ ਪੈਸੇ ਮੋੜਨਾ ਏ, ਇਸ ਕਰਕੇ back ਲਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+   "why_en": "Repay already means pay back, so you don’t need to add back."
+  }
+ ],
+ "talk": "Amrita, pretend Navneet is coming to pay you back for lunch: ask when she is available and how she can repay you. Ask whether her bus is reliable. Then pretend the bus doesn’t come and ask how she feels before you pick another time together.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "One person and two things: Navneet spreads a little ghee on a round roti. In flat, bold stitches, show the golden patch spreading while the roti keeps its round shape."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Amrita approaches Navneet. Navneet turns toward her with a relaxed smile and pulls out an empty chair, inviting her to sit and talk."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet steps calmly toward an open bus door just as the long hand on a plain round clock points straight up. She looks ready, as if the bus always comes right when she expects it."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and one thing: Navneet holds up a roti burnt black on one side. Her eyebrows pinch together and her mouth turns down as she looks straight at the burnt patch."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet places a plain, unmarked banknote back in Amrita’s open palm. Amrita smiles in thanks, and Navneet’s shoulders drop with relief as Amrita takes the money."
+  }
+ ]
+}

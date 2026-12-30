@@ -1,0 +1,114 @@
+{
+ "id": "dont",
+ "step": 3,
+ "title": "ਦੱਸੋ, ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਕਰਦੀਆਂ",
+ "title_en": "Say What You Don’t Do",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਕਰਦੀਆਂ ਤੇ ਉਹ ਕੀ ਨਹੀਂ ਕਰਦੀ।",
+ "goal_en": "You’ll be able to say what you don’t do and what she doesn’t do.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "‘ਮੈਂ ਚਾਹ ਨਹੀਂ ਪੀਂਦੀ’ ਵਿੱਚ ‘ਪੀਂਦੀ’ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ‘ਨਹੀਂ’ ਸੁਣ ਲੈਂਦੇ ਹੋ।",
+   "text_en": "When you say ‘I don’t drink tea’ in Punjabi, you hear ‘no’ before you hear ‘drink.’",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "Do you ਵਾਲੇ do ਨਾਲ not ਲਾਓ। ਛੋਟਾ ਕਰਕੇ ਬੋਲੋ ਤਾਂ don’t। ਕੰਮ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ‘ਨਹੀਂ’ ਆ ਜਾਂਦਾ ਏ।",
+   "text_en": "Add not to the do in ‘Do you?’ Say it the short way: don’t. The ‘no’ comes before what you do.",
+   "show": "do + not = do not → don’t"
+  },
+  {
+   "picture": "p4",
+   "text": "ਕੰਮ ਦੱਸਣ ਤੋਂ ਪਹਿਲਾਂ I ਨਾਲ don’t ਤੇ she ਨਾਲ doesn’t ਕਹੋ।",
+   "text_en": "Before you say what someone does, use don’t with I and doesn’t with she.",
+   "show": "does + not = does not → doesn’t"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I don’t drive.",
+   "punjabi": "ਮੈਂ ਗੱਡੀ ਨਹੀਂ ਚਲਾਉਂਦੀ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I don’t eat meat.",
+   "punjabi": "ਮੈਂ ਮੀਟ ਨਹੀਂ ਖਾਂਦੀ।",
+   "picture": "p3"
+  },
+  {
+   "english": "She doesn’t drink milk.",
+   "punjabi": "ਉਹ ਦੁੱਧ ਨਹੀਂ ਪੀਂਦੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "She doesn’t take the bus.",
+   "punjabi": "ਉਹ ਬੱਸ ’ਤੇ ਨਹੀਂ ਜਾਂਦੀ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ea",
+  "sound": "ਈ",
+  "words": [
+   "tea",
+   "eat",
+   "meat"
+  ],
+  "text": "ਚਾਹ ਵਾਲੇ tea ਵਿੱਚ ea ਦੀ ਆਵਾਜ਼ ਈ ਹੈ, ਜਿਵੇਂ eat ਤੇ meat ਵਿੱਚ।",
+  "text_en": "In tea, ea has the same ‘ee’ sound as in eat and meat."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਸੀਂ ਕੀ ਨਹੀਂ ਖਾਂਦੀਆਂ ਜਾਂ ਪੀਂਦੀਆਂ?",
+   "ask_en": "What’s something you don’t eat or drink?",
+   "start": "I don’t",
+   "needs": "Use I don’t or I do not before eat or drink, and name a food or drink.",
+   "example": "I don’t eat meat."
+  },
+  {
+   "ask": "ਆਪਣੀ ਕਿਸੇ ਸਹੇਲੀ ਬਾਰੇ ਸੋਚੋ: ਉਹ ਕੀ ਨਹੀਂ ਕਰਦੀ?",
+   "ask_en": "Think of a friend: what’s something she doesn’t do?",
+   "start": "She doesn’t",
+   "needs": "Use She doesn’t or She does not before saying what the friend doesn’t do. Say take, drink, or another word like these without adding s.",
+   "example": "She doesn’t take the bus."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I not eat meat.",
+   "right": "I don’t eat meat.",
+   "why": "ਇੱਥੇ ਇਕੱਲਾ not ਨਹੀਂ ਚੱਲਦਾ। eat ਤੋਂ ਪਹਿਲਾਂ don’t ਕਹੋ।",
+   "why_en": "Not alone won’t do here. Say don’t before eat."
+  },
+  {
+   "wrong": "She doesn’t takes the bus.",
+   "right": "She doesn’t take the bus.",
+   "why": "she ਵਾਲਾ ਛੋਟਾ s ਹੁਣ does ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਅੱਗੇ take ਕਹੋ, takes ਨਹੀਂ।",
+   "why_en": "The little s that goes with she is already in does, so say take next, not takes."
+  }
+ ],
+ "talk": "Amrita, pretend you and Navneet are going to lunch together: offer her meat and ask if she drives, giving her a chance to answer with “I don’t.” Then pretend another friend is arranging lunch and a ride for you; point to the milk and bus pictures and have Navneet tell the friend what you don’t drink and what you don’t take.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Amrita holds out a large clear cup of amber tea. Navneet smiles and raises an open palm to turn it down. Keep the two women and the cup against a plain background."
+  },
+  {
+   "id": "p2",
+   "scene": "Two people and one thing: Amrita stands by the open driver’s door of a parked car and gestures toward the wheel. Navneet shakes her head and points to the passenger seat. Show both seats in a simple cutaway."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet pushes away a plate holding a large piece of meat with a visible bone. With her other hand she pulls a bowl of dal toward herself."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Amrita slides a tall glass of white milk away and lifts a glass of water to her lips. Make both glasses large, with pale blue water to set it apart from the milk."
+  },
+  {
+   "id": "p5",
+   "scene": "One person and one thing: Amrita turns away from a large city bus with its door open and walks past it. Show her whole stride and one hand waving the bus on. Keep the bus front blank."
+  }
+ ]
+}

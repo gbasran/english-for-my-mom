@@ -1,0 +1,68 @@
+[
+ {
+  "path": "title",
+  "old": "ਦੱਸੋ, ਤੁਸੀਂ ਕਦੋਂ ਕੀ ਕਰਦੇ ਹੋ",
+  "better": "ਦੱਸੋ, ਤੁਸੀਂ ਕਦੋਂ ਕੀ ਕਰਦੇ ਓ",
+  "reason": "More natural spoken Punjabi."
+ },
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਛੇ ਵਜੇ, ਸੋਮਵਾਰ ਨੂੰ ਜਾਂ ਸਵੇਰੇ ਕੀ ਕਰਦੇ ਹੋ।",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਛੇ ਵਜੇ, ਸੋਮਵਾਰ ਨੂੰ ਜਾਂ ਸਵੇਰੇ ਕੀ ਕਰਦੇ ਓ।",
+  "reason": "Avoids repeating ਤੁਸੀਂ and sounds more natural aloud."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਛੇ ਵਜੇ ਲਈ ਘੜੀ ’ਤੇ ਇੱਕੋ ਥਾਂ ਹੈ। ਸੋਮਵਾਰ ਦਾ ਕੈਲੰਡਰ ’ਚ ਇੱਕ ਖਾਨਾ ਹੈ, ਤੇ ਸਵੇਰ ’ਚ ਕਈ ਘੰਟੇ ਹੁੰਦੇ ਨੇ।",
+  "better": "ਘੜੀ ’ਤੇ ਛੇ ਦੀ ਇੱਕੋ ਥਾਂ ਏ। ਕੈਲੰਡਰ ’ਚ ਸੋਮਵਾਰ ਦਾ ਇੱਕ ਖ਼ਾਨਾ ਏ। ਸਵੇਰ ਕਈ ਘੰਟਿਆਂ ਦੀ ਹੁੰਦੀ ਏ।",
+  "reason": "ਛੇ ਵਜੇ ਲਈ and ਸਵੇਰ ’ਚ sound translated. ਖ਼ਾਨਾ is the correct spelling."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਘੜੀ ਦੀ ਬਿੰਦੀ ਲਈ at, ਦਿਨ ਦੇ ਖਾਨੇ ਲਈ on, ਤੇ ਸਵੇਰ ਵਰਗੇ ਲੰਮੇ ਵੇਲੇ ਦੇ ਅੰਦਰ ਲਈ in ਕਹਿੰਦੇ ਨੇ।",
+  "better": "ਘੜੀ ’ਤੇ ਬਿੰਦੀ ਹੋਵੇ ਤਾਂ at, ਕੈਲੰਡਰ ਦਾ ਖ਼ਾਨਾ ਹੋਵੇ ਤਾਂ on, ਤੇ ਸਵੇਰ ਵਰਗਾ ਲੰਮਾ ਵੇਲਾ ਹੋਵੇ ਤਾਂ in ਕਹੋ।",
+  "reason": "ਦੇ ਅੰਦਰ ਲਈ is unnatural Punjabi. The three spoken comparisons are easier to follow."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਯਾਦ ਰੱਖੋ—ਬਿੰਦੀ: at six; ਖਾਨਾ: on Monday; ਲੰਮੇ ਵੇਲੇ ਦੇ ਅੰਦਰ: in the morning ਜਾਂ in June, ਜੂਨ ਦੇ ਮਹੀਨੇ ’ਚ।",
+  "better": "ਯਾਦ ਰੱਖੋ—ਬਿੰਦੀ: at six; ਖ਼ਾਨਾ: on Monday; ਲੰਮਾ ਵੇਲਾ: in the morning ਜਾਂ in June, ਯਾਨੀ ਜੂਨ ਦੇ ਮਹੀਨੇ ’ਚ।",
+  "reason": "Corrects ਖ਼ਾਨਾ and removes the awkward literal wording ਲੰਮੇ ਵੇਲੇ ਦੇ ਅੰਦਰ."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "Remember: one dot, at six; one square, on Monday; inside a stretch, in the morning or in June, the month.",
+  "better": "Remember: one dot, at six; one square, on Monday; a longer stretch, in the morning or in June.",
+  "reason": "The trailing words “the month” sound unnatural in English."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਛੇ ਵਜੇ ਘੜੀ ਦੀ ਇੱਕ ਬਿੰਦੀ ਹੈ, ਇਸ ਲਈ at six ਕਹੋ।",
+  "better": "ਘੜੀ ’ਤੇ ਛੇ ਦੀ ਬਿੰਦੀ ਏ, ਤਾਂ ਹੀ at six ਕਹੋ।",
+  "reason": "ਛੇ ਵਜੇ ਘੜੀ ਦੀ ਇੱਕ ਬਿੰਦੀ ਹੈ sounds like a literal translation."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਸੋਮਵਾਰ ਕੈਲੰਡਰ ਦਾ ਇੱਕ ਖਾਨਾ ਹੈ, ਇਸ ਲਈ on Monday ਕਹੋ।",
+  "better": "ਕੈਲੰਡਰ ’ਚ ਸੋਮਵਾਰ ਦਾ ਖ਼ਾਨਾ ਏ, ਤਾਂ ਹੀ on Monday ਕਹੋ।",
+  "reason": "More natural spoken Punjabi and correct spelling of ਖ਼ਾਨਾ."
+ },
+ {
+  "path": "pictures.0.scene",
+  "old": "No people, three large things side by side: a plain round clock at six with a bold dot at the bottom, a blank seven-square calendar strip with muted ends and a bright second square, and a wide gold band enclosing a stitched sunrise.",
+  "better": "No people, three large things side by side: a round clock at six with a bold dot at the bottom, a seven-square calendar strip with the second square marked ਸੋਮਵਾਰ and highlighted, and a wide gold band enclosing a sunrise.",
+  "reason": "A blank second square does not reliably mean Monday. The Punjabi label makes the day clear."
+ },
+ {
+  "path": "pictures.2.scene",
+  "old": "One person, two things: Navneet in her work apron leans forward to sew at a large sewing machine. Beside her is the blank seven-square calendar strip with muted ends and a bright second square.",
+  "better": "One person, two things: Navneet in her work apron sews at a large sewing machine. Beside her is a seven-square calendar strip with the second square marked ਸੋਮਵਾਰ and highlighted.",
+  "reason": "The picture needs to identify Monday, not merely the second day on an unlabelled calendar."
+ },
+ {
+  "path": "pictures.4.scene",
+  "old": "One person, two things: Navneet strides to the left between a large plain round clock showing six and the blank seven-square calendar strip with muted ends and a bright second square.",
+  "better": "One person, two things: Navneet walks between a large round clock showing six and a seven-square calendar strip with the second square marked ਸੋਮਵਾਰ and highlighted.",
+  "reason": "The picture must clearly show both six o’clock and Monday."
+ }
+]

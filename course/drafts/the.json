@@ -1,0 +1,114 @@
+{
+ "id": "the",
+ "step": 7,
+ "title": "ਦੱਸੋ ਕਿਹੜੀ ਵਾਲੀ",
+ "title_en": "Say which one",
+ "goal": "ਤੁਸੀਂ the ਲਾ ਸਕੋਗੇ ਜਦੋਂ ਤੁਹਾਨੂੰ ਤੇ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਪਤਾ ਹੋਵੇ ਕਿ ਕਿਹੜੀ ਚੀਜ਼, ਥਾਂ ਜਾਂ ਬੰਦੇ ਦੀ ਗੱਲ ਹੈ।",
+ "goal_en": "You’ll be able to say the when you and the person listening both know which thing, place or person you mean.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਤੁਸੀਂ ਕੁਰਸੀ ਵੱਲ ਉਂਗਲ ਕਰੋ, ਤਾਂ ਮੈਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਕਿਹੜੀ ਕੁਰਸੀ ਦੀ ਗੱਲ ਹੈ।",
+   "text_en": "When you point at the chair, I know which chair you mean.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਪਹਿਲੀ ਵਾਰ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕੁਰਸੀ ਖ਼ਰੀਦੀ ਤਾਂ a chair ਕਹੋ। ਫੇਰ the chair ਕਹੋ। ਹੁਣ ਦੋਵਾਂ ਨੂੰ ਪਤਾ ਹੈ ਕਿਹੜੀ।",
+   "text_en": "When you first say you bought a chair, say a chair. Then say the chair, because now we both know which one.",
+   "show": "I bought a chair. → The chair is broken."
+  },
+  {
+   "picture": "p1",
+   "text": "the ਉਂਗਲ ਦੇ ਇਸ਼ਾਰੇ ਵਰਗਾ ਹੈ: ‘ਉਹੀ, ਜਿਹਦਾ ਸਾਨੂੰ ਦੋਵਾਂ ਨੂੰ ਪਤਾ ਹੈ।’",
+   "text_en": "The is like pointing: ‘The one we both know.’",
+   "show": "the"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "The chair is broken.",
+   "punjabi": "ਕੁਰਸੀ ਟੁੱਟੀ ਹੋਈ ਹੈ।",
+   "picture": "p2"
+  },
+  {
+   "english": "The door is open.",
+   "punjabi": "ਬੂਹਾ ਖੁੱਲ੍ਹਾ ਹੈ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I am at the bank.",
+   "punjabi": "ਮੈਂ ਬੈਂਕ ਵਿੱਚ ਹਾਂ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I am talking to the doctor.",
+   "punjabi": "ਮੈਂ ਡਾਕਟਰ ਨਾਲ ਗੱਲ ਕਰ ਰਹੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "th",
+  "sound": "ਦ ਵਰਗੀ",
+  "words": [
+   "the",
+   "other",
+   "another"
+  ],
+  "text": "ਤਿੰਨਾਂ ਵਿੱਚ th ਲਈ ਜੀਭ ਦਾ ਸਿਰਾ ਦੰਦਾਂ ਵਿਚਕਾਰ ਹੌਲੀ ਜਿਹਾ ਰੱਖੋ। ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢਦਿਆਂ ਹਵਾ ਲੰਘਣ ਦਿਓ।",
+  "text_en": "For th, rest your tongue tip lightly between your teeth. Let air through as you make a sound like ਦ."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਹਾਡੇ ਘਰ ਕਿਹੜੀ ਚੀਜ਼ ਪੁਰਾਣੀ ਹੈ? ਪਹਿਲਾਂ ਦੱਸੋ ਤੁਹਾਡੇ ਕੋਲ ਕੀ ਹੈ, ਫੇਰ ਦੱਸੋ ਕਿ ਉਹ ਪੁਰਾਣੀ ਹੈ (old)।",
+   "ask_en": "What’s one old thing in your home? First say what you have, then say it’s old.",
+   "start": "I have a",
+   "needs": "Name one thing with a or an first, then use the before the same thing when saying it is old.",
+   "example": "I have a chair. The chair is old."
+  },
+  {
+   "ask": "ਪੈਸੇ ਕਢਵਾਉਣ ਲਈ ਤੁਸੀਂ ਆਮ ਤੌਰ ’ਤੇ ਕਿੱਥੇ ਜਾਂਦੀਆਂ ਹੋ?",
+   "ask_en": "Where do you usually go to take out cash?",
+   "start": "I go to",
+   "needs": "Use the before the bank or another place the learner normally uses to take out cash.",
+   "example": "I go to the bank."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Chair is broken.",
+   "right": "The chair is broken.",
+   "why": "ਜਦੋਂ ਦੋਵਾਂ ਨੂੰ ਪਤਾ ਹੈ ਕਿਹੜੀ ਕੁਰਸੀ ਦੀ ਗੱਲ ਹੈ, ਤਾਂ the chair ਕਹੋ।",
+   "why_en": "When you both know which chair you mean, say the chair."
+  },
+  {
+   "wrong": "I am at bank.",
+   "right": "I am at the bank.",
+   "why": "ਉਹੀ ਬੈਂਕ, ਜਿੱਥੇ ਤੁਸੀਂ ਹਮੇਸ਼ਾ ਜਾਂਦੇ ਹੋ, ਇਸ ਲਈ the bank।",
+   "why_en": "It is the bank you always go to, the one we both know, so the bank."
+  }
+ ],
+ "talk": "Amrita, play a short phone call: Navneet tells you she bought a chair, and you ask what’s wrong so she can say, “The chair is broken.” Then ask where she’s going and who she’s going to see, so she can say “the bank” and “the doctor” for the ones she usually goes to.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two people and one thing: Navneet points at a broad wooden chair while Amrita follows her finger. Both look toward the same chair, which fills the centre."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and one thing: Navneet steadies a wooden chair with a snapped leg. The seat tips sharply, and the break in the leg is large enough to see at a glance."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and one thing: Navneet stands beside a front door swung wide, her hand on its edge. A broad patch of outdoor light fills the opening."
+  },
+  {
+   "id": "p4",
+   "scene": "Two people and two things: Navneet stands at a bank teller’s high window counter. The teller hands her one stylized green banknote with a large centre oval and no writing or numbers."
+  },
+  {
+   "id": "p5",
+   "scene": "Two people and one thing: Navneet talks face to face with a doctor wearing a large stethoscope. Navneet gestures with one open hand while the doctor leans closer to listen."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਹਿ ਸਕੋਗੇ, ‘ਉਹੀ ਗੱਲ ਫੇਰ ਦੱਸਿਓ ਜੀ, ਜ਼ਰਾ ਹੌਲੀ।’",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਕਹਿ ਸਕੋਗੇ, ‘ਫੇਰ ਦੱਸਿਓ ਜੀ, ਜ਼ਰਾ ਹੌਲੀ।’",
+  "reason": "The shorter request sounds more natural in everyday Punjabi."
+ },
+ {
+  "path": "why.0.text",
+  "old": "ਪੰਜਾਬੀ ’ਚ ਵੀ ਕਦੇ ਕੋਈ ਲਫ਼ਜ਼ ਸਾਨੂੰ ਸੁਣਾਈ ਨਹੀਂ ਦਿੰਦਾ। ਉਦੋਂ ਤੁਸੀਂ ਆਖਦੇ ਹੋ, ‘ਫੇਰ ਦੱਸਿਓ ਜੀ।’",
+  "better": "ਪੰਜਾਬੀ ’ਚ ਵੀ ਕਦੇ ਕੋਈ ਲਫ਼ਜ਼ ਸੁਣਾਈ ਨਹੀਂ ਦਿੰਦਾ। ਉਦੋਂ ਤੁਸੀਂ ਆਖਦੇ ਓ, ‘ਫੇਰ ਦੱਸਿਓ ਜੀ।’",
+  "reason": "The spoken form ਆਖਦੇ ਓ fits the conversational delivery better."
+ },
+ {
+  "path": "why.1.text",
+  "old": "ਇੱਥੇ Sorry ਮਾਫ਼ੀ ਮੰਗਣ ਲਈ ਨਹੀਂ। ਇਹ ਬੂਹੇ ’ਤੇ ਹੌਲੀ ਜਿਹੀ ਠੱਕ ਠੱਕ ਏ, ਤਾਂ ਜੋ ਅਗਲਾ ਤੁਹਾਡੇ ਵੱਲ ਵੇਖੇ।",
+  "better": "ਇੱਥੇ Sorry ਮਾਫ਼ੀ ਮੰਗਣ ਲਈ ਨਹੀਂ। ਜਿਵੇਂ ਕਿਸੇ ਦਾ ਧਿਆਨ ਆਪਣੇ ਵੱਲ ਕਰਨ ਲਈ ਬੂਹਾ ਹੌਲੀ ਜਿਹਾ ਖੜਕਾਈਦਾ ਏ।",
+  "reason": "The original sounds translated and suggests the other person must look at you. The comparison is about getting their attention."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਗੱਲ ਸੁਣੀ ਨਹੀਂ ਤਾਂ ਹਾਂ ਹਾਂ ਨਾ ਕਰੋ; ਫੇਰ ਪੁੱਛੋ, ਗੱਲ ਚੱਲਦੀ ਰਹੇਗੀ।",
+  "better": "ਗੱਲ ਸੁਣਾਈ ਨਾ ਦਿੱਤੀ ਤਾਂ ਹਾਂ ਹਾਂ ਨਾ ਕਰੋ। ਫੇਰ ਪੁੱਛੋ, ਗੱਲ ਚੱਲਦੀ ਰਹੇਗੀ।",
+  "reason": "ਸੁਣੀ ਨਹੀਂ can suggest not listening. ਸੁਣਾਈ ਨਾ ਦਿੱਤੀ makes clear that she missed what was said."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "If you didn’t catch it, don’t just say yes; ask to hear it again and keep the talk going.",
+  "better": "If you didn’t catch it, don’t just say yes. Ask again and keep the conversation going.",
+  "reason": "Keep the conversation going is the natural English expression here."
+ },
+ {
+  "path": "read.text_en",
+  "old": "At the end of say (to tell), day, and pay (to give money), ay sounds like ‘ਏ’.",
+  "better": "In say (to speak), day, and pay (to give money), the final ay sounds like ‘ਏ’.",
+  "reason": "Say and tell are not interchangeable. To speak is a closer simple explanation of ਕਹਿਣਾ here."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਬੱਸ ’ਚ ਜੇ ਕੋਈ ਐਨੀ ਛੇਤੀ ਬੋਲੇ ਕਿ ਤੁਹਾਨੂੰ ਸਮਝ ਨਾ ਆਵੇ, ਤਾਂ ਉਹਨੂੰ ਫੇਰ ਹੌਲੀ ਬੋਲਣ ਲਈ ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?",
+  "better": "ਬੱਸ ’ਚ ਜੇ ਕੋਈ ਐਨਾ ਤੇਜ਼ ਬੋਲੇ ਕਿ ਸਮਝ ਨਾ ਆਵੇ, ਤਾਂ ਉਹੀ ਗੱਲ ਫੇਰ ਹੌਲੀ ਸੁਣਨ ਲਈ ਕੀ ਕਹੋਗੇ?",
+  "reason": "ਤੇਜ਼ ਬੋਲੇ clearly describes speaking too fast. The revised question also makes clear that she wants the same words repeated."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "that ਨਾਲ ਤੁਸੀਂ ਹੁਣੇ ਕਹੀ ਗੱਲ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੇ ਹੋ।",
+  "better": "that ਮਤਲਬ ਉਹ ਗੱਲ ਜੋ ਅਗਲੇ ਨੇ ਹੁਣੇ ਆਖੀ ਏ।",
+  "reason": "This gives the meaning directly and makes clear whose words she wants repeated."
+ },
+ {
+  "path": "slips.1.why",
+  "old": "ਇੱਥੇ ਤੁਸੀਂ ਪੁੱਛ ਰਹੇ ਹੋ, ਇਸ ਲਈ Sorry ਤੋਂ ਪਿੱਛੋਂ can you ਆਖੋ।",
+  "better": "ਫੇਰ ਦੱਸਣ ਲਈ ਆਖਣਾ ਹੋਵੇ ਤਾਂ Sorry ਮਗਰੋਂ can you ਆਖੋ।",
+  "reason": "Teach the wording for this particular request without suggesting that every question must begin this way."
+ },
+ {
+  "path": "slips.1.why_en",
+  "old": "You’re asking here, so say can you after Sorry.",
+  "better": "To ask for a repeat, say can you after Sorry.",
+  "reason": "This is specific to the request being taught and matches the revised Punjabi."
+ }
+]

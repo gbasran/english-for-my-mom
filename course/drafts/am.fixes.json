@@ -1,0 +1,26 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਆਪਣਾ ਨਾਂ ਦੱਸ ਸਕੋਗੇ ਤੇ ਆਪਣੇ ਟੱਬਰ ਦੇ ਕਿਸੇ ਜੀਅ ਨਾਲ ਜਾਂ ਉਹਦੇ ਬਾਰੇ ਇੱਕ ਛੋਟੀ ਜਿਹੀ ਗੱਲ ਕਹਿ ਸਕੋਗੇ।",
+  "better": "ਤੁਸੀਂ ਆਪਣਾ ਨਾਂ ਦੱਸ ਸਕੋਗੇ ਤੇ ਆਪਣੇ ਟੱਬਰ ਦੇ ਕਿਸੇ ਜੀਅ ਨਾਲ ਜਾਂ ਉਹਦੇ ਬਾਰੇ ਛੋਟੀ ਜਿਹੀ ਗੱਲ ਕਰ ਸਕੋਗੇ।",
+  "reason": "Punjabi uses ਗੱਲ ਕਰਨੀ, not ਗੱਲ ਕਹਿਣੀ, when talking with someone."
+ },
+ {
+  "path": "why.1.text",
+  "old": "I am Navneet ’ਚ am ਵਿਚਾਲੇ ਏ, ਜਿਵੇਂ ਦੋ ਟੁਕੜਿਆਂ ਨੂੰ ਜੋੜਦਾ ਟਾਂਕਾ। am ਕੱਢ ਦਿਓ ਤਾਂ ਗੱਲ ਨਹੀਂ ਜੁੜਦੀ।",
+  "better": "I am Navneet ’ਚ am ਵਿਚਾਲੇ ਏ, ਜਿਵੇਂ ਕੱਪੜੇ ਦੇ ਦੋ ਟੋਟਿਆਂ ਵਿਚਾਲੇ ਟਾਂਕਾ। am ਕੱਢੋ ਤਾਂ ਗੱਲ ਨਹੀਂ ਜੁੜਦੀ।",
+  "reason": "The cloth comparison is clearer in everyday Punjabi and matches the picture."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਆਪਣੇ ਲਈ I am, ਇੱਕ ਔਰਤ ਬਾਰੇ she is, ਤੇ ਇੱਕ ਜਾਂ ਕਈ ਜਣਿਆਂ ਨੂੰ ਸਿੱਧਾ ਆਖੋ ਤਾਂ you are।",
+  "better": "ਆਪਣੇ ਲਈ I am, ਔਰਤ ਬਾਰੇ she is, ਤੇ ਕਿਸੇ ਨਾਲ ਗੱਲ ਕਰਦਿਆਂ you are, ਭਾਵੇਂ ਇੱਕ ਹੋਵੇ ਜਾਂ ਕਈ।",
+  "reason": "ਕਿਸੇ ਨਾਲ ਗੱਲ ਕਰਦਿਆਂ is the natural way to describe speaking to someone. ਸਿੱਧਾ ਆਖੋ can suggest speaking bluntly."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "Say I am for yourself, she is about one woman, and you are when speaking directly to one person or several.",
+  "better": "Use I am for yourself, she is for a woman, and you are when talking to one person or several.",
+  "reason": "“Say she is about one woman” is awkward English."
+ }
+]

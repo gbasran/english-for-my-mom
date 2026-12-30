@@ -1,0 +1,26 @@
+[
+ {
+  "path": "why.0.text_en",
+  "old": "The car is parked outside, and the key is in your hand. In Punjabi, you say, ‘There’s a car by me.’",
+  "better": "The car is parked outside, and the key is in your hand. In Punjabi, you say, ‘I have a car.’",
+  "reason": "‘There’s a car by me’ means a car is nearby, not that you have one. ਮੇਰੇ ਕੋਲ ਗੱਡੀ ਹੈ means ‘I have a car.’"
+ },
+ {
+  "path": "why.1.text",
+  "old": "English ’ਚ ਪਹਿਲਾਂ ਦੱਸੋ ਗੱਡੀ ਕਿਹਦੇ ਕੋਲ ਹੈ। ਚਾਬੀ ਤੁਹਾਡੇ ਹੱਥ ’ਚ ਹੈ, ਤਾਂ ਆਪਣੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ: I have a car.",
+  "better": "ਅੰਗਰੇਜ਼ੀ ’ਚ ਪਹਿਲਾਂ ਦੱਸੋ ਗੱਡੀ ਕਿਹਦੇ ਕੋਲ ਹੈ। ਚਾਬੀ ਤੁਹਾਡੇ ਹੱਥ ’ਚ ਹੈ, ਸੋ ਪਹਿਲਾਂ I ਬੋਲੋ: I have a car.",
+  "reason": "Use ਅੰਗਰੇਜ਼ੀ for a learner who can barely read English. ਆਪਣੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ sounds translated and leaves her guessing what to say first."
+ },
+ {
+  "path": "why.1.text_en",
+  "old": "In English, say who has the car first. The key is in your hand, so start with yourself: I have a car.",
+  "better": "In English, first say who has the car. The key is in your hand, so say I first: I have a car.",
+  "reason": "Matches the clearer Punjabi instruction and avoids suggesting who has the car first in time."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "ਜਦੋਂ ਦੱਸਣਾ ਹੋਵੇ ਕਿ ਗੱਡੀ ਤੁਹਾਡੇ ਕੋਲ ਹੈ, ਤਾਂ I ਤੋਂ ਸਿੱਧਾ ਬਾਅਦ have ਕਹੋ।",
+  "better": "ਜਦੋਂ ਦੱਸਣਾ ਹੋਵੇ ਕਿ ਗੱਡੀ ਤੁਹਾਡੇ ਕੋਲ ਹੈ, ਤਾਂ I ਤੋਂ ਫ਼ੌਰਨ ਮਗਰੋਂ have ਬੋਲੋ।",
+  "reason": "I ਤੋਂ ਸਿੱਧਾ ਬਾਅਦ is an unnatural translation of ‘right after I.’"
+ }
+]

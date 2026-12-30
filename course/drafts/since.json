@@ -1,0 +1,114 @@
+{
+ "id": "since",
+ "step": 9,
+ "title": "ਦੱਸੋ, ਇੱਥੇ ਕੰਮ ਕਰਦਿਆਂ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ",
+ "title_en": "Say how long you have worked here",
+ "goal": "ਤੁਸੀਂ ਦੱਸ ਸਕੋਗੇ ਕਿ ਜਿਹੜਾ ਕੰਮ ਤੁਸੀਂ ਅਜੇ ਵੀ ਕਰਦੇ ਓ, ਉਹ ਕਦੋਂ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ ਜਾਂ ਉਹਨੂੰ ਕਰਦਿਆਂ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ ਏ।",
+ "goal_en": "You’ll be able to say when you started a job you still do, or how long you’ve done it.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਤੁਸੀਂ ਬਾਰਾਂ ਸਾਲ ਪਹਿਲਾਂ ਇੱਥੇ ਕੰਮ ਕਰਨਾ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ। ਅੱਜ ਵੀ ਤੁਸੀਂ ਇੱਥੇ ਕੰਮ ਕਰਦੇ ਹੋ।",
+   "text_en": "You started working here twelve years ago. You still work here today.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਜਿਵੇਂ ਧਾਗਾ ਕੱਪੜੇ ਦੇ ਦੋ ਸਿਰੇ ਜੋੜਦਾ ਏ, ਉਵੇਂ have ਉਦੋਂ ਦੀ ਗੱਲ ਨੂੰ ਅੱਜ ਨਾਲ ਜੋੜਦਾ ਏ।",
+   "text_en": "In English, have joins then to now, like a thread joining two ends of a cloth.",
+   "show": "I have worked here"
+  },
+  {
+   "picture": "p1",
+   "text": "ਆਪਣੀ ਗੱਲ ਕਰਦਿਆਂ I have ਆਖੋ। ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ, ਉਹਦੇ ਲਈ for, ਤੇ ਕਦੋਂ ਤੋਂ, ਉਹਦੇ ਲਈ since।",
+   "text_en": "Use I have for yourself. For tells how long, and since tells when it began.",
+   "show": "have … for / have … since"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I have been here since six.",
+   "punjabi": "ਮੈਂ ਛੇ ਵਜੇ ਤੋਂ ਇੱਥੇ ਹੀ ਹਾਂ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I have lived here for three weeks.",
+   "punjabi": "ਮੈਨੂੰ ਇੱਥੇ ਰਹਿੰਦਿਆਂ ਤਿੰਨ ਹਫ਼ਤੇ ਹੋ ਗਏ ਨੇ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I have worked here for twelve years.",
+   "punjabi": "ਮੈਨੂੰ ਇੱਥੇ ਕੰਮ ਕਰਦਿਆਂ ਬਾਰਾਂ ਸਾਲ ਹੋ ਗਏ ਨੇ।",
+   "picture": "p4"
+  },
+  {
+   "english": "I have lived here since I was little.",
+   "punjabi": "ਮੈਂ ਨਿੱਕੀ ਹੁੰਦੀ ਦੀ ਇੱਥੇ ਹੀ ਰਹਿੰਦੀ ਹਾਂ।",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "ee",
+  "sound": "ਈ",
+  "words": [
+   "see",
+   "week",
+   "three"
+  ],
+  "text": "week ’ਚ ਜਿੱਥੇ ਦੋ e ਇਕੱਠੇ ਨੇ, ਉੱਥੇ ਈ ਦੀ ਆਵਾਜ਼ ਆਉਂਦੀ ਏ।",
+  "text_en": "The two e’s together in week make the long ee sound."
+ },
+ "yours": [
+  {
+   "ask": "ਤੁਹਾਨੂੰ ਆਪਣੇ ਹੁਣ ਵਾਲੇ ਘਰ ’ਚ ਰਹਿੰਦਿਆਂ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ ਏ?",
+   "ask_en": "How long have you lived in your current home?",
+   "start": "I have lived here",
+   "needs": "Use “I have lived here” with “for” and say how long you have lived in your current home.",
+   "example": "I have lived here for three years."
+  },
+  {
+   "ask": "ਜਿੱਥੇ ਤੁਸੀਂ ਹੁਣ ਕੰਮ ਕਰਦੇ ਹੋ, ਉੱਥੇ ਤੁਸੀਂ ਕੰਮ ਕਦੋਂ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ?",
+   "ask_en": "When did you start working where you work now?",
+   "start": "I have worked here",
+   "needs": "Use “I have worked here” with “since” and say when you started at a place where you still work.",
+   "example": "I have worked here since Monday."
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "I worked here for twelve years.",
+   "right": "I have worked here for twelve years.",
+   "why": "I worked here ਸੁਣ ਕੇ ਲੱਗਦਾ ਏ ਕਿ ਤੁਸੀਂ ਹੁਣ ਇੱਥੇ ਕੰਮ ਨਹੀਂ ਕਰਦੇ।",
+   "why_en": "I worked here makes it sound like you don’t work here anymore."
+  },
+  {
+   "wrong": "I have lived here since three weeks.",
+   "right": "I have lived here for three weeks.",
+   "why": "ਤਿੰਨ ਹਫ਼ਤੇ ਦੱਸਦੇ ਨੇ ਕਿ ਕਿੰਨਾ ਚਿਰ ਹੋ ਗਿਆ, ਇਸ ਕਰਕੇ ਇੱਥੇ for ਲਾਓ।",
+   "why_en": "Three weeks tells us how long, so use for here."
+  }
+ ],
+ "talk": "Amrita, play a new coworker chatting with Navneet on a break. Ask her when she got to work today, how long she has worked there, and when she moved into her home, so she can answer with “since,” “for,” and “since.” Then let her ask you one of the questions.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Two figures and one thing: younger Navneet starts a stitch at one end of a long work cloth, and present-day Navneet keeps stitching at the other. One unbroken line of stitches runs between their hands."
+  },
+  {
+   "id": "p2",
+   "scene": "One person and two things: Navneet stands at the end of a stitched path between two plain round clocks. The first clock’s hands show six; the second clock’s hands show seven, directly above Navneet."
+  },
+  {
+   "id": "p3",
+   "scene": "One person and two things: Navneet steps through her blue apartment doorway. A broad quilt runner leads to her doorstep in three clear rows of seven blocks, each block half daylight gold and half night blue."
+  },
+  {
+   "id": "p4",
+   "scene": "One person and two things: Navneet sews at a work machine. One long cloth strip has twelve bold bands, each repeating the same spring, summer, fall, and winter colours; she is stitching the last band."
+  },
+  {
+   "id": "p5",
+   "scene": "Two figures and one thing: grown Navneet steps into a yellow bungalow. A faded stitched memory shows little Navneet stepping into the same home from the other side, with one unbroken doorstep under both figures."
+  }
+ ]
+}

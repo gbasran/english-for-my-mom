@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+<meta charset="utf-8">
+<title>ਗੱਲ ਬਾਤ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#720324">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ਗੱਲ ਬਾਤ">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<button id="help" class="corner" type="button">ਮਦਦ</button>
+
+<main id="home">
+  <button class="corner left language" lang="en" type="button">English</button>
+  <div id="today"></div>
+  <p id="making" class="tip" hidden>ਅੰਮ੍ਰਿਤਾ ਤੁਹਾਡੀਆਂ ਗੱਲਾਂ ਤੋਂ ਨਵਾਂ ਸਬਕ ਬਣਾ ਰਹੀ ਹੈ।</p>
+  <div id="doors"></div>
+  <div id="mine-strip"></div>
+</main>
+
+<main id="lesson" hidden>
+  <header><button class="corner left" data-go="home" type="button">ਘਰ</button><div id="trail"></div></header>
+  <div id="stage"></div>
+  <footer id="foot"></footer>
+</main>
+
+<main id="talks" hidden>
+  <button class="corner left" data-go="home" type="button">ਘਰ</button>
+  <h1>ਕਿਹੜੀ ਗੱਲ ਕਰਨੀ ਹੈ?</h1>
+  <div id="talks-list" class="list"></div>
+</main>
+
+<main id="ready" hidden>
+  <button class="corner left" data-go="talks" type="button">ਵਾਪਸ</button>
+  <h1>ਕਿਹੜਾ ਕੰਮ ਪੈਣ ਵਾਲਾ ਹੈ?</h1>
+  <div id="ready-list" class="tiles"></div>
+</main>
+
+<main id="call" hidden>
+  <img class="pic wide" src="pics/app-amrita.webp" alt="" width="1080" height="720">
+  <p id="status" role="status"></p>
+  <div id="threads"></div>
+  <div id="said"></div>
+  <div id="caption" lang="en"></div>
+  <p id="kept" role="status" hidden></p>
+  <footer>
+    <div class="helps"><button class="patch" data-help="slower" type="button">ਹੌਲੀ ਬੋਲੋ</button><button class="patch" data-help="punjabi" type="button">ਪੰਜਾਬੀ ਵਿੱਚ</button><button class="patch" data-help="again" type="button">ਫੇਰ ਦੱਸੋ</button></div>
+    <button id="end" type="button">ਬੰਦ ਕਰੋ</button>
+  </footer>
+</main>
+
+<main id="done" hidden></main>
+<main id="trouble" hidden></main>
+
+<main id="cloth" hidden>
+  <button class="corner left" data-go="home" type="button">ਘਰ</button>
+  <h1>ਮੇਰੀ ਫੁਲਕਾਰੀ</h1>
+  <div id="shawl"></div>
+  <section id="level"></section>
+  <p id="family" lang="en" hidden></p>
+</main>
+
+<main id="mine" hidden>
+  <button class="corner left" data-go="home" type="button">ਘਰ</button>
+  <h1>ਮੇਰੇ ਵਾਕ</h1>
+  <div id="nothing" hidden><img class="pic wide" src="pics/app-card.webp" alt="" width="1080" height="720" loading="lazy"><p class="lead">ਅੰਮ੍ਰਿਤਾ ਨਾਲ ਗੱਲ ਕਰੋ। ਕੰਮ ਦੀਆਂ ਗੱਲਾਂ ਇੱਥੇ ਆ ਜਾਣਗੀਆਂ।</p></div>
+  <div id="cards" class="list"></div>
+  <div id="words"></div>
+</main>
+<main id="big-card" hidden></main>
+
+<main id="door" hidden>
+  <button class="corner left language" lang="en" type="button">English</button>
+  <img class="pic wide" src="pics/app-welcome.webp" alt="" width="1080" height="720">
+  <h1>ਜੀ ਆਇਆਂ ਨੂੰ</h1>
+  <p class="lead">ਇਹ ਐਪ ਸਿਰਫ਼ ਸੱਦੇ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਹੈ।</p>
+  <input id="code" lang="en" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="200" placeholder="Invite code" aria-label="Invite code">
+  <p id="door-no" class="fix" role="alert" hidden>ਇਹ ਸੱਦਾ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ। ਨਵਾਂ ਸੱਦਾ ਮੰਗੋ।</p>
+  <button id="door-ok" class="gold" type="button">ਅੰਦਰ ਆਓ</button>
+</main>
+
+<main id="install" hidden>
+  <h1>ਫ਼ੋਨ ਉੱਤੇ ਐਪ ਪਾਓ</h1>
+  <p class="lead">1. ਹੇਠਾਂ <b lang="en">Share</b> ਦਬਾਓ<br>2. <b lang="en">Add to Home Screen</b> ਦਬਾਓ<br>3. <b lang="en">Add</b> ਦਬਾਓ</p>
+  <p class="lead">ਫੇਰ ਫ਼ੋਨ ਉੱਤੇ ਫੁੱਲ ਦਾ ਨਿਸ਼ਾਨ ਦਬਾ ਕੇ ਐਪ ਖੋਲ੍ਹੋ।</p>
+  <button class="gold" data-go="home" type="button">ਠੀਕ ਹੈ</button>
+</main>
+
+<div id="allow" hidden role="dialog">
+  <div class="phone-ask" lang="en"><b>“Gall Baat” Would Like to Access the Microphone</b><span>Don’t Allow</span><span class="yes">Allow</span></div>
+  <h1>ਹੁਣ ਫ਼ੋਨ ਇਹ ਪੁੱਛੇਗਾ</h1>
+  <p class="lead"><b lang="en">Allow</b> ਦਬਾਓ ਤਾਂ ਕਿ ਅੰਮ੍ਰਿਤਾ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਸੁਣ ਸਕੇ।</p>
+  <button id="allow-ok" class="gold" type="button">ਠੀਕ ਹੈ</button>
+</div>
+<div id="sheet" hidden role="dialog" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ I will ਜਾਂ I’ll ਨਾਲ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਹੁਣੇ ਕੀ ਕਰਨ ਦਾ ਮਨ ਬਣਾਇਆ ਏ ਜਾਂ ਕੀ ਕਰਨ ਦਾ ਵਾਅਦਾ ਕਰਦੇ ਓ।",
+  "better": "ਤੁਸੀਂ I will ਜਾਂ I’ll ਨਾਲ ਦੱਸ ਸਕੋਗੇ ਕਿ ਹੁਣੇ ਕੀ ਕਰਨ ਦਾ ਮਨ ਬਣਾਇਆ ਏ ਜਾਂ ਕੀ ਕਰਨ ਦਾ ਵਾਅਦਾ ਕਰਦੇ ਓ।",
+  "reason": "The second ਤੁਸੀਂ is unnecessary in spoken Punjabi."
+ },
+ {
+  "path": "why.1.text",
+  "old": "I will get it ਕਹਿਣ ਨਾਲ ਕੋਲ ਬੈਠੇ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਫ਼ੋਨ ਤੁਸੀਂ ਚੁੱਕ ਲਓਗੇ।",
+  "better": "I will get it ਕਹੋ ਤਾਂ ਕੋਲ ਬੈਠੇ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਏ ਕਿ ਫ਼ੋਨ ਤੁਸੀਂ ਚੁੱਕੋਗੇ।",
+  "reason": "More natural spoken Punjabi. ਚੁੱਕੋਗੇ directly conveys that you’ll answer the phone."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਹੁਣੇ ਮਨ ਬਣਾਇਆ ਜਾਂ ਵਾਅਦਾ ਕੀਤਾ? I will ਕਹੋ, ਜਾਂ ਛੋਟਾ ਕਰ ਕੇ I’ll ਕਹੋ।",
+  "better": "ਹੁਣੇ ਮਨ ਬਣਾਇਆ ਜਾਂ ਵਾਅਦਾ ਕਰ ਰਹੇ ਓ? I will ਕਹੋ ਜਾਂ ਛੋਟਾ ਕਰ ਕੇ I’ll।",
+  "reason": "The promise is being made now, not reported afterwards."
+ },
+ {
+  "path": "yours.1.ask",
+  "old": "ਅੱਜ ਤੁਸੀਂ ਘਰ ’ਚ ਕਿਸੇ ਆਪਣੇ ਨੂੰ ਕਿਹੜਾ ਕੰਮ ਕਰ ਦੇਣ ਦਾ ਵਾਅਦਾ ਕਰੋਗੇ?",
+  "better": "ਅੱਜ ਤੁਸੀਂ ਘਰ ’ਚ ਕਿਸੇ ਦਾ ਕਿਹੜਾ ਕੰਮ ਕਰ ਦੇਣ ਦਾ ਵਾਅਦਾ ਕਰੋਗੇ?",
+  "reason": "ਕਿਸੇ ਦਾ ਕੰਮ ਕਰ ਦੇਣਾ is the everyday way to say you’ll do something for someone."
+ },
+ {
+  "path": "slips.0.why",
+  "old": "I will ਤੋਂ ਪਿੱਛੋਂ ਸਿੱਧਾ get it ਕਹੋ, ਵਿਚ to ਨਾ ਲਾਓ।",
+  "better": "I will ਤੋਂ ਬਾਅਦ ਸਿੱਧਾ get it ਕਹੋ, ਵਿੱਚ to ਨਾ ਲਾਓ।",
+  "reason": "ਵਿੱਚ is the correct spelling here, and ਤੋਂ ਬਾਅਦ is natural in this instruction."
+ }
+]

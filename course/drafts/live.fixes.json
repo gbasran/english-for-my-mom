@@ -1,0 +1,26 @@
+[
+ {
+  "path": "goal",
+  "old": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਤੁਸੀਂ ਕਿੱਥੇ ਰਹਿੰਦੇ ਓ ਤੇ ਕਿੱਥੇ ਕੰਮ ਕਰਦੇ ਓ।",
+  "better": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ’ਚ ਦੱਸ ਸਕੋਗੇ ਕਿ ਕਿੱਥੇ ਰਹਿੰਦੇ ਓ ਤੇ ਕਿੱਥੇ ਕੰਮ ਕਰਦੇ ਓ।",
+  "reason": "The second ਤੁਸੀਂ is unnecessary in everyday speech."
+ },
+ {
+  "path": "why.2.text",
+  "old": "ਪਹਿਲਾਂ ਕੀ ਕਰਦੇ ਓ, ਫੇਰ ਕਿੱਥੇ: ਜਿਸ ਸ਼ਹਿਰ ਜਾਂ ਦੇਸ਼ ’ਚ ਰਹਿੰਦੇ ਓ, ਉਹਦੇ ਨਾਲ in; ਕੰਮ ਦੀ ਥਾਂ ਨਾਲ at।",
+  "better": "ਸ਼ਹਿਰ ਜਾਂ ਮੁਲਕ ਦੇ ਨਾਂ ਤੋਂ ਪਹਿਲਾਂ in ਆਖੋ। ਘਰੇ ਕੰਮ ਕਰਦੇ ਓ ਤਾਂ at home, ਬੇਕਰੀ ’ਚ ਤਾਂ at a bakery।",
+  "reason": "Gives the actual English phrases without suggesting that every workplace takes ‘at’. ਮੁਲਕ is familiar spoken Punjabi."
+ },
+ {
+  "path": "why.2.text_en",
+  "old": "First what you do, then where: use ‘in’ for the city or country you live in, and ‘at’ for the place you work.",
+  "better": "Use ‘in’ before a city or country name. Say ‘at home’ or ‘at a bakery’ for these workplaces.",
+  "reason": "‘At’ is not the only natural choice for a workplace. ‘I work in a bakery’ is also correct."
+ },
+ {
+  "path": "yours.0.ask",
+  "old": "ਤੁਸੀਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਜਾਂ ਦੇਸ਼ ’ਚ ਰਹਿੰਦੇ ਓ?",
+  "better": "ਤੁਸੀਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਜਾਂ ਮੁਲਕ ’ਚ ਰਹਿੰਦੇ ਓ?",
+  "reason": "Keeps the everyday wording consistent with the explanation."
+ }
+]

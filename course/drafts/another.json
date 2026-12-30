@@ -1,0 +1,114 @@
+{
+ "id": "another",
+ "step": 6,
+ "title": "ਇੱਕ ਹੋਰ ਦਿਓ ਜੀ",
+ "title_en": "One more, please",
+ "goal": "ਤੁਸੀਂ ਇੱਕ ਹੋਰ ਚੀਜ਼ ਜਾਂ ਜੋੜੀ ਦੀ ਦੂਜੀ ਚੀਜ਼ ਮੰਗ ਸਕੋਗੇ, ਤੇ ਕਿਸੇ ਨੂੰ ਉਹੀ ਗੱਲ ਹੋਰ ਤਰ੍ਹਾਂ ਦੱਸਣ ਲਈ ਵੀ ਆਖ ਸਕੋਗੇ।",
+ "goal_en": "You’ll be able to ask for one more, ask for the other one in a pair, and ask someone to say something another way.",
+ "why": [
+  {
+   "picture": "p1",
+   "text": "ਰੋਟੀ ਸੜ ਗਈ ਤਾਂ ਤੁਸੀਂ ਆਖਦੇ ਓ, ‘ਹੋਰ ਰੋਟੀ ਦਿਓ ਜੀ’, ਇਹ ਨਹੀਂ, ਕੋਈ ਹੋਰ।",
+   "text_en": "If the roti is burnt, you say, ‘Another roti, please’, a different one.",
+   "show": ""
+  },
+  {
+   "picture": "p1",
+   "text": "ਇੱਥੇ an ਮਤਲਬ ਇੱਕ, other ਮਤਲਬ ਹੋਰ। ਰਲ ਕੇ another: ਇੱਕ ਹੋਰ।",
+   "text_en": "Here, think of an as one and other as more or different. Together they make another: one more or a different one.",
+   "show": "an + other = another"
+  },
+  {
+   "picture": "p2",
+   "text": "ਇੱਕ ਹੋਰ ਲਈ another, ਹੋਰ ਲੋਕਾਂ ਲਈ other people, ਤੇ ਜੋੜੀ ਦੀ ਦੂਜੀ ਜੁੱਤੀ ਲਈ the other shoe।",
+   "text_en": "Use another for one more or a different one, other people for different people, and the other shoe for the second shoe in the pair.",
+   "show": "another · other people · the other shoe"
+  }
+ ],
+ "sentences": [
+  {
+   "english": "I have the other shoe.",
+   "punjabi": "ਦੂਜੀ ਜੁੱਤੀ ਮੇਰੇ ਕੋਲ ਏ।",
+   "picture": "p2"
+  },
+  {
+   "english": "I would like another cup.",
+   "punjabi": "ਮੈਨੂੰ ਇੱਕ ਹੋਰ ਕੱਪ ਚਾਹੀਦਾ ਏ।",
+   "picture": "p3"
+  },
+  {
+   "english": "I would like another colour, please.",
+   "punjabi": "ਮੈਨੂੰ ਕੋਈ ਹੋਰ ਰੰਗ ਚਾਹੀਦਾ ਜੀ।",
+   "picture": "p4"
+  },
+  {
+   "english": "Could you say that another way, please?",
+   "punjabi": "ਇਹੀ ਗੱਲ ਹੋਰ ਤਰ੍ਹਾਂ ਦੱਸ ਦਿਓਗੇ ਜੀ?",
+   "picture": "p5"
+  }
+ ],
+ "read": {
+  "pattern": "th",
+  "sound": "ਦ ਵਰਗੀ ਆਵਾਜ਼",
+  "words": [
+   "the",
+   "other",
+   "another"
+  ],
+  "text": "ਤਿੰਨਾਂ ’ਚ th ਬੋਲਣ ਵੇਲੇ ਜੀਭ ਦੀ ਨੋਕ ਦੰਦਾਂ ਵਿਚਾਲੇ ਰੱਖੋ। ਦ ਵਰਗੀ ਆਵਾਜ਼ ਕੱਢੋ ਪਰ ਹਵਾ ਨਾ ਰੋਕੋ।",
+  "text_en": "For th in all three words, put your tongue tip between your teeth. Make a sound like ਦ but keep the air flowing."
+ },
+ "yours": [
+  {
+   "ask": "ਜਦੋਂ ਘਰ ’ਚ ਤੁਹਾਡਾ ਚਾਹ ਦਾ ਇੱਕ ਹੋਰ ਕੱਪ ਪੀਣ ਨੂੰ ਜੀ ਕਰੇ, ਤੁਸੀਂ ਕੀ ਕਹੋਗੇ?",
+   "ask_en": "When you feel like one more cup of tea at home, what would you say?",
+   "start": "I would like",
+   "needs": "Use 'another cup' to ask for one more cup, without 'an' before 'another'.",
+   "example": "I would like another cup."
+  },
+  {
+   "ask": "ਘਰੋਂ ਨਿਕਲਣ ਵੇਲੇ ਤੁਸੀਂ ਇੱਕ ਜੁੱਤੀ ਪਾ ਲਈ, ਪਰ ਦੂਜੀ ਨਹੀਂ ਲੱਭਦੀ। ਤੁਸੀਂ ਕੀ ਪੁੱਛੋਗੇ?",
+   "ask_en": "You’re about to leave home. You have one shoe on but can’t find its match. What would you ask?",
+   "start": "Where is",
+   "needs": "Use 'the other shoe' to ask where the matching shoe is.",
+   "example": "Where is the other shoe?"
+  }
+ ],
+ "slips": [
+  {
+   "wrong": "Could you say that other way?",
+   "right": "Could you say that another way?",
+   "why": "other ਮਤਲਬ ਸਿਰਫ਼ ‘ਹੋਰ’। ਅਸੀਂ ‘ਇੱਕ ਹੋਰ’ ਤਰੀਕਾ ਮੰਗਦੇ ਹਾਂ, ਇਸ ਲਈ another।",
+   "why_en": "other only means ‘more’ or ‘different’. We ask for ONE other way, so it is another."
+  },
+  {
+   "wrong": "I have other shoe.",
+   "right": "I have the other shoe.",
+   "why": "ਇੱਥੇ ਕਿਸੇ ਵੀ ਹੋਰ ਜੁੱਤੀ ਦੀ ਗੱਲ ਨਹੀਂ, ਜੋੜੀ ਦੀ ਦੂਜੀ ਜੁੱਤੀ ਦੀ ਗੱਲ ਏ, ਤਾਂ the other shoe ਕਹੋ।",
+   "why_en": "It’s not just any different shoe; it’s the one that matches, so say the other shoe."
+  }
+ ],
+ "talk": "Amrita, play a shoe shop worker and offer Navneet a shoe in a colour she doesn’t want, so she can ask for another colour. When you bring just one shoe in the colour she wants, let her ask for the other shoe. Say something about the shoes in words she may not catch, and let her ask you to say it another way before you explain.",
+ "pictures": [
+  {
+   "id": "p1",
+   "scene": "Navneet holds a roti with a broad burnt patch away from herself and reaches toward a golden roti beside it. Show one person and two large rotis against a plain embroidered background."
+  },
+  {
+   "id": "p2",
+   "scene": "Navneet wears one red shoe and holds up its matching shoe, with her other foot still in a sock. Show one person and two large red shoes, both turned sideways so their matching shapes stand out."
+  },
+  {
+   "id": "p3",
+   "scene": "Navneet tilts her empty cup so its bare inside shows and holds out her free hand toward a full cup with one broad curl of steam. Show one person and two large cups."
+  },
+  {
+   "id": "p4",
+   "scene": "Navneet holds a grey scarf out to one side as if returning it and reaches toward a bright blue scarf of the same shape. Show one person and two large scarves in sharply different colours."
+  },
+  {
+   "id": "p5",
+   "scene": "Navneet tilts her head, puzzled, and turns one palm up toward Amrita. Amrita speaks while showing with her hands how the folded umbrella between them opens. Show two people and one large umbrella."
+  }
+ ]
+}
